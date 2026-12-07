@@ -1,0 +1,814 @@
+{
+ "washer-not-draining": {
+  "comments": 300,
+  "counts": {
+   "pump": 108,
+   "standpipe": 86,
+   "pump_filter": 73,
+   "hose": 32,
+   "board": 21,
+   "lid_lock": 10
+  },
+  "threads": [
+   {
+    "title": "Troubleshooting Dishwasher - Water fill stops before float rises",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1q5vqdb/troubleshooting_dishwasher_water_fill_stops/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "dishwasher is full of water",
+    "url": "https://www.reddit.com/r/fixit/comments/1mflvru/dishwasher_is_full_of_water/",
+    "sub": "fixit"
+   },
+   {
+    "title": "For those with Whirlpool family washers that run continuously even when you're not there",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1j9wk6l/for_those_with_whirlpool_family_washers_that_run/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washing machine leaving clothes soaked when done with cycle. ",
+    "url": "https://www.reddit.com/r/fixit/comments/1hqon72/washing_machine_leaving_clothes_soaked_when_done/",
+    "sub": "fixit"
+   },
+   {
+    "title": "GE front loader washer issue - stuck mid cycle, the door won't unlock now",
+    "url": "https://www.reddit.com/r/fixit/comments/1b3hlfs/ge_front_loader_washer_issue_stuck_mid_cycle_the/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "washer-door-wont-open": {
+  "comments": 6,
+  "counts": {
+   "water_left": 5,
+   "board": 3,
+   "lock": 1,
+   "handle": 1
+  },
+  "threads": [
+   {
+    "title": "Can LG Dryer Board be replaced with Samsung Board ?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tytrb1/can_lg_dryer_board_be_replaced_with_samsung_board/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Samsung front load issues",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1qm4xeg/samsung_front_load_issues/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "At what point does it make sense to replace a broken washer instead of repair it?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1qkbvvg/at_what_point_does_it_make_sense_to_replace_a/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Samsung Front Load Won't Unlock",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1i4l4su/samsung_front_load_wont_unlock/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washing machine doesn’t open",
+    "url": "https://www.reddit.com/r/fixit/comments/1fn6bvt/washing_machine_doesnt_open/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "washer-smells": {
+  "comments": 35,
+  "counts": {
+   "gasket": 12,
+   "detergent": 12,
+   "tub_clean": 8,
+   "door_open": 7,
+   "filter": 6
+  },
+  "threads": [
+   {
+    "title": "LG WM2140CW washer smells like the devil’s plastic Ass",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1o10159/lg_wm2140cw_washer_smells_like_the_devils_plastic/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Mystery: New Electrolux washer smelling like fragrance out of the box",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1k2nn6c/mystery_new_electrolux_washer_smelling_like/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Vinegar causing front loading washer to smell of rotten eggs! Help!!!m",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1g2hr2v/vinegar_causing_front_loading_washer_to_smell_of/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Washer/dryer",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1174o2x/washerdryer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE front loader smells like rotten eggs",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/v61edw/ge_front_loader_smells_like_rotten_eggs/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "washer-not-heating": {
+  "comments": 300,
+  "counts": {
+   "heater": 17,
+   "cold_fill": 15,
+   "board": 11,
+   "ntc": 8,
+   "scale": 3
+  },
+  "threads": [
+   {
+    "title": "Spent $240+ fixing my 5yo Whirlpool washer (WTW5105HW1) - Was I just unlucky, or are modern units built like this?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wtqg7a/spent_240_fixing_my_5yo_whirlpool_washer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washer runs only hot",
+    "url": "https://www.reddit.com/r/fixit/comments/1vlknn4/washer_runs_only_hot/",
+    "sub": "fixit"
+   },
+   {
+    "title": "I want to get my home tested for mold, but friends and family keep telling me, \"they'll always find something and upsell you with scare tactics.\" How to get real and clear answers?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1vl4die/i_want_to_get_my_home_tested_for_mold_but_friends/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "What's a repair everyone assumes needs a professional that a normal person can actually do?",
+    "url": "https://www.reddit.com/r/fixit/comments/1v81wbk/whats_a_repair_everyone_assumes_needs_a/",
+    "sub": "fixit"
+   },
+   {
+    "title": "To Plumbers and Installers, Why is the US lagging in the residential use of tankless water heaters?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1v4fmoi/to_plumbers_and_installers_why_is_the_us_lagging/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "washer-shakes-on-spin": {
+  "comments": 14,
+  "counts": {
+   "load": 5,
+   "dampers": 3,
+   "springs": 2,
+   "level": 2,
+   "bolts": 1
+  },
+  "threads": [
+   {
+    "title": "Top loading washing machine not draining 100%",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/15af9rx/top_loading_washing_machine_not_draining_100/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Top loading washing machine not draining 100%",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/15af9rx/top_loading_washing_machine_not_draining_100/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Bought a washer from Home Depot, immediately started shaking. Got a replacement, same issue. What now?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/159da2n/bought_a_washer_from_home_depot_immediately/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Bought a washer from Home Depot, immediately started shaking. Got a replacement, same issue. What now?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/159da2n/bought_a_washer_from_home_depot_immediately/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG front load washer (WM3270CW) - violent knocking/shaking during spin cycle",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/135uh59/lg_front_load_washer_wm3270cw_violent/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Is there any reason I can't put weight on top of my front-load washing machine to dampen vibration? It seems to start resonating with unbalanced loads, sometimes.",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/z2tsc4/is_there_any_reason_i_cant_put_weight_on_top_of/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Washer is banging on new brick floor",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/v1rgtb/washer_is_banging_on_new_brick_floor/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Toilets in my house spewed a loud mixture of air and sewer water",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/mb144l/toilets_in_my_house_spewed_a_loud_mixture_of_air/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "washer-trips-breaker": {
+  "comments": 19,
+  "counts": {
+   "wiring": 6,
+   "heater": 4,
+   "motor": 4,
+   "pump": 2,
+   "filter": 1
+  },
+  "threads": [
+   {
+    "title": "I am so tired of fixing this Samsung dryer",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1pz69m4/i_am_so_tired_of_fixing_this_samsung_dryer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Turning on the washing machine trips out the power of the house, what’s wrong?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1nngim4/turning_on_the_washing_machine_trips_out_the/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Worth repairing  a 40-year old, GE washing machine built like a tank, or buy new?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ke0e7i/worth_repairing_a_40year_old_ge_washing_machine/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "[deleted by user]",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/spp3m0/deleted_by_user/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool Fridgefreezer occasionally turns off and stays off. I tap on the control panel and it comesn comes back on, so suspect a loose connection but after a day or more of exploring i can't locate it exactly. Can't see a model number anywhere.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/ip4m5b/whirlpool_fridgefreezer_occasionally_turns_off/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "AFTRON - AFMW 290 Microwave Convection Oven Grill Manual/Instructions",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/ia7vdi/aftron_afmw_290_microwave_convection_oven_grill/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "washer-noisy-spin": {
+  "comments": 137,
+  "counts": {
+   "bearing": 30,
+   "object": 18,
+   "pump": 16,
+   "pulley": 15,
+   "dampers": 4,
+   "spider": 1
+  },
+  "threads": [
+   {
+    "title": "Seeking advice on LG washer",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vesvab/seeking_advice_on_lg_washer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washing machine is loud - can we fix it?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1v6t6d1/washing_machine_is_loud_can_we_fix_it/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE washer making a loud grinding noise, apartment sent out a tech to repair it, he said he replaced the clutch, it still sounds terrible. What's wrong with it? This can't be normal.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1v4gjir/ge_washer_making_a_loud_grinding_noise_apartment/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE gfw550ssn4ww Loud Noise on Spin Cycle",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ri1nqr/ge_gfw550ssn4ww_loud_noise_on_spin_cycle/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "3 years old samsung washer WA45T3200AW/A4 malfunctioning",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ousqer/3_years_old_samsung_washer_wa45t3200awa4/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "18-year old Whirlpool Duet Sport Washer thinks it has a load in it when I try to run a cleaning cycle",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1lq73j2/18year_old_whirlpool_duet_sport_washer_thinks_it/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "dryer-noisy": {
+  "comments": 11,
+  "counts": {
+   "rollers": 9,
+   "belt": 9,
+   "idler": 2,
+   "glides": 1
+  },
+  "threads": [
+   {
+    "title": "Whirlpool Dryer louder after replacing belt, drum rollers and idler pulley",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1iu8ouf/whirlpool_dryer_louder_after_replacing_belt_drum/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "My Whirlpool dryer makes a strange sound and suddenly stops",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1g2th5u/my_whirlpool_dryer_makes_a_strange_sound_and/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "WHD560CHW Whirlpool heatpump dryer making super loud wail noise",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1e9qitw/whd560chw_whirlpool_heatpump_dryer_making_super/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool Dryer Loud Screeching noise",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1btb949/whirlpool_dryer_loud_screeching_noise/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool dryer loud noise after replacing parts",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/19d7hlu/whirlpool_dryer_loud_noise_after_replacing_parts/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool dryer vibrates, extremely loud, shakes the whole house…",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/z89h7j/whirlpool_dryer_vibrates_extremely_loud_shakes/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "washer-leaking": {
+  "comments": 200,
+  "counts": {
+   "hose": 28,
+   "tub_seal": 23,
+   "boot": 23,
+   "drawer": 18,
+   "pump_cap": 3
+  },
+  "threads": [
+   {
+    "title": "Repair techs - What washing machine brands do you see the fewest problems with?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1w98zys/repair_techs_what_washing_machine_brands_do_you/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "when comparing front-load vs top-load washer what ended up mattering the most",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1uydtef/when_comparing_frontload_vs_topload_washer_what/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Is it ever actually worth repairing a broken washer or dryer, or is it usually smarter to just buy a new one? What's the rule of thumb you use to make that call?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1uf411h/is_it_ever_actually_worth_repairing_a_broken/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Things customers don't know about washing machines #1",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tqaokg/things_customers_dont_know_about_washing_machines/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washer won’t drain",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t7v1c8/washer_wont_drain/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "washer-not-spinning": {
+  "comments": 200,
+  "counts": {
+   "motor": 41,
+   "drain": 38,
+   "clutch": 19,
+   "belt": 18,
+   "unbalanced": 16,
+   "lid_lock": 10
+  },
+  "threads": [
+   {
+    "title": "Late 80’s Speed Queen Washer",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vdp26o/late_80s_speed_queen_washer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "whirlpool lsr7010pq1 wont drain fully",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1swqkx1/whirlpool_lsr7010pq1_wont_drain_fully/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washing Machine drains but won’t spin",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1s6csx7/washing_machine_drains_but_wont_spin/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Brand New Washer Wont Spin",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ra6sds/brand_new_washer_wont_spin/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE washer won't spin at full speed... but does the spin diagnostic successfully?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1r8nam8/ge_washer_wont_spin_at_full_speed_but_does_the/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "washer-not-filling": {
+  "comments": 200,
+  "counts": {
+   "tap": 26,
+   "lock": 25,
+   "inlet_valve": 21,
+   "screens": 20,
+   "pressure": 9
+  },
+  "threads": [
+   {
+    "title": "My washer doesn't have any hot water (according to repair man)",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1u8d5ty/my_washer_doesnt_have_any_hot_water_according_to/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Maytag MVW6230HW0 Clothes Washer Not filling",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1r1msm1/maytag_mvw6230hw0_clothes_washer_not_filling/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Update: Replaced PRV, still getting 120psi spikes and water hammer. What now?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/197dywn/update_replaced_prv_still_getting_120psi_spikes/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "I want to smooth out the textured lathe and plaster on the whole upstairs of my 140 year old house. It’s also cracking heavily in every room.",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1976myw/i_want_to_smooth_out_the_textured_lathe_and/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "What convinience improved your home/living?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/18s8jq5/what_convinience_improved_your_homeliving/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Does anyone make low efficiency washers and dryers anymore?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/u0iiv2/does_anyone_make_low_efficiency_washers_and/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "dryer-not-spinning": {
+  "comments": 300,
+  "counts": {
+   "belt": 74,
+   "rollers": 58,
+   "idler": 48,
+   "motor": 46,
+   "door_switch": 5
+  },
+  "threads": [
+   {
+    "title": "I think I bit off more than I could chew",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wp89iv/i_think_i_bit_off_more_than_i_could_chew/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Can’t seem to figure out what is wrong with my dryer",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vljjlf/cant_seem_to_figure_out_what_is_wrong_with_my/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dryer squeaking",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1uq906l/dryer_squeaking/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Why is my dryer screaming and how do I fix it?",
+    "url": "https://www.reddit.com/r/fixit/comments/1lle6yh/why_is_my_dryer_screaming_and_how_do_i_fix_it/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Dryer wouldn't start, fixed that but now it makes a extreme squealing noise",
+    "url": "https://www.reddit.com/r/fixit/comments/1h9ztjc/dryer_wouldnt_start_fixed_that_but_now_it_makes_a/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Whirlpool dryer making screeching sound when spinning",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1fq5gct/whirlpool_dryer_making_screeching_sound_when/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "dryer-no-heat": {
+  "comments": 300,
+  "counts": {
+   "element": 154,
+   "vent": 94,
+   "high_limit": 29,
+   "thermal_fuse": 26,
+   "breaker": 24,
+   "gas": 24
+  },
+  "threads": [
+   {
+    "title": "Maytag centennial dryer running very hot",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ww86lr/maytag_centennial_dryer_running_very_hot/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "What would cause this in a dryer? (more details in comment)",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wjssqo/what_would_cause_this_in_a_dryer_more_details_in/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "My Bloomberg dryer is completely dead .",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1w7j4yr/my_bloomberg_dryer_is_completely_dead/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dryer spinning but not heating, AI thinks it could be fatal if i try turning it on",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vzbzsk/dryer_spinning_but_not_heating_ai_thinks_it_could/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool dryer runs but won’t produce heat. Changed every component in the back and still the same issue.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1v1o65d/whirlpool_dryer_runs_but_wont_produce_heat/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Our dryer isn't drying.",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1u35rea/our_dryer_isnt_drying/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "dryer-takes-too-long": {
+  "comments": 161,
+  "counts": {
+   "vent": 78,
+   "overload": 65,
+   "heat_pump_filter": 25,
+   "moisture": 8,
+   "condenser": 2
+  },
+  "threads": [
+   {
+    "title": "These are shitty ass washing machines",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1uy1o9b/these_are_shitty_ass_washing_machines/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Is it ever actually worth repairing a broken washer or dryer, or is it usually smarter to just buy a new one? What's the rule of thumb you use to make that call?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1uf411h/is_it_ever_actually_worth_repairing_a_broken/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Washer-dryer door seal torn -> realistic DIY for a first-timer?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tsrocs/washerdryer_door_seal_torn_realistic_diy_for_a/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Is this bad? House and dryer are about 2 years old, dryer takes 3 cycles to dry clothes.",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/16cvdef/is_this_bad_house_and_dryer_are_about_2_years_old/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Does anyone make low efficiency washers and dryers anymore?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/u0iiv2/does_anyone_make_low_efficiency_washers_and/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Anyone else sick and tired of modern day appliances lasting 2 fucking years or less?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/jzsn7u/anyone_else_sick_and_tired_of_modern_day/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "washer-wont-turn-on": {
+  "comments": 6,
+  "counts": {
+   "plug": 2,
+   "outlet": 2,
+   "board": 1,
+   "door_switch": 1
+  },
+  "threads": [
+   {
+    "title": "Can LG Dryer Board be replaced with Samsung Board ?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tytrb1/can_lg_dryer_board_be_replaced_with_samsung_board/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE Washing machine not starting after hose replacement",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/lsgn4q/ge_washing_machine_not_starting_after_hose/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE Dishwasher (Model: GSD2000J01BB) no power at all, nothing happening when you try any cycle",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/4y7ozn/ge_dishwasher_model_gsd2000j01bb_no_power_at_all/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "dryer-wont-start": {
+  "comments": 10,
+  "counts": {
+   "door_switch": 4,
+   "thermal_fuse": 3,
+   "motor": 2,
+   "board": 2,
+   "start_switch": 1
+  },
+  "threads": [
+   {
+    "title": "Can LG Dryer Board be replaced with Samsung Board ?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tytrb1/can_lg_dryer_board_be_replaced_with_samsung_board/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "How to fix a dryer",
+    "url": "https://www.reddit.com/r/fixit/comments/145oco1/how_to_fix_a_dryer/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Kenmore Dryer not starting",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/asxaa0/kenmore_dryer_not_starting/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "fix dryer help",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/9h7b1u/fix_dryer_help/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Hotpoint Electric Dryer Model # DLB265BDLWH won't start. Looking for advice",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/8ccwnp/hotpoint_electric_dryer_model_dlb265bdlwh_wont/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "dishwasher-dishes-wet": {
+  "comments": 300,
+  "counts": {
+   "heater": 27,
+   "rinse_aid": 25,
+   "plastic": 14,
+   "door_crack": 6,
+   "heated_dry": 6
+  },
+  "threads": [
+   {
+    "title": "Why is my dishwasher so filthy after I cleaned everything and replaced the heating element?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wgi67c/why_is_my_dishwasher_so_filthy_after_i_cleaned/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Brand new dishwasher - are these black spots mold?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1upd7wf/brand_new_dishwasher_are_these_black_spots_mold/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dishwasher help. Does anyone know why this is happening?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1uekh5z/dishwasher_help_does_anyone_know_why_this_is/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Have there been any innovations in the world of dish drying racks?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1ubzsgj/have_there_been_any_innovations_in_the_world_of/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "What is this weird stuff I keep pulling out of my dishwater rotor and how do I get rid of it for good?",
+    "url": "https://www.reddit.com/r/fixit/comments/1l5wirr/what_is_this_weird_stuff_i_keep_pulling_out_of_my/",
+    "sub": "fixit"
+   },
+   {
+    "title": "What could cause my glasses to come out of my near-new dishwasher like this?",
+    "url": "https://www.reddit.com/r/fixit/comments/1i9k1kw/what_could_cause_my_glasses_to_come_out_of_my/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "dishwasher-leaking": {
+  "comments": 159,
+  "counts": {
+   "pump": 42,
+   "hose": 37,
+   "level": 13,
+   "overfill": 9,
+   "gasket": 8,
+   "detergent": 4
+  },
+  "threads": [
+   {
+    "title": "What is happening here?!",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ucr4gd/what_is_happening_here/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dishwasher foaming",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tcyiyf/dishwasher_foaming/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Follow up: do you think the diverter is the issue?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t0tckx/follow_up_do_you_think_the_diverter_is_the_issue/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE Profile dishwasher leaking at poorly designed pump input seal",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1bygaym/ge_profile_dishwasher_leaking_at_poorly_designed/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "KitchenAid dishwasher door suddenly not closing",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/16l414m/kitchenaid_dishwasher_door_suddenly_not_closing/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dishwasher leaking onto drywall - simple repair or more serious?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/q8ra4l/dishwasher_leaking_onto_drywall_simple_repair_or/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "condenser-dryer-water": {
+  "comments": 143,
+  "counts": {
+   "condenser": 143,
+   "pump": 36,
+   "drain": 29,
+   "hose": 17,
+   "float": 5
+  },
+  "threads": [
+   {
+    "title": "What could be wrong with my dryer?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wcbpb4/what_could_be_wrong_with_my_dryer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Beko Leak",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1u46icn/beko_leak/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG Ventless Dryer Leaking",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1fehnhg/lg_ventless_dryer_leaking/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG condenser dryer water full error",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1cr93fz/lg_condenser_dryer_water_full_error/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Apartment doesn’t seem to have place for dryer to vent? Am I missing something here? I don’t own so not much I can do.",
+    "url": "https://www.reddit.com/r/fixit/comments/qwadee/apartment_doesnt_seem_to_have_place_for_dryer_to/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Dryer won't dry. Is this why? New apartment, old problems? Help please!",
+    "url": "https://www.reddit.com/r/fixit/comments/7v6wfw/dryer_wont_dry_is_this_why_new_apartment_old/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "dishwasher-not-filling": {
+  "comments": 155,
+  "counts": {
+   "valve": 23,
+   "supply": 23,
+   "filter": 16,
+   "float": 14,
+   "door": 2
+  },
+  "threads": [
+   {
+    "title": "Manual dishwasher water level lower during wash cycle GSC3508K00WW",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1x0hfhv/manual_dishwasher_water_level_lower_during_wash/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Bosch 300 dishwasher leaking around lower door gasket",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1wes85i/bosch_300_dishwasher_leaking_around_lower_door/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "I am Stuck - Thermador Dishwasher",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vesg9o/i_am_stuck_thermador_dishwasher/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool DW randomly fills with water and leaks",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1v7c4yy/whirlpool_dw_randomly_fills_with_water_and_leaks/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Replace or repair?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t2nhv9/replace_or_repair/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Just replaced dishwasher, now have almost no water pressure in sink [X-Post from HomeImprovement]",
+    "url": "https://www.reddit.com/r/fixit/comments/b7imsg/just_replaced_dishwasher_now_have_almost_no_water/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "dishwasher-smells": {
+  "comments": 51,
+  "counts": {
+   "drain": 27,
+   "clean": 7,
+   "filter": 5,
+   "sump": 2
+  },
+  "threads": []
+ }
+}

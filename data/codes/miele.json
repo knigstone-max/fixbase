@@ -1,0 +1,1137 @@
+[
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F1",
+  "slug": "f1",
+  "variants": [
+   "F01"
+  ],
+  "meaning": {
+   "he": "קצר במעגל חיישן טמפרטורת המים",
+   "en": "Water temperature sensor short circuit"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F2",
+  "slug": "f2",
+  "variants": [
+   "F02"
+  ],
+  "meaning": {
+   "he": "חיישן טמפרטורת המים מנותק",
+   "en": "Water temperature sensor open circuit"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F10",
+  "slug": "f10",
+  "variants": [],
+  "meaning": {
+   "he": "כניסת המים חסומה או מוגבלת",
+   "en": "Water inlet blocked or restricted"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F11",
+  "slug": "f11",
+  "variants": [],
+  "meaning": {
+   "he": "הניקוז מוגבל",
+   "en": "Drain restricted"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F15",
+  "slug": "f15",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בכניסת מים חמים",
+   "en": "Hot water inlet fault"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F16",
+  "slug": "f16",
+  "variants": [],
+  "meaning": {
+   "he": "זוהה עודף חומר כביסה",
+   "en": "Excess detergent detected"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F19",
+  "slug": "f19",
+  "variants": [],
+  "meaning": {
+   "he": "מד הזרימה איטי",
+   "en": "Flow meter slow"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "מד זרימה",
+   "שסתום כניסה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F20",
+  "slug": "f20",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חימום או הגנת Thermostop",
+   "en": "Heating fault / Thermostop"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F29",
+  "slug": "f29",
+  "variants": [],
+  "meaning": {
+   "he": "חימום הקיטור לא פעיל",
+   "en": "Steam heater inactive"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F39",
+  "slug": "f39",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה ביחידה האלקטרונית",
+   "en": "Electronic unit fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F41",
+  "slug": "f41",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת זיכרון EEPROM",
+   "en": "EEPROM fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F51",
+  "slug": "f51",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן לחץ",
+   "en": "Pressure sensor fault"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F53",
+  "slug": "f53",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בהנעת התוף",
+   "en": "Drum drive fault"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F62",
+  "slug": "f62",
+  "variants": [],
+  "meaning": {
+   "he": "בורר התוכניות פגום",
+   "en": "Programme selector defective"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "washer",
+  "code": "F63",
+  "slug": "f63",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה ביחידת בקרת מסלול המים",
+   "en": "Water path control unit error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "יחידת חלוקת מים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה ומכונות משולבות Miele (W1, ‏W Classic ודגמים ישנים יותר)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f1-93190472715",
+   "https://www.miele.co.uk/support/customer-assistance/washing_machine-1243/all/fault_f10-93198268811",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f11-93199759115",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f20_or_heating_fault-93190924171",
+   "https://www.mieleusa.com/support/customer-assistance/washer-1323/all/fault_f53-93192187275",
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F11",
+  "slug": "f11",
+  "variants": [],
+  "meaning": {
+   "he": "בעיית ניקוז, משאבה או מסנן חסומים",
+   "en": "Drain fault"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F12",
+  "slug": "f12",
+  "variants": [
+   "F13"
+  ],
+  "meaning": {
+   "he": "תקלת כניסת מים",
+   "en": "Water intake error"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F14",
+  "slug": "f14",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מתג לחץ החימום",
+   "en": "Heater pressure switch fault"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F24",
+  "slug": "f24",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת ממסר חימום",
+   "en": "Heater relay fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F25",
+  "slug": "f25",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת גוף חימום",
+   "en": "Heater fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F26",
+  "slug": "f26",
+  "variants": [],
+  "meaning": {
+   "he": "טמפרטורת המים גבוהה מדי",
+   "en": "Water temperature too high"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F70",
+  "slug": "f70",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מצוף (הגנת נזילה)",
+   "en": "Float switch error"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F78",
+  "slug": "f78",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת משאבת סירקולציה",
+   "en": "Circulation pump error"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dishwasher",
+  "code": "F88",
+  "slug": "f88",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן עכירות",
+   "en": "Turbidity sensor fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "חיישן עכירות"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Miele (G 4000 עד G 7000). מקור: אתר שירות מקצועי, לא מסמך יצרן",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dryer",
+  "code": "F55",
+  "slug": "f55",
+  "variants": [],
+  "meaning": {
+   "he": "הכביסה לא יבשה אחרי 180 דקות (עומס יתר, מסננים סתומים או דלת שנפתחה)",
+   "en": "Laundry not dry after 180 minutes"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי Miele. מקור: אתר שירות מקצועי",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dryer",
+  "code": "F32",
+  "slug": "f32",
+  "variants": [],
+  "meaning": {
+   "he": "מנעול הדלת לא נסגר",
+   "en": "Door lock does not close"
+  },
+  "fault_type": "dry_door",
+  "causes": [
+   "הדלת לא נסגרת",
+   "מתג דלת או תפס תקולים",
+   "חיווט"
+  ],
+  "checks": [
+   "לסגור חזק ולוודא שהתפס תקין",
+   "לבדוק רציפות במתג הדלת",
+   "לבדוק מחבר"
+  ],
+  "parts": [
+   "מתג דלת",
+   "תפס דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Miele. מקור: אתר שירות מקצועי",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "miele",
+  "appliance": "dryer",
+  "code": "F33",
+  "slug": "f33",
+  "variants": [],
+  "meaning": {
+   "he": "מנעול הדלת לא נפתח",
+   "en": "Door lock does not open"
+  },
+  "fault_type": "dry_door",
+  "causes": [
+   "הדלת לא נסגרת",
+   "מתג דלת או תפס תקולים",
+   "חיווט"
+  ],
+  "checks": [
+   "לסגור חזק ולוודא שהתפס תקין",
+   "לבדוק רציפות במתג הדלת",
+   "לבדוק מחבר"
+  ],
+  "parts": [
+   "מתג דלת",
+   "תפס דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Miele. מקור: אתר שירות מקצועי",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://blog.fantasticservices.com/miele-appliance-error-codes/"
+  ],
+  "confidence": "community"
+ }
+]

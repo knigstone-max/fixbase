@@ -1,0 +1,995 @@
+[
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E1",
+  "slug": "e1",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת לחץ גבוה, כל הרכיבים נעצרים",
+   "en": "High pressure protection"
+  },
+  "fault_type": "ac_hp",
+  "causes": [
+   "מעבה מלוכלך או זרימת אוויר חסומה ביחידה החיצונית",
+   "מאוורר יחידה חיצונית לא עובד",
+   "עודף גז",
+   "ברז שירות סגור",
+   "מתג לחץ גבוה או חיווט"
+  ],
+  "checks": [
+   "לנקות את סוללת היחידה החיצונית ולפנות חסימות",
+   "לוודא שהמאוורר החיצוני מסתובב",
+   "לבדוק ברזי שירות פתוחים",
+   "לבדוק מתג לחץ ומחבר בכרטיס"
+  ],
+  "parts": [
+   "מנוע מאוורר חיצוני",
+   "מתג לחץ גבוה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E2",
+  "slug": "e2",
+  "variants": [],
+  "meaning": {
+   "he": "הגנה מפני קפיאה ביחידה הפנימית",
+   "en": "Indoor anti-freeze protection"
+  },
+  "fault_type": "ac_freeze",
+  "causes": [
+   "פילטרים סתומים",
+   "סוללת מאייד מלוכלכת",
+   "מאוורר פנימי איטי",
+   "חיישן צנרת פנימית",
+   "חוסר גז"
+  ],
+  "checks": [
+   "לנקות פילטרים",
+   "לבדוק ניקיון סוללה פנימית",
+   "לבדוק מהירות מאוורר",
+   "למדוד חיישן צנרת"
+  ],
+  "parts": [
+   "חיישן צנרת",
+   "מנוע מאוורר פנימי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E3",
+  "slug": "e3",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת לחץ נמוך במדחס",
+   "en": "Compressor low pressure protection"
+  },
+  "fault_type": "ac_lp",
+  "causes": [
+   "חוסר או דליפת גז",
+   "מתג לחץ נמוך או חיווט",
+   "ברז שירות סגור"
+  ],
+  "checks": [
+   "לבדוק לחצים (טכנאי)",
+   "לבדוק מתג ומחבר",
+   "לאתר דליפה לפני מילוי"
+  ],
+  "parts": [
+   "מתג לחץ נמוך"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E4",
+  "slug": "e4",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת טמפרטורה גבוהה ביציאה מהמדחס",
+   "en": "High discharge temperature"
+  },
+  "fault_type": "ac_discharge",
+  "causes": [
+   "חוסר גז",
+   "מעבה מלוכלך",
+   "חיישן ראש מדחס תקול או לא במקום"
+  ],
+  "checks": [
+   "לבדוק את החיישן ומיקומו",
+   "לנקות מעבה",
+   "בדיקת לחצים"
+  ],
+  "parts": [
+   "חיישן ראש מדחס"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E5",
+  "slug": "e5",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת זרם יתר (מתח לא יציב או נמוך, עומס גבוה)",
+   "en": "AC overcurrent protection"
+  },
+  "fault_type": "ac_current",
+  "causes": [
+   "מתח נמוך או לא יציב",
+   "סוללות מלוכלכות ועומס גבוה",
+   "מנוע מאוורר תקוע",
+   "מדחס"
+  ],
+  "checks": [
+   "למדוד מתח בזמן עבודה",
+   "לנקות סוללות",
+   "לבדוק מאווררים",
+   "למדוד זרם מדחס"
+  ],
+  "parts": [],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E6",
+  "slug": "e6",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בין היחידה הפנימית לחיצונית",
+   "en": "Indoor/outdoor communication fault"
+  },
+  "fault_type": "ac_comm",
+  "causes": [
+   "כבל תקשורת בין היחידות מחובר לא נכון או רופף",
+   "כרטיס פנימי או חיצוני תקול",
+   "כרטיסים לא תואמים"
+  ],
+  "checks": [
+   "לבדוק חיווט בין היחידות לפי הסכמה ולהדק הדקים",
+   "לבדוק מתח בהדקים",
+   "להחליף כרטיס אם החיווט תקין"
+  ],
+  "parts": [
+   "כרטיס יחידה פנימית",
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "בדגמים תלת-פאזיים: לבדוק גם סדר פאזות וחוסר פאזה.",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "E8",
+  "slug": "e8",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן סוללה (דגמים לא-אינוורטר)",
+   "en": "Coil sensor fault (non-inverter)"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "F1",
+  "slug": "f1",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן טמפרטורת החדר מנותק או בקצר",
+   "en": "Room temperature sensor open/short"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "F2",
+  "slug": "f2",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן מאייד (צנרת פנימית) מנותק או בקצר",
+   "en": "Indoor coil sensor open/short"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "F3",
+  "slug": "f3",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן טמפרטורת חוץ מנותק או בקצר",
+   "en": "Outdoor ambient sensor open/short"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "F4",
+  "slug": "f4",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן המעבה ביחידה החיצונית מנותק או בקצר",
+   "en": "Condenser sensor open/short"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "F5",
+  "slug": "f5",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן טמפרטורת הפליטה (ראש מדחס) מנותק או בקצר",
+   "en": "Discharge sensor open/short"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "תדיראן מציינת גם מקרה שבו ראש החיישן לא נמצא בתוך תושבת צינור הנחושת.",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H1",
+  "slug": "h1",
+  "variants": [],
+  "meaning": {
+   "he": "הפשרה. מצב תקין, לא תקלה",
+   "en": "Defrosting (normal)"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H3",
+  "slug": "h3",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת עומס יתר במדחס",
+   "en": "Compressor overload protection"
+  },
+  "fault_type": "ac_comp",
+  "causes": [
+   "חיווט מדחס",
+   "מאוורר חיצוני לא עובד",
+   "מחליף חום מלוכלך",
+   "מדחס או כרטיס תקולים"
+  ],
+  "checks": [
+   "לבדוק חיווט מדחס",
+   "לבדוק מאוורר חיצוני",
+   "לנקות מעבה",
+   "למדוד מדחס"
+  ],
+  "parts": [
+   "מדחס",
+   "כרטיס חיצוני"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H4",
+  "slug": "h4",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת זרם יתר: סביבה חמה, סוללה סתומה, מאוורר",
+   "en": "Overcurrent protection"
+  },
+  "fault_type": "ac_current",
+  "causes": [
+   "מתח נמוך או לא יציב",
+   "סוללות מלוכלכות ועומס גבוה",
+   "מנוע מאוורר תקוע",
+   "מדחס"
+  ],
+  "checks": [
+   "למדוד מתח בזמן עבודה",
+   "לנקות סוללות",
+   "לבדוק מאווררים",
+   "למדוד זרם מדחס"
+  ],
+  "parts": [],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H5",
+  "slug": "h5",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת מודול IPM בכרטיס החיצוני",
+   "en": "IPM module protection"
+  },
+  "fault_type": "ac_ipm",
+  "causes": [
+   "מודול IPM בכרטיס החיצוני תקול או מתחמם",
+   "משחה תרמית חסרה",
+   "מתח נמוך",
+   "מדחס"
+  ],
+  "checks": [
+   "לבדוק מתח",
+   "לבדוק משחה תרמית וצלעות קירור",
+   "למדוד סלילי מדחס",
+   "להחליף כרטיס חיצוני"
+  ],
+  "parts": [
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H6",
+  "slug": "h6",
+  "variants": [],
+  "meaning": {
+   "he": "אין משוב ממנוע המאוורר הפנימי",
+   "en": "No feedback from indoor fan motor"
+  },
+  "fault_type": "ac_fan_in",
+  "causes": [
+   "מנוע מאוורר פנימי תקול",
+   "מחבר משוב רופף",
+   "להב שמתחכך",
+   "כרטיס פנימי"
+  ],
+  "checks": [
+   "לסובב את הטורבינה ביד",
+   "לבדוק מחברי מנוע",
+   "למדוד מתח הפעלה"
+  ],
+  "parts": [
+   "מנוע מאוורר פנימי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "H7",
+  "slug": "h7",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת מדחס",
+   "en": "Compressor protection"
+  },
+  "fault_type": "ac_comp",
+  "causes": [
+   "חיווט מדחס",
+   "מאוורר חיצוני לא עובד",
+   "מחליף חום מלוכלך",
+   "מדחס או כרטיס תקולים"
+  ],
+  "checks": [
+   "לבדוק חיווט מדחס",
+   "לבדוק מאוורר חיצוני",
+   "לנקות מעבה",
+   "למדוד מדחס"
+  ],
+  "parts": [
+   "מדחס",
+   "כרטיס חיצוני"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "U1",
+  "slug": "u1",
+  "variants": [],
+  "meaning": {
+   "he": "חוסר פאזה למדחס",
+   "en": "Compressor phase loss"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "EE",
+  "slug": "ee",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת פרמטרים (EEPROM)",
+   "en": "Parameter (EEPROM) fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "P7",
+  "slug": "p7",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת דרייבר ביחידה החיצונית",
+   "en": "Outdoor driver protection"
+  },
+  "fault_type": "ac_ipm",
+  "causes": [
+   "מודול IPM בכרטיס החיצוני תקול או מתחמם",
+   "משחה תרמית חסרה",
+   "מתח נמוך",
+   "מדחס"
+  ],
+  "checks": [
+   "לבדוק מתח",
+   "לבדוק משחה תרמית וצלעות קירור",
+   "למדוד סלילי מדחס",
+   "להחליף כרטיס חיצוני"
+  ],
+  "parts": [
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "U3",
+  "slug": "u3",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת מתח DC בכרטיס",
+   "en": "DC bus voltage protection"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "EU",
+  "slug": "eu",
+  "variants": [],
+  "meaning": {
+   "he": "תדר המדחס נמוך ולא עולה",
+   "en": "Compressor frequency limited"
+  },
+  "fault_type": "ac_ipm",
+  "causes": [
+   "מודול IPM בכרטיס החיצוני תקול או מתחמם",
+   "משחה תרמית חסרה",
+   "מתח נמוך",
+   "מדחס"
+  ],
+  "checks": [
+   "לבדוק מתח",
+   "לבדוק משחה תרמית וצלעות קירור",
+   "למדוד סלילי מדחס",
+   "להחליף כרטיס חיצוני"
+  ],
+  "parts": [
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "U7",
+  "slug": "u7",
+  "variants": [],
+  "meaning": {
+   "he": "מצב חימום לא עובד (שסתום ארבע-דרכי)",
+   "en": "Heating mode not working (4-way valve)"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "שסתום ארבע-דרכי",
+   "סליל שסתום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "FH",
+  "slug": "fh",
+  "variants": [],
+  "meaning": {
+   "he": "תדר מדחס נמוך בגלל הגנת קפיאה ביחידה הפנימית",
+   "en": "Low compressor frequency (anti-freeze)"
+  },
+  "fault_type": "ac_freeze",
+  "causes": [
+   "פילטרים סתומים",
+   "סוללת מאייד מלוכלכת",
+   "מאוורר פנימי איטי",
+   "חיישן צנרת פנימית",
+   "חוסר גז"
+  ],
+  "checks": [
+   "לנקות פילטרים",
+   "לבדוק ניקיון סוללה פנימית",
+   "לבדוק מהירות מאוורר",
+   "למדוד חיישן צנרת"
+  ],
+  "parts": [
+   "חיישן צנרת",
+   "מנוע מאוורר פנימי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "tadiran",
+  "appliance": "ac",
+  "code": "C5",
+  "slug": "c5",
+  "variants": [],
+  "meaning": {
+   "he": "כיפת הג'מפר בכרטיס חסרה או לא תקינה",
+   "en": "Jumper cap fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מזגנים עיליים של תדיראן. רוב הקודים מטבלת האינוורטר; E8 ו-C5 מטבלת הדגמים הלא-אינוורטר (ON/OFF)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.tadiran-group.co.il/eror-code-inverter-top-ac/",
+   "https://www.tadiran-group.co.il/eror-code-top-ac/",
+   "https://www.tadiran-group.co.il/multi-eror-code/"
+  ],
+  "confidence": "official"
+ }
+]

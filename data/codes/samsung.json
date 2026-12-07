@@ -1,0 +1,2940 @@
+[
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "4C",
+  "slug": "4c",
+  "variants": [
+   "4E",
+   "nF",
+   "1 4C",
+   "E1"
+  ],
+  "meaning": {
+   "he": "אין מילוי מים או שהמילוי איטי מדי",
+   "en": "Water not filling"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "4C2",
+  "slug": "4c2",
+  "variants": [
+   "4E2",
+   "14C2",
+   "nF1",
+   "CE"
+  ],
+  "meaning": {
+   "he": "מים חמים מדי בכניסה הקרה. כמעט תמיד צינורות חם/קר הפוכים",
+   "en": "Cold inlet water too hot (hoses swapped)"
+  },
+  "fault_type": "inlet_hot",
+  "causes": [
+   "צינורות חם וקר מחוברים הפוך",
+   "דוד או מערכת סולארית שמספקים מים חמים מאוד לכניסה הקרה"
+  ],
+  "checks": [
+   "לוודא שהצינור הקר מחובר לכניסה הקרה (בדרך כלל כחול לכחול)",
+   "לבדוק בכוס את טמפרטורת המים מהברז הקר"
+  ],
+  "parts": [
+   "צינור כניסה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "5C",
+  "slug": "5c",
+  "variants": [
+   "5E",
+   "SE",
+   "SC",
+   "nd",
+   "E2",
+   "1 5C"
+  ],
+  "meaning": {
+   "he": "המים לא מתנקזים או מתנקזים לאט",
+   "en": "Water not draining"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "E2 משמש בחלק מהדגמים כקוד ניקוז ובחלק כקוד לחצן תקוע. לבדוק בספר הדגם.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "LC",
+  "slug": "lc",
+  "variants": [
+   "LE",
+   "LE1",
+   "LC1",
+   "E9",
+   "11E",
+   "1 LC"
+  ],
+  "meaning": {
+   "he": "זוהו מים במקום לא תקין (חיישן נזילה)",
+   "en": "Water leak detected"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "1C",
+  "slug": "1c",
+  "variants": [
+   "1E",
+   "1 1C"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן מפלס מים",
+   "en": "Water level sensor error"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "בעמוד של Samsung US הקודים 1C/1E מופיעים יחד עם LC/LE כ'מפלס או נזילה'.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "bE2",
+  "slug": "be2",
+  "variants": [
+   "E2",
+   "6E2",
+   "BE2",
+   "8E2"
+  ],
+  "meaning": {
+   "he": "לחצן בלוח תקוע או לחוץ ברציפות",
+   "en": "Jammed button"
+  },
+  "fault_type": "button",
+  "causes": [
+   "לחצן תקוע או לחוץ ברציפות",
+   "לחות או נוזל בלוח המקשים",
+   "כרטיס תצוגה תקול"
+  ],
+  "checks": [
+   "לכבות ולגעת בכל לחצן בנפרד, להזיז אותו מצד לצד",
+   "לייבש את הלוח (אחרי ניקוי בתרסיס, למשל)",
+   "אם חוזר: להחליף כרטיס תצוגה"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "לוח מקשים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "בחלק מהדגמים BE2/8E2 הוא תקלת חיישן רטט (MEMS) ולא לחצן.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "9C1",
+  "slug": "9c1",
+  "variants": [
+   "9C2",
+   "9E1",
+   "9E2",
+   "UC",
+   "PF",
+   "2E",
+   "19C1",
+   "19C2"
+  ],
+  "meaning": {
+   "he": "מתח אספקה לא תקין",
+   "en": "Voltage error"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "3E משמש בחלק מהדגמים כקוד מתח ובחלק כקוד מנוע.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "dC",
+  "slug": "dc",
+  "variants": [
+   "dE",
+   "dE1",
+   "dE2",
+   "dC1",
+   "dS",
+   "d5",
+   "FL",
+   "LO",
+   "L0",
+   "dL",
+   "ED",
+   "1 dC",
+   "1dC4",
+   "1dC1"
+  ],
+  "meaning": {
+   "he": "הדלת לא מזוהה כסגורה ונעולה",
+   "en": "Door error"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "בחלק מהדגמים (בעיקר פתח עליון) dC פירושו עומס לא מאוזן. ב-FlexWash, 1dC4 מופיע כשחסר כפתור הגומי ליד התפס העליון.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "SdC",
+  "slug": "sdc",
+  "variants": [
+   "5dC"
+  ],
+  "meaning": {
+   "he": "תקלת מגירת חומר כביסה",
+   "en": "Detergent drawer error"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "SUd",
+  "slug": "sud",
+  "variants": [
+   "5UD",
+   "Sd",
+   "5d",
+   "SUdS",
+   "5Ud5"
+  ],
+  "meaning": {
+   "he": "עודף קצף",
+   "en": "Excessive suds"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "ddC",
+  "slug": "ddc",
+  "variants": [
+   "dC3"
+  ],
+  "meaning": {
+   "he": "דלת AddWash נפתחה או לא נסגרה בזמן פעולה",
+   "en": "AddWash door error"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "Ub",
+  "slug": "ub",
+  "variants": [
+   "UE",
+   "U6",
+   "Ur",
+   "E4",
+   "1 Ub",
+   "1U6"
+  ],
+  "meaning": {
+   "he": "עומס לא מאוזן, אין סחיטה",
+   "en": "Unbalanced load"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "בחלק מהדגמים גם dc מסמן עומס לא מאוזן.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "3E",
+  "slug": "3e",
+  "variants": [
+   "3C",
+   "E3",
+   "1 3C"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע",
+   "en": "Motor error"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "בחלק מהדגמים 3E הוא קוד מתח.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "AE",
+  "slug": "ae",
+  "variants": [
+   "AC",
+   "AE6",
+   "AC6",
+   "AE5",
+   "AC5",
+   "AE4",
+   "AC4",
+   "AE3",
+   "AC3",
+   "AEb",
+   "ACb",
+   "1 AC"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת בין הכרטיסים",
+   "en": "Communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "8E",
+  "slug": "8e",
+  "variants": [
+   "8E1",
+   "8C",
+   "BE",
+   "BE1",
+   "BC",
+   "8C1",
+   "BC1",
+   "18C1",
+   "1 8C"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן רטט (MEMS)",
+   "en": "Vibration (MEMS) sensor error"
+  },
+  "fault_type": "vibration",
+  "causes": [
+   "חיישן רטט (MEMS) תקול או מחבר רופף",
+   "רטט חריג אמיתי מבולמים שחוקים"
+  ],
+  "checks": [
+   "לנתק חשמל ולהפעיל שוב",
+   "לבדוק מחבר החיישן",
+   "לבדוק בולמים ופילוס"
+  ],
+  "parts": [
+   "חיישן רטט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "tE",
+  "slug": "te",
+  "variants": [
+   "tE1",
+   "tC"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה",
+   "en": "Temperature sensor error"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "HE",
+  "slug": "he",
+  "variants": [
+   "HC",
+   "HE1",
+   "Hr",
+   "1 HC"
+  ],
+  "meaning": {
+   "he": "תקלת חימום",
+   "en": "Heater error"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "PE",
+  "slug": "pe",
+  "variants": [
+   "PC"
+  ],
+  "meaning": {
+   "he": "שגיאת מיקום מצמד (מכונות פתח עליון)",
+   "en": "Clutch position error"
+  },
+  "fault_type": "clutch",
+  "causes": [
+   "מצמד או מנגנון החלפת מצב תקול (מכונות פתח עליון)",
+   "חיישן מיקום המצמד",
+   "חיווט"
+  ],
+  "checks": [
+   "לנתק חשמל ולהפעיל שוב",
+   "לבדוק את מנוע המצמד ואת המחבר שלו"
+  ],
+  "parts": [
+   "מכלול מצמד"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "PE1",
+  "slug": "pe1",
+  "variants": [
+   "PC1"
+  ],
+  "meaning": {
+   "he": "שגיאת אות Hall של המצמד",
+   "en": "Clutch Hall signal error"
+  },
+  "fault_type": "clutch",
+  "causes": [
+   "מצמד או מנגנון החלפת מצב תקול (מכונות פתח עליון)",
+   "חיישן מיקום המצמד",
+   "חיווט"
+  ],
+  "checks": [
+   "לנתק חשמל ולהפעיל שוב",
+   "לבדוק את מנוע המצמד ואת המחבר שלו"
+  ],
+  "parts": [
+   "מכלול מצמד"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "SF",
+  "slug": "sf",
+  "variants": [
+   "5F",
+   "SF1",
+   "SF2",
+   "SF3",
+   "5F1",
+   "5F2",
+   "5F3"
+  ],
+  "meaning": {
+   "he": "שגיאת מערכת",
+   "en": "System error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "Sr",
+  "slug": "sr",
+  "variants": [
+   "5r"
+  ],
+  "meaning": {
+   "he": "שגיאת ממסר מערכת",
+   "en": "System relay error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "bE",
+  "slug": "be",
+  "variants": [
+   "6E"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן מהירות המנוע",
+   "en": "Motor speed sensor error"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "9C6",
+  "slug": "9c6",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מעגל טמפרטורה גבוהה",
+   "en": "High temperature circuit error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "9C7",
+  "slug": "9c7",
+  "variants": [
+   "9C8"
+  ],
+  "meaning": {
+   "he": "זרם יתר במעגל ההנעה (חומרה/תוכנה)",
+   "en": "Overcurrent error (hardware/software)"
+  },
+  "fault_type": "motor_current",
+  "causes": [
+   "קצר או זליגה בחיווט המנוע",
+   "מחבר רופף או רטוב",
+   "עומס יתר על המנוע",
+   "נחשול מתח",
+   "מודול אינוורטר תקול"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק מחברים במנוע ובכרטיס, כולל סימני מים",
+   "למדוד בידוד בין סלילי המנוע לגוף",
+   "אם חוזר מיד בהתחלת סיבוב, לבדוק מנוע ומודול הנעה"
+  ],
+  "parts": [
+   "מנוע",
+   "מודול אינוורטר",
+   "רתמת מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "washer",
+  "code": "Cb",
+  "slug": "cb",
+  "variants": [
+   "C6"
+  ],
+  "meaning": {
+   "he": "מצב כיול. לא תקלה, המכונה מכיילת את עצמה",
+   "en": "Calibration mode (not a fault)"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מכונות כביסה Samsung פתח חזית ופתח עליון (כולל AddWash, EcoBubble, Bespoke AI)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10000997/",
+   "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/",
+   "https://www.samsung.com/ph/support/home-appliances/samsung-front-load-washer-error-codes/",
+   "https://www.samsung.com/au/support/home-appliances/samsung-washing-machine-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "9C1",
+  "slug": "9c1",
+  "variants": [
+   "9E",
+   "2E",
+   "9E1"
+  ],
+  "meaning": {
+   "he": "מתח אספקה לא תקין",
+   "en": "Abnormal supply voltage"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "bE",
+  "slug": "be",
+  "variants": [
+   "bE2",
+   "bC2",
+   "6E",
+   "6E2",
+   "6C2"
+  ],
+  "meaning": {
+   "he": "לחצן בלוח תקוע",
+   "en": "Jammed button"
+  },
+  "fault_type": "button",
+  "causes": [
+   "לחצן תקוע או לחוץ ברציפות",
+   "לחות או נוזל בלוח המקשים",
+   "כרטיס תצוגה תקול"
+  ],
+  "checks": [
+   "לכבות ולגעת בכל לחצן בנפרד, להזיז אותו מצד לצד",
+   "לייבש את הלוח (אחרי ניקוי בתרסיס, למשל)",
+   "אם חוזר: להחליף כרטיס תצוגה"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "לוח מקשים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "dC",
+  "slug": "dc",
+  "variants": [
+   "dE",
+   "dF",
+   "do",
+   "d0",
+   "1 dC",
+   "1 dF"
+  ],
+  "meaning": {
+   "he": "תקלת דלת, תפס או חיישן דלת",
+   "en": "Door error"
+  },
+  "fault_type": "dry_door",
+  "causes": [
+   "הדלת לא נסגרת",
+   "מתג דלת או תפס תקולים",
+   "חיווט"
+  ],
+  "checks": [
+   "לסגור חזק ולוודא שהתפס תקין",
+   "לבדוק רציפות במתג הדלת",
+   "לבדוק מחבר"
+  ],
+  "parts": [
+   "מתג דלת",
+   "תפס דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tS",
+  "slug": "ts",
+  "variants": [
+   "t5",
+   "tC",
+   "tO",
+   "t0",
+   "tE",
+   "tE3",
+   "tC5",
+   "tCS",
+   "1 tC",
+   "1tC5",
+   "1tCS"
+  ],
+  "meaning": {
+   "he": "תקלת טמפרטורה או חיישן טמפרטורה",
+   "en": "Temperature sensor error"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "מסנן מוך או צינור פליטה סתומים",
+   "חיישן טמפרטורה (תרמיסטור) תקול",
+   "חיווט או מחבר",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסנן מוך ואת כל צינור הפליטה עד היציאה החוצה",
+   "למדוד את התרמיסטור ולהשוות לטבלה",
+   "לבדוק רתמה בין החיישן לכרטיס"
+  ],
+  "parts": [
+   "תרמיסטור",
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "ב-Samsung, F הפוכה בתצוגה נקראת t.",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "HC",
+  "slug": "hc",
+  "variants": [
+   "hE",
+   "HC4",
+   "1 HC"
+  ],
+  "meaning": {
+   "he": "המייבש מתחמם יותר מדי (ולפעמים חימום חלש במתח נמוך)",
+   "en": "Heating error / overheating"
+  },
+  "fault_type": "dry_overheat",
+  "causes": [
+   "צינור פליטה או מסנן מוך סתומים",
+   "טרמוסטט מחזורי או הגבלה תקולים",
+   "גוף חימום שנוגע במארז או מקוצר",
+   "במכשיר חשמלי: מתח נמוך גורם לחימום חלש"
+  ],
+  "checks": [
+   "לנקות את מסלול האוויר כולו ולמדוד זרימה ביציאה",
+   "לבדוק טרמוסטטים ונתיך תרמי ברציפות",
+   "לבדוק את גוף החימום והבידוד שלו"
+  ],
+  "parts": [
+   "נתיך תרמי",
+   "טרמוסטט הגבלה",
+   "גוף חימום"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "AC",
+  "slug": "ac",
+  "variants": [
+   "Et",
+   "AE",
+   "EEE",
+   "AE3",
+   "AE4",
+   "AE5",
+   "E3",
+   "1 AC"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת בין רכיבים",
+   "en": "Communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "FC",
+  "slug": "fc",
+  "variants": [
+   "FE",
+   "1 FC"
+  ],
+  "meaning": {
+   "he": "תדר רשת לא תקין",
+   "en": "Invalid power frequency"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "Clg",
+  "slug": "clg",
+  "variants": [
+   "Cl9",
+   "Cg"
+  ],
+  "meaning": {
+   "he": "בדיקת חסימת פליטה: הצינור חסום",
+   "en": "Vent blockage test: clogged"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "C80",
+  "slug": "c80",
+  "variants": [
+   "C8o",
+   "C8"
+  ],
+  "meaning": {
+   "he": "בדיקת חסימת פליטה: בערך 80% חסום",
+   "en": "Vent test: about 80% blocked"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "C90",
+  "slug": "c90",
+  "variants": [
+   "C9o",
+   "C9"
+  ],
+  "meaning": {
+   "he": "בדיקת חסימת פליטה: מעל 90% חסום",
+   "en": "Vent test: over 90% blocked"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "C1",
+  "slug": "c1",
+  "variants": [
+   "CL1"
+  ],
+  "meaning": {
+   "he": "בבדיקת פליטה זוהתה כביסה בתוף",
+   "en": "Laundry detected during vent test"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "Ct",
+  "slug": "ct",
+  "variants": [],
+  "meaning": {
+   "he": "טמפרטורת החדר מתחת לאפס או מעל 40°C בזמן בדיקה",
+   "en": "Room temperature out of range for test"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "3C",
+  "slug": "3c",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מנוע",
+   "en": "Motor error"
+  },
+  "fault_type": "dry_motor",
+  "causes": [
+   "רצועה קרועה",
+   "גלגלת מתיחה תקועה",
+   "מנוע תקול",
+   "עומס כבד מדי",
+   "גלגלי תוף תפוסים"
+  ],
+  "checks": [
+   "לסובב את התוף ביד: מסתובב בקלות מדי = רצועה",
+   "לבדוק גלגלת מתיחה וגלגלי תמיכה",
+   "למדוד את המנוע ואת הקבל שלו אם יש"
+  ],
+  "parts": [
+   "רצועה",
+   "גלגלת מתיחה",
+   "מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "oD",
+  "slug": "od",
+  "variants": [],
+  "meaning": {
+   "he": "חריגה בזמן הייבוש",
+   "en": "Dry time error"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "HC2",
+  "slug": "hc2",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת הצתה (מייבש גז)",
+   "en": "Gas ignition error"
+  },
+  "fault_type": "dry_gas",
+  "causes": [
+   "ברז גז סגור או לחץ נמוך",
+   "מצת חלש או שבור",
+   "סלילי שסתום הגז",
+   "חיישן להבה"
+  ],
+  "checks": [
+   "לוודא שהגז פתוח",
+   "לצפות במצת: נדלק ואין להבה = סלילים",
+   "למדוד את המצת ואת חיישן הלהבה"
+  ],
+  "parts": [
+   "מצת",
+   "סלילי שסתום גז",
+   "חיישן להבה"
+  ],
+  "safety": [
+   "במכשיר גז: לסגור את ברז הגז לפני כל עבודה. ריח גז = לצאת, לאוורר, לא להדליק חשמל, להזמין טכנאי גז מוסמך.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "1E",
+  "slug": "1e",
+  "variants": [
+   "IE"
+  ],
+  "meaning": {
+   "he": "בדגמי WaterWall: מים לא עוברים דרך המסנן. בדגמים עם זרועות: טמפרטורת חימום גבוהה",
+   "en": "WaterWall: clogged filter; rotary: heater over-temp"
+  },
+  "fault_type": "dw_filter",
+  "causes": [
+   "מסנן מלוכלך או סתום",
+   "שאריות מזון בבור הניקוז",
+   "מסנן לא ננעל במקום"
+  ],
+  "checks": [
+   "להוציא את המסנן, לשטוף במים חמים ומברשת רכה",
+   "לנקות את בור הניקוז מתחת למסנן",
+   "להחזיר ולנעול עד הסימון"
+  ],
+  "parts": [
+   "מסנן"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "אותו קוד, שתי משמעויות: WaterWall = מסנן סתום, זרועות ריסוס = חימום גבוה.",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "3C",
+  "slug": "3c",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת משאבת שטיפה",
+   "en": "Wash pump error"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "3E",
+  "slug": "3e",
+  "variants": [],
+  "meaning": {
+   "he": "מים חמים מדי בכניסה",
+   "en": "Supply water too hot"
+  },
+  "fault_type": "inlet_hot",
+  "causes": [
+   "צינורות חם וקר מחוברים הפוך",
+   "דוד או מערכת סולארית שמספקים מים חמים מאוד לכניסה הקרה"
+  ],
+  "checks": [
+   "לבדוק את טמפרטורת המים בכניסה",
+   "לוודא שהמדיח לא מחובר ליציאה של דוד שמוציאה מים רותחים"
+  ],
+  "parts": [
+   "צינור כניסה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "4C",
+  "slug": "4c",
+  "variants": [
+   "4E"
+  ],
+  "meaning": {
+   "he": "בעיית אספקת מים (לחץ או טמפרטורה)",
+   "en": "Water supply error"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "5C",
+  "slug": "5c",
+  "variants": [
+   "SC",
+   "5E",
+   "SE",
+   "SR"
+  ],
+  "meaning": {
+   "he": "בעיית ניקוז",
+   "en": "Drain error"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "7E",
+  "slug": "7e",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תנועת רפלקטור WaterWall",
+   "en": "WaterWall reflector error"
+  },
+  "fault_type": "dw_zone",
+  "causes": [
+   "חסימה בזרוע ריסוס או במסלול האזורי",
+   "מנוע אזור תקול"
+  ],
+  "checks": [
+   "לסובב את הזרועות ביד ולנקות חורים",
+   "להפעיל בלי האפשרות המיוחדת ולראות אם הקוד נעלם"
+  ],
+  "parts": [
+   "זרוע ריסוס"
+  ],
+  "safety": [],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "9E",
+  "slug": "9e",
+  "variants": [],
+  "meaning": {
+   "he": "מפלס מים נמוך",
+   "en": "Low water level"
+  },
+  "fault_type": "dw_level_low",
+  "causes": [
+   "כלים הפוכים שאוספים מים",
+   "כלים שחוסמים את פתח הכניסה בדופן",
+   "לחץ מים נמוך",
+   "קצף"
+  ],
+  "checks": [
+   "לסדר כלים קעורים הפוך",
+   "לבדוק שהפתח בדופן חופשי",
+   "לבדוק זרימת מים"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "bE",
+  "slug": "be",
+  "variants": [
+   "6E"
+  ],
+  "meaning": {
+   "he": "לחצן תקוע",
+   "en": "Button error"
+  },
+  "fault_type": "button",
+  "causes": [
+   "לחצן תקוע או לחוץ ברציפות",
+   "לחות או נוזל בלוח המקשים",
+   "כרטיס תצוגה תקול"
+  ],
+  "checks": [
+   "לכבות ולגעת בכל לחצן בנפרד, להזיז אותו מצד לצד",
+   "לייבש את הלוח (אחרי ניקוי בתרסיס, למשל)",
+   "אם חוזר: להחליף כרטיס תצוגה"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "לוח מקשים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "CE",
+  "slug": "ce",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בלוח הבקרה",
+   "en": "Communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "HC",
+  "slug": "hc",
+  "variants": [],
+  "meaning": {
+   "he": "טמפרטורת גוף חימום גבוהה",
+   "en": "Heater over-temperature"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "HE",
+  "slug": "he",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חימום",
+   "en": "Heater error"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "LC",
+  "slug": "lc",
+  "variants": [
+   "LE"
+  ],
+  "meaning": {
+   "he": "זוהתה נזילה",
+   "en": "Leak detected"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "בדגמי WaterWall הקוד יכול להופיע גם כשהרפלקטור חסום.",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "OC",
+  "slug": "oc",
+  "variants": [
+   "0C",
+   "oE"
+  ],
+  "meaning": {
+   "he": "מפלס מים גבוה מדי",
+   "en": "Over-level water"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "PC",
+  "slug": "pc",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת Zone Wash",
+   "en": "Zone Wash error"
+  },
+  "fault_type": "dw_zone",
+  "causes": [
+   "חסימה בזרוע ריסוס או במסלול האזורי",
+   "מנוע אזור תקול"
+  ],
+  "checks": [
+   "לסובב את הזרועות ביד ולנקות חורים",
+   "להפעיל בלי האפשרות המיוחדת ולראות אם הקוד נעלם"
+  ],
+  "parts": [
+   "זרוע ריסוס"
+  ],
+  "safety": [],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "PE",
+  "slug": "pe",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת פונקציית חצי עומס",
+   "en": "Half load function error"
+  },
+  "fault_type": "dw_zone",
+  "causes": [
+   "חסימה בזרוע ריסוס או במסלול האזורי",
+   "מנוע אזור תקול"
+  ],
+  "checks": [
+   "לסובב את הזרועות ביד ולנקות חורים",
+   "להפעיל בלי האפשרות המיוחדת ולראות אם הקוד נעלם"
+  ],
+  "parts": [
+   "זרוע ריסוס"
+  ],
+  "safety": [],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dishwasher",
+  "code": "tE",
+  "slug": "te",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה",
+   "en": "Temperature sensor error"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Samsung (WaterWall, Zone Wash, דגמים רגילים)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10004499/",
+   "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dishwasher/",
+   "https://www.samsung.com/uk/support/home-appliances/displayed-information-codes-on-my-dishwasher/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "21E",
+  "slug": "21e",
+  "variants": [
+   "21C"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מקפיא (לרוב קרח סביב המאוורר)",
+   "en": "Freezer fan error"
+  },
+  "fault_type": "fr_evap_fan",
+  "causes": [
+   "קרח סביב מאוורר המאייד (דלת פתוחה, אטם פגום, כשל הפשרה)",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לבדוק שהדלתות נסגרות ושהאטם שלם (בדיקת דף נייר)",
+   "להפשיר ידנית: לנתק ולהשאיר דלתות פתוחות 8-24 שעות",
+   "אם חוזר אחרי הפשרה: לבדוק מערכת הפשרה ומנוע המאוורר"
+  ],
+  "parts": [
+   "מנוע מאוורר מאייד",
+   "אטם דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "22E",
+  "slug": "22e",
+  "variants": [
+   "22C"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מקרר",
+   "en": "Fridge fan error"
+  },
+  "fault_type": "fr_evap_fan",
+  "causes": [
+   "קרח סביב מאוורר המאייד (דלת פתוחה, אטם פגום, כשל הפשרה)",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לבדוק שהדלתות נסגרות ושהאטם שלם (בדיקת דף נייר)",
+   "להפשיר ידנית: לנתק ולהשאיר דלתות פתוחות 8-24 שעות",
+   "אם חוזר אחרי הפשרה: לבדוק מערכת הפשרה ומנוע המאוורר"
+  ],
+  "parts": [
+   "מנוע מאוורר מאייד",
+   "אטם דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "23E",
+  "slug": "23e",
+  "variants": [
+   "23C"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מעבה",
+   "en": "Condenser fan error"
+  },
+  "fault_type": "fr_cond_fan",
+  "causes": [
+   "מאוורר מעבה תקוע באבק או בחפץ",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לנתק חשמל ולנקות אבק מהמעבה ומהמאוורר בחלק האחורי התחתון",
+   "לסובב את המאוורר ביד",
+   "לבדוק מתח למנוע בזמן עבודת המדחס"
+  ],
+  "parts": [
+   "מנוע מאוורר מעבה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "5E",
+  "slug": "5e",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן הפשרה במקרר",
+   "en": "Fridge defrost sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "חיישן הפשרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "8E",
+  "slug": "8e",
+  "variants": [
+   "8C"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן מכונת קרח (במקפיא)",
+   "en": "Ice maker (freezer) sensor error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "14E",
+  "slug": "14e",
+  "variants": [
+   "14C"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן מכונת קרח",
+   "en": "Ice maker sensor error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "33E",
+  "slug": "33e",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת גוף חימום בצינור הקרח",
+   "en": "Ice pipe heater error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "39E",
+  "slug": "39e",
+  "variants": [
+   "39C"
+  ],
+  "meaning": {
+   "he": "תקלת פעולה במכונת הקרח",
+   "en": "Ice maker function error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "40E",
+  "slug": "40e",
+  "variants": [
+   "40C"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר תא הקרח",
+   "en": "Ice room fan error"
+  },
+  "fault_type": "fr_evap_fan",
+  "causes": [
+   "קרח סביב מאוורר המאייד (דלת פתוחה, אטם פגום, כשל הפשרה)",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לבדוק שהדלתות נסגרות ושהאטם שלם (בדיקת דף נייר)",
+   "להפשיר ידנית: לנתק ולהשאיר דלתות פתוחות 8-24 שעות",
+   "אם חוזר אחרי הפשרה: לבדוק מערכת הפשרה ומנוע המאוורר"
+  ],
+  "parts": [
+   "מנוע מאוורר מאייד",
+   "אטם דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "84C",
+  "slug": "84c",
+  "variants": [
+   "84E"
+  ],
+  "meaning": {
+   "he": "מדחס נעול",
+   "en": "Compressor lock"
+  },
+  "fault_type": "fr_compressor",
+  "causes": [
+   "מדחס לא מתניע (נעול)",
+   "ממסר התנעה/כרטיס אינוורטר תקולים",
+   "מתח נמוך",
+   "מדחס תקול"
+  ],
+  "checks": [
+   "למדוד מתח בשקע",
+   "לבדוק כרטיס אינוורטר וחיבורי המדחס",
+   "למדוד סלילי מדחס",
+   "תיקון מדחס רק לטכנאי קירור"
+  ],
+  "parts": [
+   "כרטיס אינוורטר",
+   "ממסר התנעה",
+   "מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "85C",
+  "slug": "85c",
+  "variants": [],
+  "meaning": {
+   "he": "אזהרת מתח נמוך (בדרך כלל אחרי ירידת מתח קצרה)",
+   "en": "Low voltage warning"
+  },
+  "fault_type": "fr_voltage",
+  "causes": [
+   "הפסקת חשמל קצרה או ירידת מתח",
+   "נחשול"
+  ],
+  "checks": [
+   "לנתק לדקה ולחבר שוב",
+   "אם חוזר: למדוד מתח ולבדוק את השקע"
+  ],
+  "parts": [],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "83E",
+  "slug": "83e",
+  "variants": [
+   "85E",
+   "86E",
+   "88 88"
+  ],
+  "meaning": {
+   "he": "תקלת חשמל או מתח",
+   "en": "Power or voltage error"
+  },
+  "fault_type": "fr_voltage",
+  "causes": [
+   "הפסקת חשמל קצרה או ירידת מתח",
+   "נחשול"
+  ],
+  "checks": [
+   "לנתק לדקה ולחבר שוב",
+   "אם חוזר: למדוד מתח ולבדוק את השקע"
+  ],
+  "parts": [],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "PC Er",
+  "slug": "pc-er",
+  "variants": [
+   "PC CH"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת (בדרך כלל רתמה בציר הדלת)",
+   "en": "Communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "OF OF",
+  "slug": "of-of",
+  "variants": [
+   "O FF",
+   "OFF OFF"
+  ],
+  "meaning": {
+   "he": "מצב תצוגה (Demo): הקירור כבוי",
+   "en": "Cooling off / demo mode"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [
+   "ללחוץ ולהחזיק את שני הלחצנים העליונים בצד שמאל של הפאנל 5-8 שניות עד צפצוף"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מקררי Samsung (French Door, Side by Side, Family Hub, Bespoke)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+  ],
+  "confidence": "official"
+ }
+]

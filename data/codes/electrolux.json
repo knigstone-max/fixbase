@@ -1,0 +1,2793 @@
+[
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E10",
+  "slug": "e10",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות אספקת מים",
+   "en": "Water supply problem (group)"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E11",
+  "slug": "e11",
+  "variants": [],
+  "meaning": {
+   "he": "קושי במילוי מים בכביסה (חריגה בזמן מילוי)",
+   "en": "Water fill difficulty (wash)"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E12",
+  "slug": "e12",
+  "variants": [],
+  "meaning": {
+   "he": "קושי במילוי מים בייבוש (מכונה משולבת)",
+   "en": "Water fill difficulty (drying, washer-dryer)"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E13",
+  "slug": "e13",
+  "variants": [],
+  "meaning": {
+   "he": "נזילת מים: חריגה בזמן המילוי הכולל",
+   "en": "Water leakage (total fill time exceeded)"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E20",
+  "slug": "e20",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות ניקוז",
+   "en": "Draining problem (group)"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E21",
+  "slug": "e21",
+  "variants": [],
+  "meaning": {
+   "he": "קושי בניקוז בזמן כביסה",
+   "en": "Drain difficulty (wash)"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E22",
+  "slug": "e22",
+  "variants": [],
+  "meaning": {
+   "he": "קושי בניקוז בזמן ייבוש (מכונה משולבת)",
+   "en": "Drain difficulty (drying)"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E23",
+  "slug": "e23",
+  "variants": [],
+  "meaning": {
+   "he": "טריאק משאבת הניקוז תקול",
+   "en": "Drain pump triac fault"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E24",
+  "slug": "e24",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל חישת טריאק המשאבה",
+   "en": "Drain pump triac sensing fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E30",
+  "slug": "e30",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות חיישן מפלס",
+   "en": "Water pressure sensor problem (group)"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E31",
+  "slug": "e31",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל חיישן הלחץ האלקטרוני (תדר מחוץ לטווח)",
+   "en": "Electronic pressure switch circuit fault"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E32",
+  "slug": "e32",
+  "variants": [],
+  "meaning": {
+   "he": "כיול חיישן לחץ לא תקין (אות לא יציב בניקוז)",
+   "en": "Pressure switch calibration error"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E35",
+  "slug": "e35",
+  "variants": [],
+  "meaning": {
+   "he": "גלישת מים (מפלס גבוה מדי)",
+   "en": "Water overflow"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E38",
+  "slug": "e38",
+  "variants": [],
+  "meaning": {
+   "he": "תא הלחץ חסום: המפלס לא משתנה בסיבוב התוף",
+   "en": "Pressure chamber blocked"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "רצועת מנוע קרועה",
+   "תא הלחץ או צינורית החיישן סתומים"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E3A",
+  "slug": "e3a",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בחישת ממסר גוף החימום",
+   "en": "Heater relay sensing fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E40",
+  "slug": "e40",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות נעילת דלת",
+   "en": "Door lock problem (group)"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E41",
+  "slug": "e41",
+  "variants": [],
+  "meaning": {
+   "he": "הדלת פתוחה (אחרי 15 שניות)",
+   "en": "Door open"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E42",
+  "slug": "e42",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בסגירת הדלת",
+   "en": "Door closure problem"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E43",
+  "slug": "e43",
+  "variants": [],
+  "meaning": {
+   "he": "טריאק אספקת המנעול תקול",
+   "en": "Door lock supply triac fault"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E44",
+  "slug": "e44",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל חישת המנעול",
+   "en": "Door lock sensing circuit fault"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E45",
+  "slug": "e45",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל חישת טריאק המנעול",
+   "en": "Door lock triac sensing fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E50",
+  "slug": "e50",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות מנוע",
+   "en": "Motor problem (group)"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E51",
+  "slug": "e51",
+  "variants": [],
+  "meaning": {
+   "he": "טריאק אספקת המנוע בקצר",
+   "en": "Motor triac short-circuit"
+  },
+  "fault_type": "motor_current",
+  "causes": [
+   "קצר או זליגה בחיווט המנוע",
+   "מחבר רופף או רטוב",
+   "עומס יתר על המנוע",
+   "נחשול מתח",
+   "מודול אינוורטר תקול"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק מחברים במנוע ובכרטיס, כולל סימני מים",
+   "למדוד בידוד בין סלילי המנוע לגוף",
+   "אם חוזר מיד בהתחלת סיבוב, לבדוק מנוע ומודול הנעה"
+  ],
+  "parts": [
+   "מנוע",
+   "מודול אינוורטר",
+   "רתמת מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E52",
+  "slug": "e52",
+  "variants": [],
+  "meaning": {
+   "he": "אין אות מהטכוגנרטור של המנוע",
+   "en": "No tacho signal"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E53",
+  "slug": "e53",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל חישת טריאק המנוע",
+   "en": "Motor triac sensing fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E54",
+  "slug": "e54",
+  "variants": [],
+  "meaning": {
+   "he": "מגעי ממסר המנוע נדבקים",
+   "en": "Motor relay contacts sticking"
+  },
+  "fault_type": "motor_current",
+  "causes": [
+   "קצר או זליגה בחיווט המנוע",
+   "מחבר רופף או רטוב",
+   "עומס יתר על המנוע",
+   "נחשול מתח",
+   "מודול אינוורטר תקול"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק מחברים במנוע ובכרטיס, כולל סימני מים",
+   "למדוד בידוד בין סלילי המנוע לגוף",
+   "אם חוזר מיד בהתחלת סיבוב, לבדוק מנוע ומודול הנעה"
+  ],
+  "parts": [
+   "מנוע",
+   "מודול אינוורטר",
+   "רתמת מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E60",
+  "slug": "e60",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות חימום",
+   "en": "Heating problem (group)"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E61",
+  "slug": "e61",
+  "variants": [],
+  "meaning": {
+   "he": "חימום לא מספיק בזמן כביסה (חריגה בזמן חימום)",
+   "en": "Insufficient heating"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E62",
+  "slug": "e62",
+  "variants": [],
+  "meaning": {
+   "he": "התחממות יתר: מעל 88°C יותר מ-5 דקות",
+   "en": "Overheating during wash"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E66",
+  "slug": "e66",
+  "variants": [],
+  "meaning": {
+   "he": "ממסר גוף החימום תקול",
+   "en": "Heater relay fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E68",
+  "slug": "e68",
+  "variants": [],
+  "meaning": {
+   "he": "זליגת זרם מגוף החימום לגוף המכונה",
+   "en": "Heater current leakage to earth"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E69",
+  "slug": "e69",
+  "variants": [],
+  "meaning": {
+   "he": "גוף החימום מנותק (פתוח)",
+   "en": "Heater open circuit"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E71",
+  "slug": "e71",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן NTC של הכביסה בקצר או פתוח",
+   "en": "Wash NTC sensor fault"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E72",
+  "slug": "e72",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן NTC של מעבה הייבוש תקול (משולבת)",
+   "en": "Drying condenser NTC fault"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E73",
+  "slug": "e73",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן NTC של תעלת הייבוש תקול (משולבת)",
+   "en": "Drying duct NTC fault"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E74",
+  "slug": "e74",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן NTC של הכביסה לא במקום",
+   "en": "Wash NTC badly positioned"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E82",
+  "slug": "e82",
+  "variants": [],
+  "meaning": {
+   "he": "שגיאה במיקום איפוס הבורר",
+   "en": "Selector reset position error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E83",
+  "slug": "e83",
+  "variants": [],
+  "meaning": {
+   "he": "שגיאה בקריאת הבורר",
+   "en": "Selector reading error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E91",
+  "slug": "e91",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בין הכרטיס הראשי לתצוגה",
+   "en": "Main/display communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E92",
+  "slug": "e92",
+  "variants": [],
+  "meaning": {
+   "he": "כרטיס תצוגה וכרטיס ראשי לא תואמים",
+   "en": "Main/display version mismatch"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E93",
+  "slug": "e93",
+  "variants": [],
+  "meaning": {
+   "he": "תצורת מכשיר שגויה",
+   "en": "Incorrect appliance configuration"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E94",
+  "slug": "e94",
+  "variants": [],
+  "meaning": {
+   "he": "תצורת תוכנית שגויה",
+   "en": "Incorrect cycle configuration"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E95",
+  "slug": "e95",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בין המעבד לזיכרון EEPROM",
+   "en": "Microprocessor/EEPROM communication error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E97",
+  "slug": "e97",
+  "variants": [],
+  "meaning": {
+   "he": "אי-התאמה בין הבורר לתצורת התוכניות",
+   "en": "Selector/cycle configuration mismatch"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "E9b",
+  "slug": "e9b",
+  "variants": [
+   "E9H"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת בין המעבד לזיכרון FLASH",
+   "en": "Microprocessor/FLASH communication error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EA1",
+  "slug": "ea1",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מיקום תוף (DSP)",
+   "en": "Drum positioning (DSP) fault"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EA6",
+  "slug": "ea6",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בפתיחת דלתות התוף (פתח עליון)",
+   "en": "DSP drum door opening fault"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EH0",
+  "slug": "eh0",
+  "variants": [],
+  "meaning": {
+   "he": "קבוצת תקלות אספקת חשמל",
+   "en": "Power supply problem (group)"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EH1",
+  "slug": "eh1",
+  "variants": [
+   "Eb1"
+  ],
+  "meaning": {
+   "he": "תדר רשת מחוץ לטווח",
+   "en": "Mains frequency out of range"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EH2",
+  "slug": "eh2",
+  "variants": [
+   "Eb2"
+  ],
+  "meaning": {
+   "he": "מתח גבוה מדי",
+   "en": "Voltage too high"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EH3",
+  "slug": "eh3",
+  "variants": [
+   "Eb3"
+  ],
+  "meaning": {
+   "he": "מתח נמוך מדי",
+   "en": "Voltage too low"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF0",
+  "slug": "ef0",
+  "variants": [
+   "EFo"
+  ],
+  "meaning": {
+   "he": "קבוצה: נזילה, עודף קצף או חוסר איזון",
+   "en": "Leak / foam / imbalance (group)"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF1",
+  "slug": "ef1",
+  "variants": [],
+  "meaning": {
+   "he": "מסנן ניקוז סתום (שלב הניקוז ארוך מדי)",
+   "en": "Drain filter blocked"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF2",
+  "slug": "ef2",
+  "variants": [],
+  "meaning": {
+   "he": "עודף חומר: קצף רב בניקוז",
+   "en": "Excess detergent / foam"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF3",
+  "slug": "ef3",
+  "variants": [],
+  "meaning": {
+   "he": "מערכת Aqua Control הופעלה (מים בבסיס)",
+   "en": "Aqua Control triggered"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF4",
+  "slug": "ef4",
+  "variants": [],
+  "meaning": {
+   "he": "לחץ מים נמוך: אין אות ממד הזרימה כשהשסתום פתוח",
+   "en": "Low inlet pressure, no flowmeter signal"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EF5",
+  "slug": "ef5",
+  "variants": [],
+  "meaning": {
+   "he": "עומס לא מאוזן, הסחיטה האחרונה דולגה",
+   "en": "Unbalanced load"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "washer",
+  "code": "EC1",
+  "slug": "ec1",
+  "variants": [],
+  "meaning": {
+   "he": "שסתום הכניסה תקוע פתוח (מד הזרימה עדיין סופר)",
+   "en": "Inlet valve stuck open"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Electrolux / AEG / Zanussi בפלטפורמה האלקטרונית EWM. במסכים חדשים מוצג קוד קבוצה (E10, E20...) והקוד המלא נקרא במצב שירות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tds.electrolux.com/others/599/705/670EN.PDF",
+   "https://support.electrolux.co.uk/support-articles/article/electrolux-washing-machine-displays-an-error-code-causes-and-solutions",
+   "https://support.aeg.co.uk/support-articles/article/washing-machine-displays-an-error-code-how-to-fix-it",
+   "https://support.electrolux.co.uk/support-articles/article/washing-machine-displays-error-code-e20-e21-or-c2-emits-2-beeps-or-2-flashes"
+  ],
+  "confidence": "service-manual"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i10",
+  "slug": "i10",
+  "variants": [
+   "i11",
+   "AL5",
+   "C1"
+  ],
+  "meaning": {
+   "he": "בעיית כניסת מים (צפצוף אחד)",
+   "en": "Water inlet problem (1 beep)"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i20",
+  "slug": "i20",
+  "variants": [
+   "C2",
+   "F2",
+   "AL6"
+  ],
+  "meaning": {
+   "he": "בעיית ניקוז (2 צפצופים)",
+   "en": "Drain problem (2 beeps)"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i30",
+  "slug": "i30",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת ההצפה זיהתה מים בבסיס (3 צפצופים)",
+   "en": "Anti-flood: water in base (3 beeps)"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i40",
+  "slug": "i40",
+  "variants": [
+   "i43",
+   "i44"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן לחץ (4 צפצופים)",
+   "en": "Pressure sensor problem"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i50",
+  "slug": "i50",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מנוע שטיפה או משאבת סירקולציה",
+   "en": "Wash motor / circulation pump fault"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "i60",
+  "slug": "i60",
+  "variants": [
+   "i61",
+   "i69",
+   "i6C"
+  ],
+  "meaning": {
+   "he": "תקלת חימום",
+   "en": "Heating fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "electrolux",
+  "appliance": "dishwasher",
+  "code": "iF0",
+  "slug": "if0",
+  "variants": [
+   "iFo",
+   "iF1"
+  ],
+  "meaning": {
+   "he": "בעיית בקרת מפלס מים",
+   "en": "Water level control problem"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי AEG / Electrolux. בדגמים בלי תצוגה הקוד מוצג כמספר צפצופים או הבהובים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-an-error-code-how-to-fix-it",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i10-i11-al5-c1-beeps-once-or-the-warning-light-flashes-once",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i30",
+   "https://support.aeg.co.uk/support-articles/article/dishwasher-displays-error-code-i50"
+  ],
+  "confidence": "official"
+ }
+]

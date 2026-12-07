@@ -1,0 +1,365 @@
+[
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F5E2",
+  "slug": "f5e2",
+  "variants": [
+   "F5 E2"
+  ],
+  "meaning": {
+   "he": "הדלת לא ננעלת",
+   "en": "Door not locking"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F7E1",
+  "slug": "f7e1",
+  "variants": [
+   "F7 E1"
+  ],
+  "meaning": {
+   "he": "שגיאת חישת מהירות מנוע: המנוע לא מגיע למהירות",
+   "en": "Motor speed sensing error"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F8E1",
+  "slug": "f8e1",
+  "variants": [
+   "F8 E1",
+   "LO FL"
+  ],
+  "meaning": {
+   "he": "זרימת מים נמוכה",
+   "en": "Low water flow"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F8E2",
+  "slug": "f8e2",
+  "variants": [
+   "F8 E2"
+  ],
+  "meaning": {
+   "he": "בעיה במערכת המינון",
+   "en": "Dispenser system problem"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F9E1",
+  "slug": "f9e1",
+  "variants": [
+   "F9 E1"
+  ],
+  "meaning": {
+   "he": "זמן ניקוז ארוך מהצפוי (מעל 8 דקות)",
+   "en": "Long drain (over 8 minutes)"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "F3E1",
+  "slug": "f3e1",
+  "variants": [
+   "F3 E1"
+  ],
+  "meaning": {
+   "he": "בעיה בזיהוי או בבקרת מפלס המים",
+   "en": "Water level detection fault"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "Sud",
+  "slug": "sud",
+  "variants": [
+   "Sd"
+  ],
+  "meaning": {
+   "he": "עודף קצף, המכונה מאריכה שטיפה",
+   "en": "Excess suds"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "rL",
+  "slug": "rl",
+  "variants": [
+   "F34"
+  ],
+  "meaning": {
+   "he": "זוהו פריטים בתוף בתוכנית ניקוי המכונה",
+   "en": "Items detected during Clean Washer cycle"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "whirlpool",
+  "appliance": "washer",
+  "code": "Int",
+  "slug": "int",
+  "variants": [],
+  "meaning": {
+   "he": "התוכנית הופסקה או בוטלה. המכונה עוד מסיימת ניקוז וסחיטה",
+   "en": "Cycle interrupted"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מכונות כביסה Whirlpool פתח חזית לשוק צפון אמריקה. דגמי Whirlpool אירופיים (הנמכרים בישראל) משתמשים בקודים אחרים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F9_E1_-_Front_Load_Washer",
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F3_E1_-_Front_Load_Washer"
+  ],
+  "confidence": "official"
+ }
+]

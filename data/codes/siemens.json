@@ -1,0 +1,754 @@
+[
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E01",
+  "slug": "e01",
+  "variants": [
+   "E02",
+   "E03",
+   "E04",
+   "E05"
+  ],
+  "meaning": {
+   "he": "תקלת אלקטרוניקה",
+   "en": "Electronics fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E06",
+  "slug": "e06",
+  "variants": [],
+  "meaning": {
+   "he": "חיישן דלת או אלקטרוניקה תקולים",
+   "en": "Door sensor / electronics fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "חיישן דלת",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E07",
+  "slug": "e07",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במערכת הייבוש",
+   "en": "Drying system fault"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E08",
+  "slug": "e08",
+  "variants": [],
+  "meaning": {
+   "he": "מפלס מים נמוך מדי (לרוב כלים הפוכים שאוספים מים)",
+   "en": "Water level too low"
+  },
+  "fault_type": "dw_level_low",
+  "causes": [
+   "כלים הפוכים שאוספים מים",
+   "כלים שחוסמים את פתח הכניסה בדופן",
+   "לחץ מים נמוך",
+   "קצף"
+  ],
+  "checks": [
+   "לסדר כלים קעורים הפוך",
+   "לבדוק שהפתח בדופן חופשי",
+   "לבדוק זרימת מים"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E09",
+  "slug": "e09",
+  "variants": [
+   "E11"
+  ],
+  "meaning": {
+   "he": "תקלה במערכת החימום",
+   "en": "Heating system fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E10",
+  "slug": "e10",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במערכת הייבוש",
+   "en": "Drying system fault"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E12",
+  "slug": "e12",
+  "variants": [],
+  "meaning": {
+   "he": "גוף החימום מכוסה אבנית או לכלוך",
+   "en": "Heater scaled or dirty"
+  },
+  "fault_type": "dw_scale",
+  "causes": [
+   "אבנית על גוף החימום",
+   "מלח לא ממולא או הגדרת קשיות לא נכונה"
+  ],
+  "checks": [
+   "להריץ ניקוי אבנית עם חומר מתאים",
+   "למלא מלח ולהגדיר קשיות מים לפי האזור"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E14",
+  "slug": "e14",
+  "variants": [],
+  "meaning": {
+   "he": "הגנת מים הופעלה בגלל תקלה במילוי או באספקה",
+   "en": "Water protection: fill fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E15",
+  "slug": "e15",
+  "variants": [],
+  "meaning": {
+   "he": "מים במגש הבסיס",
+   "en": "Water in base tray"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E16",
+  "slug": "e16",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במערכת המילוי או בכניסת המים",
+   "en": "Fill system fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E18",
+  "slug": "e18",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בכניסת מים: צינור מקופל, ברז סגור או מסננת סתומה",
+   "en": "Water inlet fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E19",
+  "slug": "e19",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בתא הסבון",
+   "en": "Dispenser fault"
+  },
+  "fault_type": "dw_dispenser",
+  "causes": [
+   "סליל פותחן תא הסבון תקול",
+   "תא הסבון תקוע משאריות"
+  ],
+  "checks": [
+   "לנקות את תא הסבון ולבדוק שהמכסה נפתח ביד",
+   "למדוד את הסליל"
+  ],
+  "parts": [
+   "מכלול תא סבון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E20",
+  "slug": "e20",
+  "variants": [
+   "E21"
+  ],
+  "meaning": {
+   "he": "תקלה במעגל השטיפה, לרוב משאבת הסירקולציה",
+   "en": "Wash circuit / circulation pump fault"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E22",
+  "slug": "e22",
+  "variants": [],
+  "meaning": {
+   "he": "מערכת המסננים מלוכלכת או סתומה",
+   "en": "Filter system clogged"
+  },
+  "fault_type": "dw_filter",
+  "causes": [
+   "מסנן מלוכלך או סתום",
+   "שאריות מזון בבור הניקוז",
+   "מסנן לא ננעל במקום"
+  ],
+  "checks": [
+   "להוציא את המסנן, לשטוף במים חמים ומברשת רכה",
+   "לנקות את בור הניקוז מתחת למסנן",
+   "להחזיר ולנעול עד הסימון"
+  ],
+  "parts": [
+   "מסנן"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E23",
+  "slug": "e23",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במשאבת הניקוז",
+   "en": "Drain pump fault"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E24",
+  "slug": "e24",
+  "variants": [
+   "E25"
+  ],
+  "meaning": {
+   "he": "הניקוז לא עובד: צינור, סיפון, מכסה משאבה או משאבה חסומה",
+   "en": "Drain not working"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E26",
+  "slug": "e26",
+  "variants": [],
+  "meaning": {
+   "he": "רכיב פגום במעגל המים",
+   "en": "Defective component in water circuit"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "מחלק מים",
+   "שסתומים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E27",
+  "slug": "e27",
+  "variants": [],
+  "meaning": {
+   "he": "מתח רשת נמוך או תקלה באספקת החשמל",
+   "en": "Supply voltage low"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "siemens",
+  "appliance": "dishwasher",
+  "code": "E31",
+  "slug": "e31",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במערכת הייבוש, המים לא מתחממים",
+   "en": "Drying system fault, no heating"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Siemens (iQ100-iQ700). אותה פלטפורמה של BSH כמו Bosch",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e15",
+   "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/dishwasher/e24"
+  ],
+  "confidence": "official"
+ }
+]

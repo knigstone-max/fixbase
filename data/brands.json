@@ -1,0 +1,14 @@
+[
+ {"id":"samsung","name":"Samsung","he":"סמסונג"},
+ {"id":"lg","name":"LG","he":"אל-ג'י"},
+ {"id":"bosch","name":"Bosch","he":"בוש"},
+ {"id":"siemens","name":"Siemens","he":"סימנס"},
+ {"id":"electrolux","name":"Electrolux / AEG","he":"אלקטרולוקס / AEG"},
+ {"id":"whirlpool","name":"Whirlpool","he":"ווירפול"},
+ {"id":"haier","name":"Haier","he":"הייר"},
+ {"id":"miele","name":"Miele","he":"מילה"},
+ {"id":"beko","name":"Beko","he":"בקו"},
+ {"id":"indesit","name":"Indesit / Hotpoint","he":"אינדזיט / הוטפוינט"},
+ {"id":"tadiran","name":"Tadiran","he":"תדיראן"},
+ {"id":"electra","name":"Electra","he":"אלקטרה"}
+]

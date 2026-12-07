@@ -1,0 +1,3073 @@
+[
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "OE",
+  "slug": "oe",
+  "variants": [
+   "E03",
+   "E21"
+  ],
+  "meaning": {
+   "he": "המכונה לא מצליחה לנקז",
+   "en": "Drain error"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "IE",
+  "slug": "ie",
+  "variants": [
+   "E02",
+   "E10"
+  ],
+  "meaning": {
+   "he": "אין מילוי מים בזמן הנדרש",
+   "en": "Water inlet error"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "UE",
+  "slug": "ue",
+  "variants": [],
+  "meaning": {
+   "he": "עומס לא מאוזן",
+   "en": "Unbalanced load"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "LE",
+  "slug": "le",
+  "variants": [],
+  "meaning": {
+   "he": "המנוע נעול או בעומס יתר, התוף לא מסתובב",
+   "en": "Motor locked / overloaded"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא חלק מהכביסה",
+   "לתת למכונה לנוח 30 דקות ולהפעיל שוב",
+   "לסובב את התוף ביד ולבדוק חפצים",
+   "לבדוק את חיישן ה-Hall (רוטור) ואת הרתמה למנוע"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "dE",
+  "slug": "de",
+  "variants": [
+   "dE1",
+   "E01"
+  ],
+  "meaning": {
+   "he": "הדלת לא סגורה",
+   "en": "Door open"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "dE2",
+  "slug": "de2",
+  "variants": [
+   "E30"
+  ],
+  "meaning": {
+   "he": "הדלת סגורה אבל לא ננעלה",
+   "en": "Door closed but not locked"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "CE",
+  "slug": "ce",
+  "variants": [],
+  "meaning": {
+   "he": "זרם יתר במעגל המנוע",
+   "en": "Motor overcurrent"
+  },
+  "fault_type": "motor_current",
+  "causes": [
+   "קצר או זליגה בחיווט המנוע",
+   "מחבר רופף או רטוב",
+   "עומס יתר על המנוע",
+   "נחשול מתח",
+   "מודול אינוורטר תקול"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק מחברים במנוע ובכרטיס, כולל סימני מים",
+   "למדוד בידוד בין סלילי המנוע לגוף",
+   "אם חוזר מיד בהתחלת סיבוב, לבדוק מנוע ומודול הנעה"
+  ],
+  "parts": [
+   "מנוע",
+   "מודול אינוורטר",
+   "רתמת מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Sud",
+  "slug": "sud",
+  "variants": [],
+  "meaning": {
+   "he": "עודף קצף. המכונה מוסיפה מחזור הורדת קצף",
+   "en": "Too many suds"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "FE",
+  "slug": "fe",
+  "variants": [
+   "E04",
+   "E12"
+  ],
+  "meaning": {
+   "he": "מילוי יתר של מים",
+   "en": "Overfill"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "PE",
+  "slug": "pe",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן מפלס",
+   "en": "Water level sensor error"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "PF",
+  "slug": "pf",
+  "variants": [],
+  "meaning": {
+   "he": "הפסקת חשמל באמצע תוכנית",
+   "en": "Power failure during cycle"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "tE",
+  "slug": "te",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חימום, בדרך כלל תרמיסטור",
+   "en": "Heating error (usually thermistor)"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "SE",
+  "slug": "se",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן",
+   "en": "Sensor error"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "AE",
+  "slug": "ae",
+  "variants": [],
+  "meaning": {
+   "he": "נזילה בתוך המכונה",
+   "en": "Internal leak"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "vS",
+  "slug": "vs",
+  "variants": [
+   "u5",
+   "uS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן רטט",
+   "en": "Vibration sensor error"
+  },
+  "fault_type": "vibration",
+  "causes": [
+   "חיישן רטט (MEMS) תקול או מחבר רופף",
+   "רטט חריג אמיתי מבולמים שחוקים"
+  ],
+  "checks": [
+   "לנתק חשמל ולהפעיל שוב",
+   "לבדוק מחבר החיישן",
+   "לבדוק בולמים ופילוס"
+  ],
+  "parts": [
+   "חיישן רטט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "FF",
+  "slug": "ff",
+  "variants": [],
+  "meaning": {
+   "he": "חשש לקפיאה: טמפרטורה במכונה מתחת ל-1°C",
+   "en": "Freeze failure"
+  },
+  "fault_type": "freeze",
+  "causes": [
+   "מים קפאו בצינורות או במשאבה",
+   "טמפרטורה בחדר קרובה ל-0°C"
+  ],
+  "checks": [
+   "להפשיר בעדינות (מים פושרים על הצינורות, לא אש)",
+   "לנקז מים שנשארו בצינורות ובמשאבה"
+  ],
+  "parts": [],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "OPn",
+  "slug": "opn",
+  "variants": [],
+  "meaning": {
+   "he": "מגירת החומר לא סגורה או נפתחה בזמן פעולה",
+   "en": "Drawer open"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Ed1",
+  "slug": "ed1",
+  "variants": [],
+  "meaning": {
+   "he": "משאבת מינון חומר הכביסה תקולה",
+   "en": "Detergent pump fault"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Ed2",
+  "slug": "ed2",
+  "variants": [],
+  "meaning": {
+   "he": "נתק במשאבת מינון חומר הכביסה",
+   "en": "Detergent pump open circuit"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Ed3",
+  "slug": "ed3",
+  "variants": [],
+  "meaning": {
+   "he": "משאבת מינון המרכך תקולה",
+   "en": "Softener pump fault"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Ed4",
+  "slug": "ed4",
+  "variants": [],
+  "meaning": {
+   "he": "נתק במשאבת מינון המרכך",
+   "en": "Softener pump open circuit"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "Ed5",
+  "slug": "ed5",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת במערכת המינון",
+   "en": "Dispenser communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "E80",
+  "slug": "e80",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בין כרטיס התצוגה לכרטיס הראשי",
+   "en": "Display/main PCB communication fault"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "washer",
+  "code": "PS",
+  "slug": "ps",
+  "variants": [
+   "P5"
+  ],
+  "meaning": {
+   "he": "בעיית אספקת חשמל, המכונה עוצרת",
+   "en": "Power supply issue"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה LG פתח חזית (Direct Drive, AI DD) ומכונות משולבות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
+   "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20150140270078",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20152500935902DRC/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "tE1",
+  "slug": "te1",
+  "variants": [
+   "tE3",
+   "tE4",
+   "tE5",
+   "tE6"
+  ],
+  "meaning": {
+   "he": "תקלת תרמיסטור",
+   "en": "Thermistor error"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "מסנן מוך או צינור פליטה סתומים",
+   "חיישן טמפרטורה (תרמיסטור) תקול",
+   "חיווט או מחבר",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל, להחזיק Start/Pause 5 שניות, לחבר ולנסות",
+   "לנקות מסנן וצינור פליטה",
+   "למדוד את התרמיסטור ולבדוק רתמה"
+  ],
+  "parts": [
+   "תרמיסטור",
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "tE2",
+  "slug": "te2",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תרמיסטור (יכול להופיע גם כשהצינור קר מאוד או בתוכנית קיטור)",
+   "en": "Thermistor error (also cold duct)"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "מסנן מוך או צינור פליטה סתומים",
+   "חיישן טמפרטורה (תרמיסטור) תקול",
+   "חיווט או מחבר",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסנן מוך ואת כל צינור הפליטה עד היציאה החוצה",
+   "למדוד את התרמיסטור ולהשוות לטבלה",
+   "לבדוק רתמה בין החיישן לכרטיס"
+  ],
+  "parts": [
+   "תרמיסטור",
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "drn",
+  "slug": "drn",
+  "variants": [
+   "OE",
+   "d r n"
+  ],
+  "meaning": {
+   "he": "מיכל המים מלא או בעיית ניקוז",
+   "en": "Water container full / drain error"
+  },
+  "fault_type": "dry_water",
+  "causes": [
+   "מיכל מים מלא או לא מוכנס עד הסוף",
+   "צינור ניקוז מקופל או גבוה מדי",
+   "משאבת מים תקולה או אוויר בה",
+   "מצוף תקוע"
+  ],
+  "checks": [
+   "לרוקן את המיכל ולהכניס עד קליק",
+   "לבדוק את צינור הניקוז (עד מטר גובה)",
+   "לנקות את תא המשאבה והמצוף"
+  ],
+  "parts": [
+   "משאבת מים",
+   "מצוף"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "LE1",
+  "slug": "le1",
+  "variants": [],
+  "meaning": {
+   "he": "התוף לא מסתובב, תקלת מנוע התוף",
+   "en": "Drum motor error"
+  },
+  "fault_type": "dry_motor",
+  "causes": [
+   "רצועה קרועה",
+   "גלגלת מתיחה תקועה",
+   "מנוע תקול",
+   "עומס כבד מדי",
+   "גלגלי תוף תפוסים"
+  ],
+  "checks": [
+   "לסובב את התוף ביד: מסתובב בקלות מדי = רצועה",
+   "לבדוק גלגלת מתיחה וגלגלי תמיכה",
+   "למדוד את המנוע ואת הקבל שלו אם יש"
+  ],
+  "parts": [
+   "רצועה",
+   "גלגלת מתיחה",
+   "מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "LE2",
+  "slug": "le2",
+  "variants": [
+   "AE",
+   "CE1"
+  ],
+  "meaning": {
+   "he": "תקלת מדחס במשאבת החום",
+   "en": "Heat pump compressor error"
+  },
+  "fault_type": "dry_heatpump",
+  "causes": [
+   "מסננים ומחליף חום סתומים במוך",
+   "טמפרטורת חדר נמוכה או גבוהה מדי",
+   "מדחס או מאוורר במשאבת החום תקולים"
+  ],
+  "checks": [
+   "לנקות את שני המסננים ואת מחליף החום (קונדנסור)",
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "אם חוזר: טכנאי למערכת הקירור"
+  ],
+  "parts": [
+   "מסנני מוך",
+   "מדחס משאבת חום"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "LE3",
+  "slug": "le3",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מנוע מאוורר האוויר",
+   "en": "Air circulation fan motor error"
+  },
+  "fault_type": "dry_motor",
+  "causes": [
+   "רצועה קרועה",
+   "גלגלת מתיחה תקועה",
+   "מנוע תקול",
+   "עומס כבד מדי",
+   "גלגלי תוף תפוסים"
+  ],
+  "checks": [
+   "לסובב את התוף ביד: מסתובב בקלות מדי = רצועה",
+   "לבדוק גלגלת מתיחה וגלגלי תמיכה",
+   "למדוד את המנוע ואת הקבל שלו אם יש"
+  ],
+  "parts": [
+   "מנוע מאוורר"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "IF",
+  "slug": "if",
+  "variants": [],
+  "meaning": {
+   "he": "מסנן המוך לא מזוהה (מגנט במסנן הפנימי)",
+   "en": "Lint filter not detected"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [
+   "להרכיב את שני חלקי המסנן",
+   "לוודא שהמגנט במסנן הפנימי במקומו"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "E1",
+  "slug": "e1",
+  "variants": [
+   "E4"
+  ],
+  "meaning": {
+   "he": "תקלה ברכיב יצירת הקיטור (דגמי Steam)",
+   "en": "Steam generator issue"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "מחולל קיטור"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "d80",
+  "slug": "d80",
+  "variants": [],
+  "meaning": {
+   "he": "זרימת האוויר בפליטה מוגבלת (בערך 80%)",
+   "en": "Exhaust restriction ~80%"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "d90",
+  "slug": "d90",
+  "variants": [],
+  "meaning": {
+   "he": "זרימת האוויר בפליטה מוגבלת (בערך 90%)",
+   "en": "Exhaust restriction ~90%"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "d95",
+  "slug": "d95",
+  "variants": [],
+  "meaning": {
+   "he": "זרימת האוויר בפליטה מוגבלת (בערך 95%)",
+   "en": "Exhaust restriction ~95%"
+  },
+  "fault_type": "dry_vent",
+  "causes": [
+   "צינור פליטה ארוך, מקופל או מלא מוך",
+   "מכסה יציאה חיצוני תקוע",
+   "מסנן מוך סתום",
+   "עומס גדול מדי"
+  ],
+  "checks": [
+   "לנקות מסנן ולבדוק אותו מול האור",
+   "לנתק צינור ולהריץ בלי צינור: אם הקוד נעלם, הבעיה בצינור",
+   "לקצר ולישר את הצינור, להחליף צינור פלסטיק בצינור מתכת"
+  ],
+  "parts": [
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "nP",
+  "slug": "np",
+  "variants": [],
+  "meaning": {
+   "he": "אין זרם בגוף החימום (מייבש חשמלי)",
+   "en": "No power to heater"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לבדוק שהתקע מחובר לשקע מוארק לפי מתח הדגם",
+   "לכבות את המפסק של המייבש ל-10 שניות ולהדליק",
+   "לבקש מחשמלאי לבדוק מתח בשקע",
+   "אם עדיין אין חום: בדיקת גוף חימום ונתיך"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "PS",
+  "slug": "ps",
+  "variants": [],
+  "meaning": {
+   "he": "מתח לא תקין בכבל (חוטים הפוכים בהדקים)",
+   "en": "Improper cord voltage / wiring"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "dE",
+  "slug": "de",
+  "variants": [
+   "dE4"
+  ],
+  "meaning": {
+   "he": "הדלת לא סגורה",
+   "en": "Door open"
+  },
+  "fault_type": "dry_door",
+  "causes": [
+   "הדלת לא נסגרת",
+   "מתג דלת או תפס תקולים",
+   "חיווט"
+  ],
+  "checks": [
+   "לסגור חזק ולוודא שהתפס תקין",
+   "לבדוק רציפות במתג הדלת",
+   "לבדוק מחבר"
+  ],
+  "parts": [
+   "מתג דלת",
+   "תפס דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "E13",
+  "slug": "e13",
+  "variants": [],
+  "meaning": {
+   "he": "צינור ניקוז חסום, מקופל או קפוא (מייבש היברידי)",
+   "en": "Drain hose blocked (hybrid)"
+  },
+  "fault_type": "dry_water",
+  "causes": [
+   "מיכל מים מלא או לא מוכנס עד הסוף",
+   "צינור ניקוז מקופל או גבוה מדי",
+   "משאבת מים תקולה או אוויר בה",
+   "מצוף תקוע"
+  ],
+  "checks": [
+   "לרוקן את המיכל ולהכניס עד קליק",
+   "לבדוק את צינור הניקוז (עד מטר גובה)",
+   "לנקות את תא המשאבה והמצוף"
+  ],
+  "parts": [
+   "משאבת מים",
+   "מצוף"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "FO",
+  "slug": "fo",
+  "variants": [],
+  "meaning": {
+   "he": "מסנן המוך לא בפנים או לא במקום",
+   "en": "Filter out"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "HS",
+  "slug": "hs",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן לחות. המייבש ירוץ בערך שעתיים וחצי",
+   "en": "Humidity sensor error"
+  },
+  "fault_type": "dry_humidity",
+  "causes": [
+   "פסי חיישן הלחות מכוסים בשכבת מרכך או אבנית",
+   "חיישן או חיווט תקולים"
+  ],
+  "checks": [
+   "לנקות את הפסים המתכתיים בפתח התוף עם מעט אלכוהול",
+   "לבדוק חיווט החיישן"
+  ],
+  "parts": [
+   "חיישן לחות"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "PF",
+  "slug": "pf",
+  "variants": [],
+  "meaning": {
+   "he": "הפסקת חשמל",
+   "en": "Power failure"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "gAS",
+  "slug": "gas",
+  "variants": [],
+  "meaning": {
+   "he": "המייבש לא מקבל גז",
+   "en": "No gas supply"
+  },
+  "fault_type": "dry_gas",
+  "causes": [
+   "ברז גז סגור או לחץ נמוך",
+   "מצת חלש או שבור",
+   "סלילי שסתום הגז",
+   "חיישן להבה"
+  ],
+  "checks": [
+   "לוודא שהגז פתוח",
+   "לצפות במצת: נדלק ואין להבה = סלילים",
+   "למדוד את המצת ואת חיישן הלהבה"
+  ],
+  "parts": [
+   "מצת",
+   "סלילי שסתום גז",
+   "חיישן להבה"
+  ],
+  "safety": [
+   "במכשיר גז: לסגור את ברז הגז לפני כל עבודה. ריח גז = לצאת, לאוורר, לא להדליק חשמל, להזמין טכנאי גז מוסמך.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "E05",
+  "slug": "e05",
+  "variants": [
+   "E5"
+  ],
+  "meaning": {
+   "he": "בעיית אספקת מים לקיטור",
+   "en": "Steam water supply error"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "bE",
+  "slug": "be",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה ברצועת התוף, התוף לא מסתובב",
+   "en": "Drum belt problem"
+  },
+  "fault_type": "dry_motor",
+  "causes": [
+   "רצועה קרועה",
+   "גלגלת מתיחה תקועה",
+   "מנוע תקול",
+   "עומס כבד מדי",
+   "גלגלי תוף תפוסים"
+  ],
+  "checks": [
+   "לסובב את התוף ביד: מסתובב בקלות מדי = רצועה",
+   "לבדוק גלגלת מתיחה וגלגלי תמיכה",
+   "למדוד את המנוע ואת הקבל שלו אם יש"
+  ],
+  "parts": [
+   "רצועה",
+   "גלגלת מתיחה",
+   "מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "EHE",
+  "slug": "ehe",
+  "variants": [],
+  "meaning": {
+   "he": "גוף החימום צורך זרם גבוה מדי (יכול להקפיץ נתיך)",
+   "en": "Heater over-current"
+  },
+  "fault_type": "dry_overheat",
+  "causes": [
+   "צינור פליטה או מסנן מוך סתומים",
+   "טרמוסטט מחזורי או הגבלה תקולים",
+   "גוף חימום שנוגע במארז או מקוצר",
+   "במכשיר חשמלי: מתח נמוך גורם לחימום חלש"
+  ],
+  "checks": [
+   "לנקות את מסלול האוויר כולו ולמדוד זרימה ביציאה",
+   "לבדוק טרמוסטטים ונתיך תרמי ברציפות",
+   "לבדוק את גוף החימום והבידוד שלו"
+  ],
+  "parts": [
+   "נתיך תרמי",
+   "טרמוסטט הגבלה",
+   "גוף חימום"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dryer",
+  "code": "F1",
+  "slug": "f1",
+  "variants": [],
+  "meaning": {
+   "he": "אין חום במחליף החום (משאבת חום)",
+   "en": "No heat in heat exchanger"
+  },
+  "fault_type": "dry_heatpump",
+  "causes": [
+   "מסננים ומחליף חום סתומים במוך",
+   "טמפרטורת חדר נמוכה או גבוהה מדי",
+   "מדחס או מאוורר במשאבת החום תקולים"
+  ],
+  "checks": [
+   "לנקות את שני המסננים ואת מחליף החום (קונדנסור)",
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "אם חוזר: טכנאי למערכת הקירור"
+  ],
+  "parts": [
+   "מסנני מוך",
+   "מדחס משאבת חום"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבשי LG (פליטה, קונדנסור, משאבת חום, היברידי)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "https://www.lg.com/us/support/help-library/lg-dryer-understanding-d90-and-d95-error-codes--20150209089448"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "AE",
+  "slug": "ae",
+  "variants": [
+   "RE"
+  ],
+  "meaning": {
+   "he": "זוהתה נזילה",
+   "en": "Leak detected"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "FE",
+  "slug": "fe",
+  "variants": [],
+  "meaning": {
+   "he": "מים מעל הכמות הרגילה (לרוב קצף מסבון ידני)",
+   "en": "Overfill / too much water"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "כשהקוד פעיל המדיח ממשיך לנקז כדי להגן על הרצפה.",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "IE",
+  "slug": "ie",
+  "variants": [],
+  "meaning": {
+   "he": "לא נכנסת כמות מים מספקת",
+   "en": "Water inlet error"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "OE",
+  "slug": "oe",
+  "variants": [],
+  "meaning": {
+   "he": "הגיגית לא מתנקזת עד הסוף",
+   "en": "Water outlet error"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "tE",
+  "slug": "te",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה",
+   "en": "Temperature sensor error"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "HE",
+  "slug": "he",
+  "variants": [],
+  "meaning": {
+   "he": "המים לא מתחממים, תקלת חימום",
+   "en": "Heater error"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "LE",
+  "slug": "le",
+  "variants": [],
+  "meaning": {
+   "he": "מנוע השטיפה לא עובד כרגיל",
+   "en": "Wash motor error"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "PE",
+  "slug": "pe",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן מפלס (דגמים ישנים)",
+   "en": "Water level sensor (older models)"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "bE",
+  "slug": "be",
+  "variants": [],
+  "meaning": {
+   "he": "עודף קצף",
+   "en": "Bubble (suds) error"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "nE",
+  "slug": "ne",
+  "variants": [],
+  "meaning": {
+   "he": "האימפלר לא מסתובב כרגיל",
+   "en": "Impeller not spinning"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לסדר כלים שנוגעים בזרועות או באימפלר",
+   "להפעיל שוב",
+   "אם חוזר: בדיקת מנוע ואימפלר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "F31",
+  "slug": "f31",
+  "variants": [],
+  "meaning": {
+   "he": "מאוורר הייבוש (Dynamic Heat Dry) לא עובד",
+   "en": "Heat dry fan motor error"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "F35",
+  "slug": "f35",
+  "variants": [],
+  "meaning": {
+   "he": "אין מדידת טמפרטורה ברכיבי הייבוש",
+   "en": "Heat dry temperature not measured"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "dishwasher",
+  "code": "F37",
+  "slug": "f37",
+  "variants": [],
+  "meaning": {
+   "he": "פתיחת הדלת האוטומטית לא עובדת",
+   "en": "Auto Open Door fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "מנגנון פתיחת דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי LG (QuadWash, TrueSteam, Dynamic Heat Dry)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480",
+   "https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008362-20154823526062/"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "CF",
+  "slug": "cf",
+  "variants": [
+   "Er CF",
+   "E CF"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מעבה",
+   "en": "Condenser fan error"
+  },
+  "fault_type": "fr_cond_fan",
+  "causes": [
+   "מאוורר מעבה תקוע באבק או בחפץ",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לנתק חשמל ולנקות אבק מהמעבה ומהמאוורר בחלק האחורי התחתון",
+   "לסובב את המאוורר ביד",
+   "לבדוק מתח למנוע בזמן עבודת המדחס"
+  ],
+  "parts": [
+   "מנוע מאוורר מעבה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "CO",
+  "slug": "co",
+  "variants": [
+   "Er CO"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת בין הכרטיס הראשי לתצוגה",
+   "en": "Main/display communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "FF",
+  "slug": "ff",
+  "variants": [
+   "Er FF",
+   "E FF"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מקפיא, לרוב קרח סביב המנוע",
+   "en": "Freezer fan error"
+  },
+  "fault_type": "fr_evap_fan",
+  "causes": [
+   "קרח סביב מאוורר המאייד (דלת פתוחה, אטם פגום, כשל הפשרה)",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לבדוק שהדלתות נסגרות ושהאטם שלם (בדיקת דף נייר)",
+   "להפשיר ידנית: לנתק ולהשאיר דלתות פתוחות 8-24 שעות",
+   "אם חוזר אחרי הפשרה: לבדוק מערכת הפשרה ומנוע המאוורר"
+  ],
+  "parts": [
+   "מנוע מאוורר מאייד",
+   "אטם דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "FS",
+  "slug": "fs",
+  "variants": [
+   "Er FS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה במקפיא",
+   "en": "Freezer sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "תרמיסטור"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "FU",
+  "slug": "fu",
+  "variants": [
+   "Er FU"
+  ],
+  "meaning": {
+   "he": "המקפיא לא יורד מתחת ל-3.5°C בזמן הצפוי",
+   "en": "Freezer cycle error"
+  },
+  "fault_type": "fr_cycle",
+  "causes": [
+   "דלת נפתחת הרבה או לא נסגרת",
+   "פתחי אוויר חסומים במזון",
+   "מעבה מלוכלך",
+   "דליפת גז או מדחס חלש"
+  ],
+  "checks": [
+   "לבדוק אטמים ופתחי אוויר",
+   "לנקות מעבה",
+   "אם המדחס עובד ואין קירור: טכנאי קירור"
+  ],
+  "parts": [
+   "אטם דלת"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "IF",
+  "slug": "if",
+  "variants": [
+   "Er IF"
+  ],
+  "meaning": {
+   "he": "תקלת מאוורר מכונת הקרח",
+   "en": "Ice maker fan error"
+  },
+  "fault_type": "fr_evap_fan",
+  "causes": [
+   "קרח סביב מאוורר המאייד (דלת פתוחה, אטם פגום, כשל הפשרה)",
+   "מנוע מאוורר תקול",
+   "חיווט"
+  ],
+  "checks": [
+   "לבדוק שהדלתות נסגרות ושהאטם שלם (בדיקת דף נייר)",
+   "להפשיר ידנית: לנתק ולהשאיר דלתות פתוחות 8-24 שעות",
+   "אם חוזר אחרי הפשרה: לבדוק מערכת הפשרה ומנוע המאוורר"
+  ],
+  "parts": [
+   "מנוע מאוורר מאייד",
+   "אטם דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "IS",
+  "slug": "is",
+  "variants": [
+   "Er IS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן מכונת הקרח",
+   "en": "Ice maker sensor error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "It",
+  "slug": "it",
+  "variants": [
+   "Er It"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע מכונת הקרח",
+   "en": "Ice maker motor error"
+  },
+  "fault_type": "fr_icemaker",
+  "causes": [
+   "מכונת קרח תקולה או חיישן שלה",
+   "קרח שחוסם את המנגנון",
+   "צינור מים קפוא"
+  ],
+  "checks": [
+   "לבדוק שאין קרח שתקע את המנגנון",
+   "לבדוק את צינור המים ואת חימום הצינור",
+   "לאפס לפי הדגם"
+  ],
+  "parts": [
+   "מכונת קרח",
+   "חיישן מכונת קרח"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "rS",
+  "slug": "rs",
+  "variants": [
+   "Er rS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה במקרר",
+   "en": "Fridge sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "תרמיסטור"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "dS",
+  "slug": "ds",
+  "variants": [
+   "Er dS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן הפשרה",
+   "en": "Defrost sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "חיישן הפשרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "rT",
+  "slug": "rt",
+  "variants": [
+   "Er rT"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורת סביבה",
+   "en": "Ambient sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "תרמיסטור"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "dH",
+  "slug": "dh",
+  "variants": [
+   "Er dH",
+   "FdH",
+   "dHF"
+  ],
+  "meaning": {
+   "he": "ההפשרה לא מעלה טמפרטורה (פחות מ-5°C ב-80 דקות)",
+   "en": "Defrost heater error"
+  },
+  "fault_type": "fr_defrost",
+  "causes": [
+   "גוף חימום הפשרה שרוף",
+   "נתיך תרמי או חיישן הפשרה פתוחים",
+   "קרח כבד על המאייד",
+   "כרטיס או טיימר"
+  ],
+  "checks": [
+   "לבדוק אם המאייד מכוסה קרח לבן אחיד",
+   "למדוד את גוף ההפשרה ואת הנתיך התרמי",
+   "להפשיר ידנית כפתרון זמני"
+  ],
+  "parts": [
+   "גוף חימום הפשרה",
+   "נתיך תרמי",
+   "חיישן הפשרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "SS",
+  "slug": "ss",
+  "variants": [
+   "Er SS"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורת מיכל המים",
+   "en": "Water tank sensor error"
+  },
+  "fault_type": "fr_sensor",
+  "causes": [
+   "חיישן טמפרטורה (תרמיסטור) פתוח או מקוצר",
+   "מחבר רטוב או רופף",
+   "חיווט"
+  ],
+  "checks": [
+   "למדוד את החיישן ולהשוות לטבלת הדגם",
+   "לבדוק מחברים ולחות",
+   "המקרר יכול לעבוד במצב חירום עד ההחלפה"
+  ],
+  "parts": [
+   "תרמיסטור"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "gF",
+  "slug": "gf",
+  "variants": [
+   "Er gF"
+  ],
+  "meaning": {
+   "he": "תקלת מד זרימת מים",
+   "en": "Flow sensor error"
+  },
+  "fault_type": "fr_water",
+  "causes": [
+   "ברז מים סגור או צינור מקופל",
+   "לחץ מים לא בטווח",
+   "מד זרימה תקול"
+  ],
+  "checks": [
+   "לפתוח ברז ולבדוק צינור",
+   "לבדוק לחץ מים",
+   "לאפס ולנסות שוב"
+  ],
+  "parts": [
+   "מד זרימה",
+   "מסנן מים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "CH",
+  "slug": "ch",
+  "variants": [
+   "Er CH"
+  ],
+  "meaning": {
+   "he": "חשד לדליפה בצד הלחץ הגבוה",
+   "en": "High side refrigerant leak"
+  },
+  "fault_type": "fr_refrig",
+  "causes": [
+   "דליפת גז קירור",
+   "שסתום או קפילרה חסומים"
+  ],
+  "checks": [
+   "טכנאי קירור: בדיקת לחצים ואיתור דליפה"
+  ],
+  "parts": [],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "CL",
+  "slug": "cl",
+  "variants": [
+   "Er CL"
+  ],
+  "meaning": {
+   "he": "חשד לדליפה בצד הלחץ הנמוך",
+   "en": "Low side refrigerant leak"
+  },
+  "fault_type": "fr_refrig",
+  "causes": [
+   "דליפת גז קירור",
+   "שסתום או קפילרה חסומים"
+  ],
+  "checks": [
+   "טכנאי קירור: בדיקת לחצים ואיתור דליפה"
+  ],
+  "parts": [],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "במדיחים ובמכונות כביסה LG, CL הוא נעילת ילדים.",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "Lo",
+  "slug": "lo",
+  "variants": [],
+  "meaning": {
+   "he": "אזהרה: טמפרטורת החדר מתחת ל-10°C מינוס",
+   "en": "Low ambient temperature"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "lg",
+  "appliance": "fridge",
+  "code": "HI",
+  "slug": "hi",
+  "variants": [],
+  "meaning": {
+   "he": "אזהרה: טמפרטורת החדר מעל 50°C",
+   "en": "High ambient temperature"
+  },
+  "fault_type": "info",
+  "causes": [],
+  "checks": [],
+  "parts": [],
+  "safety": [],
+  "models": "מקררי LG עם תצוגה דיגיטלית. הקוד מופיע לפעמים עם E, r או Er לפני",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "https://www.lg.com/us/support/help-library/error-codes-on-analog-display-models--20154907666750",
+   "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+  ],
+  "confidence": "official"
+ }
+]

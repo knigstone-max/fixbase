@@ -1,0 +1,9 @@
+[
+ {"id":"washer","he":"מכונת כביסה","en":"Washer","icon":"washer"},
+ {"id":"dryer","he":"מייבש כביסה","en":"Dryer","icon":"dryer"},
+ {"id":"dishwasher","he":"מדיח כלים","en":"Dishwasher","icon":"dishwasher"},
+ {"id":"fridge","he":"מקרר ומקפיא","en":"Fridge / Freezer","icon":"fridge"},
+ {"id":"ac","he":"מזגן","en":"Air conditioner","icon":"ac"},
+ {"id":"oven","he":"תנור","en":"Oven","icon":"oven"},
+ {"id":"microwave","he":"מיקרוגל","en":"Microwave","icon":"microwave"}
+]

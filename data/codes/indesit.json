@@ -1,0 +1,582 @@
+[
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F01",
+  "slug": "f01",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת כרטיס אלקטרוני",
+   "en": "Electronic board fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "בפועל טכנאים מוצאים ב-F01 לעיתים קרובות קצר בטריאק המנוע בכרטיס או מנוע מקוצר.",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F02",
+  "slug": "f02",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מעגל מנוע, סיבוב תוף לסירוגין או בכלל לא",
+   "en": "Motor circuit fault"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F03",
+  "slug": "f03",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה",
+   "en": "Temperature sensing fault"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F05",
+  "slug": "f05",
+  "variants": [],
+  "meaning": {
+   "he": "צינור ניקוז או משאבה חסומים",
+   "en": "Drain blockage / pump issue"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F06",
+  "slug": "f06",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת נעילת דלת",
+   "en": "Door lock fault"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "קיימת קריאת בטיחות (Recall) למנעולי דלת בחלק מדגמי Hotpoint ו-Indesit. לבדוק לפי מספר סידורי באתר היצרן.",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F07",
+  "slug": "f07",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מעגל חימום או כרטיס (המכונה לא מחממת והמשאבה רצה)",
+   "en": "Heating circuit / board fault"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F08",
+  "slug": "f08",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת גוף חימום",
+   "en": "Heater fault"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F09",
+  "slug": "f09",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תוכנה",
+   "en": "Software fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F11",
+  "slug": "f11",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת מעגל משאבה, המים נשארים במכונה",
+   "en": "Pump circuit fault"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F12",
+  "slug": "f12",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת בקרה אלקטרונית, המכונה לא נדלקת",
+   "en": "Electronic control fault"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר רופף בין כרטיס הבקרה לכרטיס התצוגה",
+   "רתמה קרועה (במקרר בדרך כלל במעבר בציר הדלת)",
+   "נחשול מתח או הפסקת חשמל",
+   "כרטיס תצוגה או כרטיס ראשי תקול",
+   "כרטיסים לא תואמים אחרי החלפה"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק ולהדק מחברים בין הכרטיסים",
+   "לבדוק רציפות ברתמה, במיוחד בנקודות כיפוף",
+   "אחרי החלפת כרטיס: לוודא מק\"ט תואם לדגם"
+  ],
+  "parts": [
+   "כרטיס תצוגה",
+   "כרטיס בקרה ראשי",
+   "רתמת תקשורת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F13",
+  "slug": "f13",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורת ייבוש (מכונה משולבת)",
+   "en": "Dryer temperature sensing fault"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "מסנן מוך או צינור פליטה סתומים",
+   "חיישן טמפרטורה (תרמיסטור) תקול",
+   "חיווט או מחבר",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסנן מוך ואת כל צינור הפליטה עד היציאה החוצה",
+   "למדוד את התרמיסטור ולהשוות לטבלה",
+   "לבדוק רתמה בין החיישן לכרטיס"
+  ],
+  "parts": [
+   "תרמיסטור",
+   "צינור פליטה"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F15",
+  "slug": "f15",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת בקרת חימום (כביסה או ייבוש)",
+   "en": "Heater control fault"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F16",
+  "slug": "f16",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן מיקום תוף (פתח עליון)",
+   "en": "Drum lock position sensor fault (top loaders)"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "indesit",
+  "appliance": "washer",
+  "code": "F18",
+  "slug": "f18",
+  "variants": [],
+  "meaning": {
+   "he": "שגיאת נתונים פנימית",
+   "en": "Internal data error"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Indesit ו-Hotpoint (פלטפורמת Indesit Company / Whirlpool EMEA). בדגמים בלי תצוגה הקוד מוצג בהבהובי נוריות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+   "https://www.hotpoint.co.uk/service/washing-machine-repair/error-codes"
+  ],
+  "confidence": "official"
+ }
+]

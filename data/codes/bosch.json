@@ -1,0 +1,1396 @@
+[
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E01",
+  "slug": "e01",
+  "variants": [
+   "E0100"
+  ],
+  "meaning": {
+   "he": "תקלה במעגל מנוע משאבת החימום בכרטיס הראשי",
+   "en": "Heat pump motor circuit fault on main board"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E02",
+  "slug": "e02",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת ממסר בכרטיס הראשי",
+   "en": "Main board relay fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E03",
+  "slug": "e03",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת ממסר בכרטיס הראשי",
+   "en": "Main board relay fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E04",
+  "slug": "e04",
+  "variants": [],
+  "meaning": {
+   "he": "הבדיקה העצמית זיהתה תקלה באלקטרוניקת החימום",
+   "en": "Heater electronics fault in self-test"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E07",
+  "slug": "e07",
+  "variants": [
+   "E2130"
+  ],
+  "meaning": {
+   "he": "מאוורר ייבוש זאוליט (Crystal Dry) תקול",
+   "en": "Zeolite fan motor defective"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E09",
+  "slug": "e09",
+  "variants": [
+   "F09",
+   "E6104",
+   "E61-04"
+  ],
+  "meaning": {
+   "he": "תקלת גוף חימום במשאבת החימום",
+   "en": "Heat pump heater fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E10",
+  "slug": "e10",
+  "variants": [
+   "E2120"
+  ],
+  "meaning": {
+   "he": "תקלת גוף חימום בתא הזאוליט",
+   "en": "Zeolite chamber heater fault"
+  },
+  "fault_type": "dw_dry",
+  "causes": [
+   "מאוורר ייבוש תקול",
+   "גוף חימום ייבוש (זאוליט) תקול",
+   "חיישן"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "לבדוק מאוורר וחיבוריו"
+  ],
+  "parts": [
+   "מאוורר ייבוש",
+   "גוף חימום זאוליט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E12",
+  "slug": "e12",
+  "variants": [
+   "E2060"
+  ],
+  "meaning": {
+   "he": "אבנית במשאבת החימום",
+   "en": "Limescale in heat pump"
+  },
+  "fault_type": "dw_scale",
+  "causes": [
+   "אבנית על גוף החימום",
+   "מלח לא ממולא או הגדרת קשיות לא נכונה"
+  ],
+  "checks": [
+   "להריץ ניקוי אבנית עם חומר מתאים",
+   "למלא מלח ולהגדיר קשיות מים לפי האזור"
+  ],
+  "parts": [],
+  "safety": [],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E14",
+  "slug": "e14",
+  "variants": [
+   "E3000"
+  ],
+  "meaning": {
+   "he": "תקלת מד זרימה או בעיה במילוי",
+   "en": "Flow meter / fill fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E15",
+  "slug": "e15",
+  "variants": [
+   "E3100",
+   "E31-00"
+  ],
+  "meaning": {
+   "he": "מים בבסיס, הגנת הנזילה (AquaStop) הופעלה",
+   "en": "Water in base, leak protection active"
+  },
+  "fault_type": "dw_leak",
+  "causes": [
+   "נזילה לבסיס מצינור, ממשאבה או מאטם",
+   "קצף מסבון ידני שגלש",
+   "מכשיר לא מפולס או דלת לא מיושרת",
+   "שכבת מים במגש הבסיס הרימה את המצוף"
+  ],
+  "checks": [
+   "לסגור ברז ולנתק חשמל",
+   "לייבש את מגש הבסיס (להטות בזהירות או לספוג דרך הפתח)",
+   "לחפש מקור: אטמים, צינור כניסה, משאבות, אטם דלת",
+   "אחרי ייבוש: להפעיל ולבדוק שהקוד לא חוזר"
+  ],
+  "parts": [
+   "מצוף בסיס",
+   "אטמים",
+   "צינורות פנימיים"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E16",
+  "slug": "e16",
+  "variants": [
+   "E3300"
+  ],
+  "meaning": {
+   "he": "בעיה בכניסת מים או במערכת המילוי",
+   "en": "Water inflow fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E17",
+  "slug": "e17",
+  "variants": [
+   "E3400"
+  ],
+  "meaning": {
+   "he": "בעיה בכניסת מים או במערכת המילוי",
+   "en": "Water inflow fault"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E18",
+  "slug": "e18",
+  "variants": [
+   "E200"
+  ],
+  "meaning": {
+   "he": "מפלס מים נמוך או זרימה חלשה",
+   "en": "Low water level / poor inflow"
+  },
+  "fault_type": "dw_inlet",
+  "causes": [
+   "ברז סגור או לחץ נמוך",
+   "מסננת בכניסת הצינור או ב-AquaStop סתומה",
+   "צינור מקופל",
+   "שסתום כניסה או מד זרימה תקולים"
+  ],
+  "checks": [
+   "לפתוח ברז לגמרי ולבדוק זרימה (בערך 10 ליטר לדקה)",
+   "לנקות מסננת בכניסה (לא לטבול את ראש ה-AquaStop במים)",
+   "ליישר את הצינור",
+   "לבדוק שסתום ומד זרימה"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור AquaStop",
+   "מד זרימה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E19",
+  "slug": "e19",
+  "variants": [
+   "E6900"
+  ],
+  "meaning": {
+   "he": "תקלה בסליל תא הסבון",
+   "en": "Detergent dispenser solenoid fault"
+  },
+  "fault_type": "dw_dispenser",
+  "causes": [
+   "סליל פותחן תא הסבון תקול",
+   "תא הסבון תקוע משאריות"
+  ],
+  "checks": [
+   "לנקות את תא הסבון ולבדוק שהמכסה נפתח ביד",
+   "למדוד את הסליל"
+  ],
+  "parts": [
+   "מכלול תא סבון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E20",
+  "slug": "e20",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת גוף חימום במשאבת החימום",
+   "en": "Heat pump heater fault"
+  },
+  "fault_type": "dw_heater",
+  "causes": [
+   "גוף חימום או משאבת חימום (Heat pump) תקולים",
+   "חיישן טמפרטורה",
+   "ממסר או כרטיס",
+   "אבנית על גוף החימום"
+  ],
+  "checks": [
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד התנגדות גוף החימום (בדרך כלל עשרות אוהם)",
+   "לבדוק NTC וממסר בכרטיס",
+   "להוריד אבנית אם נדרש"
+  ],
+  "parts": [
+   "גוף חימום",
+   "משאבת חימום",
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E21",
+  "slug": "e21",
+  "variants": [],
+  "meaning": {
+   "he": "משאבת החימום (משאבת הסירקולציה) חסומה",
+   "en": "Heat pump (circulation pump) blocked"
+  },
+  "fault_type": "dw_pump",
+  "causes": [
+   "משאבת סירקולציה (או משאבת חימום) תקועה",
+   "חפץ שחוסם את האימפלר",
+   "מנוע או כבל תקולים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לנקות מסננים ולבדוק שאין חפץ בבור",
+   "לנתק חשמל ל-30 שניות ולהפעיל שוב",
+   "למדוד את סלילי המשאבה ולבדוק מחבר"
+  ],
+  "parts": [
+   "משאבת סירקולציה",
+   "משאבת חימום"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E22",
+  "slug": "e22",
+  "variants": [
+   "E9240",
+   "E92-40"
+  ],
+  "meaning": {
+   "he": "המסנן סתום",
+   "en": "Filter blocked"
+  },
+  "fault_type": "dw_filter",
+  "causes": [
+   "מסנן מלוכלך או סתום",
+   "שאריות מזון בבור הניקוז",
+   "מסנן לא ננעל במקום"
+  ],
+  "checks": [
+   "להוציא את המסנן, לשטוף במים חמים ומברשת רכה",
+   "לנקות את בור הניקוז מתחת למסנן",
+   "להחזיר ולנעול עד הסימון"
+  ],
+  "parts": [
+   "מסנן"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E23",
+  "slug": "e23",
+  "variants": [
+   "E6101"
+  ],
+  "meaning": {
+   "he": "תקלה במשאבת הניקוז (חסומה או תקולה)",
+   "en": "Drain pump fault"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E24",
+  "slug": "e24",
+  "variants": [
+   "E6103",
+   "E61-03"
+  ],
+  "meaning": {
+   "he": "ניקוז חסום: צינור ניקוז מקופל או סתום, מסנן או סיפון",
+   "en": "Drain blocked (hose/filter/siphon)"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E25",
+  "slug": "e25",
+  "variants": [
+   "E6102",
+   "E61-02"
+  ],
+  "meaning": {
+   "he": "משאבת הניקוז חסומה או שמכסה המשאבה רופף",
+   "en": "Drain pump blocked / cover loose"
+  },
+  "fault_type": "dw_drain",
+  "causes": [
+   "מסנן ובור ניקוז סתומים",
+   "מכסה משאבה רופף או משאבה תקועה (זכוכית, גלעינים)",
+   "צינור ניקוז מקופל או סתום",
+   "ניקוז הכיור או הסיפון סתום",
+   "בחיבור לטוחן אשפה חדש: פקק שלא הוסר"
+  ],
+  "checks": [
+   "לנקות מסנן, להוציא מים ולבדוק את מכסה המשאבה מתחת למסנן",
+   "לסובב את האימפלר עם כפית: צריך לזוז חופשי",
+   "לנתק צינור בכיור ולבדוק זרימה לדלי",
+   "לוודא שהצינור עולה בלולאה גבוהה לפני הכיור"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "שסתום חוזר"
+  ],
+  "safety": [
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "dishwasher",
+  "code": "E27",
+  "slug": "e27",
+  "variants": [
+   "E9001"
+  ],
+  "meaning": {
+   "he": "מתח הרשת נמוך מדי",
+   "en": "Supply voltage too low"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מדיחי Bosch (Serie 2-8). בדגמים חדשים הקוד מוצג גם בפורמט ארוך, למשל E15 = E31-00",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blta5a02e4f244618c3/owner-support/error-codes/dishwashers",
+   "https://www.bosch-home.nl/service/ondersteuning/vaatwassers/foutcodes",
+   "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F16",
+  "slug": "f16",
+  "variants": [
+   "E16",
+   "F34",
+   "E34"
+  ],
+  "meaning": {
+   "he": "הדלת לא ננעלה כמו שצריך",
+   "en": "Door not locked"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F17",
+  "slug": "f17",
+  "variants": [
+   "E17",
+   "F29",
+   "E:30-10",
+   "E:92-01"
+  ],
+  "meaning": {
+   "he": "מסננים בכניסת המים או ב-AquaStop סתומים, או לחץ מים נמוך",
+   "en": "Inlet filters blocked / low pressure"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F18",
+  "slug": "f18",
+  "variants": [
+   "E18",
+   "E:00-18",
+   "E:30-80",
+   "E:36-10"
+  ],
+  "meaning": {
+   "he": "ניקוז חסום: צינור, סיפון או משאבה",
+   "en": "Drain blocked"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F21",
+  "slug": "f21",
+  "variants": [
+   "E21"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע או תוף חסום",
+   "en": "Motor fault / drum blocked"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "ב-Bosch מומלץ לכבות ולהדליק פעם אחת. אם חוזר, טכנאי.",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F23",
+  "slug": "f23",
+  "variants": [
+   "E23",
+   "E:00-23"
+  ],
+  "meaning": {
+   "he": "מים בבסיס, AquaStop הופעל",
+   "en": "Water in base (AquaStop)"
+  },
+  "fault_type": "leak",
+  "causes": [
+   "נזילה מצינור פנימי, מהמשאבה או מגומיית הדלת",
+   "עודף קצף שגולש",
+   "מכסה מסנן לא סגור עד הסוף",
+   "חיישן או מצוף בבסיס תקוע"
+  ],
+  "checks": [
+   "לנתק חשמל, להטות קלות או לספוג את המים מהמגש בבסיס",
+   "לחפש מקור: צינורות, מחברים, משאבה, גומייה, מגירת אבקה",
+   "להריץ מחזור קצר עם פאנל פתוח (בזהירות) ולצפות",
+   "לייבש את המצוף ולוודא שהוא זז חופשי"
+  ],
+  "parts": [
+   "גומיית דלת",
+   "צינורות פנימיים",
+   "מצוף/חיישן נזילה"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F32",
+  "slug": "f32",
+  "variants": [
+   "E32",
+   "E:60-2B",
+   "H:32"
+  ],
+  "meaning": {
+   "he": "זוהה חוסר איזון, הסחיטה מוגבלת",
+   "en": "Imbalance detected"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "F33",
+  "slug": "f33",
+  "variants": [
+   "E33",
+   "E:30-20"
+  ],
+  "meaning": {
+   "he": "זוהה עודף קצף",
+   "en": "Excess foam"
+  },
+  "fault_type": "suds",
+  "causes": [
+   "יותר מדי חומר כביסה",
+   "חומר שלא מתאים למכונות חזית (לא HE)",
+   "ניקוז איטי שמשאיר קצף",
+   "במדיח: סבון כלים ידני במקום חומר למדיח"
+  ],
+  "checks": [
+   "להריץ שטיפה בלי חומר עד שאין קצף",
+   "להקטין מינון ולהשתמש בחומר המתאים",
+   "לנקות את מסנן המשאבה ולוודא ניקוז מהיר"
+  ],
+  "parts": [],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "E:36-25",
+  "slug": "e-36-25",
+  "variants": [
+   "E:36-26",
+   "E:38-25",
+   "E:38-26"
+  ],
+  "meaning": {
+   "he": "משאבת הניקוז חסומה",
+   "en": "Drain pump blocked"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "E:10-00",
+  "slug": "e-10-00",
+  "variants": [
+   "E:10-10",
+   "E:10-20"
+  ],
+  "meaning": {
+   "he": "משאבת המינון האוטומטי (i-DOS) חסומה",
+   "en": "Intelligent dosing pump blocked"
+  },
+  "fault_type": "dispenser",
+  "causes": [
+   "מגירת חומר לא סגורה עד הסוף",
+   "שאריות חומר שסותמות את המגירה או את הצינור",
+   "משאבת מינון אוטומטי תקולה"
+  ],
+  "checks": [
+   "להוציא ולנקות את המגירה ואת התא שלה",
+   "להשתמש בחומר נוזלי בלבד במינון אוטומטי",
+   "לבדוק את משאבת המינון וחיבוריה"
+  ],
+  "parts": [
+   "מגירת חומר",
+   "משאבת מינון"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "E80",
+  "slug": "e80",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במעגל ההנעה",
+   "en": "Drive circuit fault"
+  },
+  "fault_type": "motor_current",
+  "causes": [
+   "קצר או זליגה בחיווט המנוע",
+   "מחבר רופף או רטוב",
+   "עומס יתר על המנוע",
+   "נחשול מתח",
+   "מודול אינוורטר תקול"
+  ],
+  "checks": [
+   "לנתק חשמל לדקה ולהפעיל שוב",
+   "לבדוק מחברים במנוע ובכרטיס, כולל סימני מים",
+   "למדוד בידוד בין סלילי המנוע לגוף",
+   "אם חוזר מיד בהתחלת סיבוב, לבדוק מנוע ומודול הנעה"
+  ],
+  "parts": [
+   "מנוע",
+   "מודול אינוורטר",
+   "רתמת מנוע"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "bosch",
+  "appliance": "washer",
+  "code": "H9E",
+  "slug": "h9e",
+  "variants": [],
+  "meaning": {
+   "he": "אין מים חמים: ברז חם סגור, צינור מקופל או מסננת סתומה",
+   "en": "No hot water supply"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Bosch (Serie 4-8, i-DOS). דגמים חדשים מציגים קודים בפורמט E:xx-yy",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.bosch-home.com/us/en/c/spotlight/blt341dacb48f00c362/owner-support/error-codes/washers",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine",
+   "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine",
+   "https://www.bosch-home.nl/service/ondersteuning/wasmachine/foutcodes"
+  ],
+  "confidence": "official"
+ }
+]

@@ -1,0 +1,594 @@
+[
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "E1",
+  "slug": "e1",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן אוויר חוזר ביחידה הפנימית",
+   "en": "Return air sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "זמנית אפשר להפעיל במצב I FEEL (החיישן בשלט).",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "E2",
+  "slug": "e2",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן סוללת המעבה (יחידה חיצונית)",
+   "en": "Condenser coil sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "E3",
+  "slug": "e3",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן סוללת המאייד (יחידה פנימית)",
+   "en": "Evaporator coil sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "E4",
+  "slug": "e4",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במנוע מפוח המאייד או בכרטיס המאייד",
+   "en": "Indoor fan motor / indoor board fault"
+  },
+  "fault_type": "ac_fan_in",
+  "causes": [
+   "מנוע מאוורר פנימי תקול",
+   "מחבר משוב רופף",
+   "להב שמתחכך",
+   "כרטיס פנימי"
+  ],
+  "checks": [
+   "לסובב את הטורבינה ביד",
+   "לבדוק מחברי מנוע",
+   "למדוד מתח הפעלה"
+  ],
+  "parts": [
+   "מנוע מאוורר פנימי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "E5",
+  "slug": "e5",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בין היחידות (מהבהב)",
+   "en": "Indoor/outdoor communication fault"
+  },
+  "fault_type": "ac_comm",
+  "causes": [
+   "כבל תקשורת בין היחידות מחובר לא נכון או רופף",
+   "כרטיס פנימי או חיצוני תקול",
+   "כרטיסים לא תואמים"
+  ],
+  "checks": [
+   "לבדוק חיווט בין היחידות לפי הסכמה ולהדק הדקים",
+   "לבדוק מתח בהדקים",
+   "להחליף כרטיס אם החיווט תקין"
+  ],
+  "parts": [
+   "כרטיס יחידה פנימית",
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F1",
+  "slug": "f1",
+  "variants": [],
+  "meaning": {
+   "he": "זרם גבוה במעבה",
+   "en": "Outdoor high current"
+  },
+  "fault_type": "ac_current",
+  "causes": [
+   "מתח נמוך או לא יציב",
+   "סוללות מלוכלכות ועומס גבוה",
+   "מנוע מאוורר תקוע",
+   "מדחס"
+  ],
+  "checks": [
+   "למדוד מתח בזמן עבודה",
+   "לנקות סוללות",
+   "לבדוק מאווררים",
+   "למדוד זרם מדחס"
+  ],
+  "parts": [],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F2",
+  "slug": "f2",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בכרטיס המעבה",
+   "en": "Outdoor board fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F3",
+  "slug": "f3",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במדחס",
+   "en": "Compressor fault"
+  },
+  "fault_type": "ac_comp",
+  "causes": [
+   "חיווט מדחס",
+   "מאוורר חיצוני לא עובד",
+   "מחליף חום מלוכלך",
+   "מדחס או כרטיס תקולים"
+  ],
+  "checks": [
+   "לבדוק חיווט מדחס",
+   "לבדוק מאוורר חיצוני",
+   "לנקות מעבה",
+   "למדוד מדחס"
+  ],
+  "parts": [
+   "מדחס",
+   "כרטיס חיצוני"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F4",
+  "slug": "f4",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורת מדחס",
+   "en": "Compressor temperature sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F5",
+  "slug": "f5",
+  "variants": [],
+  "meaning": {
+   "he": "טמפרטורת מדחס חריגה",
+   "en": "Compressor temperature fault"
+  },
+  "fault_type": "ac_discharge",
+  "causes": [
+   "חוסר גז",
+   "מעבה מלוכלך",
+   "חיישן ראש מדחס תקול או לא במקום"
+  ],
+  "checks": [
+   "לבדוק את החיישן ומיקומו",
+   "לנקות מעבה",
+   "בדיקת לחצים"
+  ],
+  "parts": [
+   "חיישן ראש מדחס"
+  ],
+  "safety": [
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F6",
+  "slug": "f6",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן אוויר נכנס לסוללת המעבה",
+   "en": "Outdoor air sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F7",
+  "slug": "f7",
+  "variants": [],
+  "meaning": {
+   "he": "מתח נמוך או גבוה בכרטיס המעבה",
+   "en": "Outdoor board under/over voltage"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת נמוך, גבוה או לא יציב",
+   "כבל מאריך או מפצל",
+   "מגע רופף בשקע או בלוח",
+   "תדר או מתח לא תואמים (מכשיר מיובא)"
+  ],
+  "checks": [
+   "לחבר ישירות לשקע קיר בלי מאריך",
+   "למדוד מתח בשקע בזמן עבודה",
+   "לבדוק חיבורים בשקע ובמפסק",
+   "אם חוזר במתח תקין: לבדוק את ספק הכוח בכרטיס"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F8",
+  "slug": "f8",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת תקשורת בכרטיס המעבה",
+   "en": "Outdoor board communication fault"
+  },
+  "fault_type": "ac_comm",
+  "causes": [
+   "כבל תקשורת בין היחידות מחובר לא נכון או רופף",
+   "כרטיס פנימי או חיצוני תקול",
+   "כרטיסים לא תואמים"
+  ],
+  "checks": [
+   "לבדוק חיווט בין היחידות לפי הסכמה ולהדק הדקים",
+   "לבדוק מתח בהדקים",
+   "להחליף כרטיס אם החיווט תקין"
+  ],
+  "parts": [
+   "כרטיס יחידה פנימית",
+   "כרטיס יחידה חיצונית"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F9",
+  "slug": "f9",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה בכרטיס המעבה",
+   "en": "Outdoor board fault"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "F0",
+  "slug": "f0",
+  "variants": [],
+  "meaning": {
+   "he": "תקלה במנוע מאוורר המעבה",
+   "en": "Outdoor fan motor fault"
+  },
+  "fault_type": "ac_hp",
+  "causes": [
+   "מעבה מלוכלך או זרימת אוויר חסומה ביחידה החיצונית",
+   "מאוורר יחידה חיצונית לא עובד",
+   "עודף גז",
+   "ברז שירות סגור",
+   "מתג לחץ גבוה או חיווט"
+  ],
+  "checks": [
+   "לנקות את סוללת היחידה החיצונית ולפנות חסימות",
+   "לוודא שהמאוורר החיצוני מסתובב",
+   "לבדוק ברזי שירות פתוחים",
+   "לבדוק מתג לחץ ומחבר בכרטיס"
+  ],
+  "parts": [
+   "מנוע מאוורר חיצוני",
+   "קבל מאוורר"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ },
+ {
+  "brand": "electra",
+  "appliance": "ac",
+  "code": "FA",
+  "slug": "fa",
+  "variants": [],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורת יניקה במעבה",
+   "en": "Suction temperature sensor fault"
+  },
+  "fault_type": "ac_sensor",
+  "causes": [
+   "חיישן מנותק או מקוצר",
+   "מחבר רופף",
+   "חיישן תקול"
+  ],
+  "checks": [
+   "למדוד התנגדות ולהשוות לטבלת הדגם",
+   "לבדוק חיבור למחבר בכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "אלקטרה קלאסיק אינוורטר (דגמים 12 עד 30). בקלאסיק ON/OFF הקודים E1-E4 זהים. לדגמי 35, 40T ומיני מרכזי יש טבלאות נפרדות",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://tempsystem.co.il/knowledge-center/error-codes/electra-error-codes/",
+   "https://www.electra-air.co.il/guides/"
+  ],
+  "confidence": "community"
+ }
+]

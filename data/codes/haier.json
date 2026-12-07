@@ -1,0 +1,959 @@
+[
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err1",
+  "slug": "err1",
+  "variants": [
+   "ERR1"
+  ],
+  "meaning": {
+   "he": "הדלת לא סגורה כראוי (דגמים ישנים)",
+   "en": "Door not shut (early models)"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err2",
+  "slug": "err2",
+  "variants": [
+   "ERR2"
+  ],
+  "meaning": {
+   "he": "המים לא התנקזו תוך 6 דקות (דגמים ישנים)",
+   "en": "Not drained within 6 minutes"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err3",
+  "slug": "err3",
+  "variants": [
+   "ERR3"
+  ],
+  "meaning": {
+   "he": "חיישן טמפרטורה מנותק או פגום (דגמים ישנים)",
+   "en": "Temperature sensor fault"
+  },
+  "fault_type": "ntc",
+  "causes": [
+   "חיישן טמפרטורה (NTC/תרמיסטור) פתוח או מקוצר",
+   "מחבר רופף או מחומצן",
+   "חיווט קרוע",
+   "תקלה בכרטיס"
+  ],
+  "checks": [
+   "לנתק את המחבר ולמדוד התנגדות. להשוות לטבלה של הדגם (הערך יורד כשהחיישן מתחמם)",
+   "לבדוק שהחיווט לא קרוע או שרוף",
+   "אם החיישן והחיווט תקינים, החשד עובר לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה NTC",
+   "רתמת חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err4",
+  "slug": "err4",
+  "variants": [
+   "ERR4"
+  ],
+  "meaning": {
+   "he": "תקלת חימום, מופיע בסוף התוכנית (דגמים ישנים)",
+   "en": "Heater error"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err5",
+  "slug": "err5",
+  "variants": [
+   "ERR5"
+  ],
+  "meaning": {
+   "he": "המפלס לא הושג תוך 8 דקות (דגמים ישנים)",
+   "en": "Water level not reached in 8 minutes"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "Haier מציינת גם צינור ניקוז נמוך מ-80 ס\"מ או קצה צינור שקוע במים כגורם, כי המים נשאבים החוצה בזמן המילוי.",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err7",
+  "slug": "err7",
+  "variants": [
+   "ERR7"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע (דגמים ישנים)",
+   "en": "Motor error"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Err8",
+  "slug": "err8",
+  "variants": [
+   "ERR8"
+  ],
+  "meaning": {
+   "he": "המים עברו את מפלס ההגנה (דגמים ישנים)",
+   "en": "Water above protective level"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "Unb",
+  "slug": "unb",
+  "variants": [
+   "UNB"
+  ],
+  "meaning": {
+   "he": "חוסר איזון",
+   "en": "Out of balance"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E02",
+  "slug": "e02",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בכניסת מים או בסגירת הדלת",
+   "en": "Water inlet or door closing problem"
+  },
+  "fault_type": "inlet",
+  "causes": [
+   "ברז מים סגור או פתוח חלקית",
+   "מסננת רשת סתומה בכניסת הצינור או בשסתום",
+   "צינור כניסה מקופל, לחוץ או קפוא",
+   "לחץ מים נמוך בבית",
+   "שסתום כניסה (ברז חשמלי) תקול או ללא מתח",
+   "חיישן מפלס לא מזהה את המילוי"
+  ],
+  "checks": [
+   "לוודא שהברז פתוח עד הסוף ושזורמים בערך 10 ליטר לדקה מברז פתוח",
+   "לסגור ברז, לפרק את צינור הכניסה ולנקות את מסננת הרשת",
+   "ליישר קיפולים ולוודא שהצינור לא לחוץ מאחורי המכשיר",
+   "למדוד מתח 230V על סליל השסתום בזמן מילוי, ואם יש מתח ואין זרימה, לבדוק רציפות בסליל",
+   "אם השסתום תקין, לבדוק את חיישן המפלס והצינורית שלו"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "צינור כניסה",
+   "מסננת רשת",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "Haier מציינת לחץ מינימלי של 0.3 בר (0.03 MPa) בערך. לבדוק בספר הדגם.",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E03",
+  "slug": "e03",
+  "variants": [],
+  "meaning": {
+   "he": "המכונה לא מצליחה לנקז",
+   "en": "Drain problem"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E04",
+  "slug": "e04",
+  "variants": [],
+  "meaning": {
+   "he": "עודף קצף או מים מעל המפלס המרבי",
+   "en": "Excess foam / overfill"
+  },
+  "fault_type": "overflow",
+  "causes": [
+   "שסתום כניסה לא נסגר עד הסוף (ממשיך להזרים גם בלי מתח)",
+   "חיישן מפלס או הצינורית שלו תקולים",
+   "עודף קצף שמשבש את מדידת המפלס",
+   "ניקוז שמחזיר מים (סיפונינג)"
+  ],
+  "checks": [
+   "לנתק חשמל: אם המים ממשיכים להיכנס, השסתום דולף ויש להחליפו",
+   "לבדוק את צינורית חיישן המפלס (סתימה, נזילה)",
+   "לבדוק שקצה צינור הניקוז בגובה הנכון ולא שקוע במים"
+  ],
+  "parts": [
+   "שסתום כניסה",
+   "חיישן מפלס"
+  ],
+  "safety": [
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "אצל יצרנים אחרים E04 מסמן דברים אחרים. לבדוק את המותג.",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E05",
+  "slug": "e05",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במעגל החשמלי",
+   "en": "Electrical circuit problem"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E06",
+  "slug": "e06",
+  "variants": [],
+  "meaning": {
+   "he": "עומס כביסה לא תקין או לא מאוזן",
+   "en": "Incorrect / unbalanced load"
+  },
+  "fault_type": "unbalance",
+  "causes": [
+   "פריט בודד כבד או כביסה מגולגלת לצד אחד",
+   "עומס קטן מדי או גדול מדי",
+   "המכונה לא מפולסת",
+   "ברגי הובלה לא הוצאו (במכונה חדשה)",
+   "בולמים או קפיצים שחוקים",
+   "תקלה בחיישן מהירות או ברטט"
+  ],
+  "checks": [
+   "לפרוס את הכביסה מחדש ולהוסיף כמה פריטים דומים",
+   "לפלס את המכונה ולהדק את אומי הנעילה ברגליים",
+   "במכונה חדשה: לוודא שכל ברגי ההובלה הוצאו",
+   "לבדוק בולמים: לדחוף את התוף למטה, הוא צריך לחזור בלי לקפוץ",
+   "אם חוזר עם עומס תקין: לבדוק מיסבים, חיישן מהירות ומנוע"
+  ],
+  "parts": [
+   "בולמי זעזועים",
+   "קפיצי תוף",
+   "רגליות"
+  ],
+  "safety": [
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E07",
+  "slug": "e07",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במערכת נעילת הדלת",
+   "en": "Door lock system problem"
+  },
+  "fault_type": "door",
+  "causes": [
+   "הדלת לא נסגרת עד הסוף או שבגד תקוע בגומייה",
+   "תפס הדלת או ציר שבור או מעוקם",
+   "מנעול הדלת תקול",
+   "מחבר או חיווט רופף במנעול",
+   "תקלה בכרטיס הבקרה"
+  ],
+  "checks": [
+   "לפתוח, לנקות את הגומייה ולסגור בלחיצה עד שנשמע קליק",
+   "לבדוק שהתפס בדלת שלם ונכנס ישר לחור המנעול",
+   "לבדוק את המנעול: רציפות במתג ומתח הפעלה מהכרטיס",
+   "לבדוק מחבר וחיווט בין המנעול לכרטיס, במיוחד במעבר דרך הגומייה"
+  ],
+  "parts": [
+   "מנעול דלת",
+   "תפס/ידית דלת",
+   "צירי דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E08",
+  "slug": "e08",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בחיישן מהירות המנוע או מנוע חסום",
+   "en": "Motor speed sensor / motor blocked"
+  },
+  "fault_type": "motor",
+  "causes": [
+   "עומס יתר או חפץ שתקע את התוף",
+   "פחמים שחוקים (במנוע עם פחמים)",
+   "חיישן מהירות (טכו/Hall) תקול",
+   "חיווט מנוע קרוע או מחבר רופף",
+   "מיסבים תפוסים",
+   "מודול הנעה או כרטיס תקול"
+  ],
+  "checks": [
+   "להוציא כביסה ולסובב את התוף ביד. צריך להסתובב חלק ובשקט",
+   "לבדוק חפצים בין התוף לגיגית",
+   "במנוע עם פחמים: לבדוק אורך פחמים ומצב הקולקטור",
+   "למדוד את סלילי המנוע ואת חיישן המהירות",
+   "לבדוק את הרתמה בין המנוע לכרטיס"
+  ],
+  "parts": [
+   "מנוע",
+   "פחמים",
+   "חיישן מהירות",
+   "רצועה",
+   "מיסבים"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "מכשיר כבד: להזיז בשניים ולשמור על הצינורות מאחור."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "Haier ממליצה לחכות שעה לפני הפעלה של מכונה שהגיעה ממקום קר.",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E09",
+  "slug": "e09",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בכרטיס האלקטרוני",
+   "en": "Electronic board problem"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E11",
+  "slug": "e11",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במעגל האלקטרוני",
+   "en": "Electronic circuit problem"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E12",
+  "slug": "e12",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במערכת הייבוש (מכונה משולבת)",
+   "en": "Drying system problem"
+  },
+  "fault_type": "dry_overheat",
+  "causes": [
+   "צינור פליטה או מסנן מוך סתומים",
+   "טרמוסטט מחזורי או הגבלה תקולים",
+   "גוף חימום שנוגע במארז או מקוצר",
+   "במכשיר חשמלי: מתח נמוך גורם לחימום חלש"
+  ],
+  "checks": [
+   "לנקות את מסלול האוויר כולו ולמדוד זרימה ביציאה",
+   "לבדוק טרמוסטטים ונתיך תרמי ברציפות",
+   "לבדוק את גוף החימום והבידוד שלו"
+  ],
+  "parts": [
+   "נתיך תרמי",
+   "טרמוסטט הגבלה",
+   "גוף חימום"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E13",
+  "slug": "e13",
+  "variants": [
+   "E15",
+   "E17"
+  ],
+  "meaning": {
+   "he": "בעיה במעגל האלקטרוני",
+   "en": "Electronic circuit problem"
+  },
+  "fault_type": "board",
+  "causes": [
+   "תקלה בכרטיס הבקרה או בזיכרון שלו",
+   "תקלה זמנית אחרי הפסקת חשמל או נחשול",
+   "תצורה שגויה אחרי החלפת כרטיס"
+  ],
+  "checks": [
+   "לנתק חשמל לכמה דקות ולהפעיל שוב",
+   "לבדוק סימני חום, נוזל או רכיבים נפוחים בכרטיס",
+   "אם חוזר: החלפת כרטיס או תכנות לפי הוראות היצרן"
+  ],
+  "parts": [
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E20",
+  "slug": "e20",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במעגל הניקוז, לרוב חפץ במשאבה או בצינור",
+   "en": "Drain circuit problem"
+  },
+  "fault_type": "drain",
+  "causes": [
+   "מסנן משאבת הניקוז סתום (מטבעות, סיכות, גומיות, שיער)",
+   "צינור ניקוז מקופל או סתום",
+   "סיפון או ניקוז קיר סתום",
+   "משאבת ניקוז תקולה או אימפלר שבור",
+   "עודף קצף שמונע שאיבה",
+   "תקלה בחיווט המשאבה או בכרטיס"
+  ],
+  "checks": [
+   "לנקז את המים דרך צינור החירום ליד המסנן לפני שפותחים אותו",
+   "לפתוח את המסנן, לנקות ולוודא שהאימפלר מסתובב בחופשיות",
+   "לנתק את צינור הניקוז מהקיר ולבדוק זרימה לדלי",
+   "להקשיב לזמזום המשאבה בזמן ניקוז. זמזום בלי זרימה = חסימה. שקט = חשמל, סליל או כרטיס",
+   "למדוד מתח למשאבה בזמן ניקוז ורציפות בסליל"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "צינור ניקוז",
+   "מסנן משאבה"
+  ],
+  "safety": [
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים.",
+   "במשאבות ובמסננים יש לפעמים שברי זכוכית. לעבוד עם כפפות.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E21",
+  "slug": "e21",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה בקריאת מפלס המים",
+   "en": "Water level reading problem"
+  },
+  "fault_type": "pressure",
+  "causes": [
+   "חיישן לחץ/מפלס תקול",
+   "צינורית החיישן סתומה, מקופלת או דולפת",
+   "תא האוויר (Air trap) סתום בלכלוך",
+   "חיווט או כרטיס"
+  ],
+  "checks": [
+   "לבדוק את הצינורית מהחיישן לגיגית: לנשוף בעדינות ולשמוע קליק בחיישן ישן",
+   "לנקות את תא האוויר בתחתית הגיגית",
+   "למדוד את אות החיישן (תדר או התנגדות לפי הדגם)"
+  ],
+  "parts": [
+   "חיישן מפלס",
+   "צינורית חיישן"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ },
+ {
+  "brand": "haier",
+  "appliance": "washer",
+  "code": "E22",
+  "slug": "e22",
+  "variants": [],
+  "meaning": {
+   "he": "בעיה במערכת חימום המים",
+   "en": "Water heating problem"
+  },
+  "fault_type": "heater_wash",
+  "causes": [
+   "גוף חימום שרוף (פתוח)",
+   "אבנית כבדה על הגוף",
+   "חיישן טמפרטורה (NTC) תקול",
+   "ממסר חימום בכרטיס תקול",
+   "חיווט או מחבר שרוף"
+  ],
+  "checks": [
+   "למדוד התנגדות בגוף החימום. גוף 2kW ב-230V צריך להראות בערך 26 אוהם. אינסוף = שרוף",
+   "לבדוק בידוד בין הדקי הגוף למארז (הגוף מקפיץ פחת אם יש זליגה)",
+   "למדוד את חיישן הטמפרטורה ולהשוות לטבלת הדגם",
+   "לבדוק מחברים שחורים או שרופים"
+  ],
+  "parts": [
+   "גוף חימום",
+   "חיישן טמפרטורה NTC",
+   "כרטיס בקרה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "המים בתוף או בגיגית יכולים להיות חמים מאוד. לחכות שיתקררו לפני ניקוז."
+  ],
+  "models": "מכונות כביסה Haier פתח חזית. דגמים ישנים מציגים Err1-Err8, דגמים אירופיים חדשים מציגים E02-E22",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "https://www.haier.co.nz/support/articles/Haier-Front-Loader-Fault-Codes-Early-Models-ka0Jw000000510HIAQ/",
+   "https://www.haier-europe.com/es_ES/pages/asistencia/lavadoras",
+   "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml"
+  ],
+  "confidence": "official"
+ }
+]
