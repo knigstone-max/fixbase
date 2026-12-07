@@ -810,5 +810,605 @@
    "sump": 2
   },
   "threads": []
+ },
+ "dishwasher-not-cleaning": {
+  "comments": 200,
+  "counts": {
+   "filter": 61,
+   "detergent": 54,
+   "hot_water": 22,
+   "spray_arm": 20,
+   "pump": 15,
+   "hardness": 15
+  },
+  "threads": [
+   {
+    "title": "Looking for Advice re Dishwasher",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t4moi6/looking_for_advice_re_dishwasher/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dishwasher filter always dirty",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1rgi29h/dishwasher_filter_always_dirty/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Why do I have this build up?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1rehwkt/why_do_i_have_this_build_up/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "What is this weird stuff I keep pulling out of my dishwater rotor and how do I get rid of it for good?",
+    "url": "https://www.reddit.com/r/fixit/comments/1l5wirr/what_is_this_weird_stuff_i_keep_pulling_out_of_my/",
+    "sub": "fixit"
+   },
+   {
+    "title": "What could cause my glasses to come out of my near-new dishwasher like this?",
+    "url": "https://www.reddit.com/r/fixit/comments/1i9k1kw/what_could_cause_my_glasses_to_come_out_of_my/",
+    "sub": "fixit"
+   },
+   {
+    "title": "My dishwasher detergent doesn’t full dispense. It drips down and gets on the dishes at the front of the bottom rack. I run my water so it gets hot before turning on the dishwasher and I don’t overload the racks or the detergent compartment. What else can I try?",
+    "url": "https://www.reddit.com/r/fixit/comments/1efb64z/my_dishwasher_detergent_doesnt_full_dispense_it/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "fridge-and-freezer-warm": {
+  "comments": 200,
+  "counts": {
+   "refrigerant": 31,
+   "cond_fan": 31,
+   "compressor": 25,
+   "coils": 15,
+   "inverter": 10,
+   "relay": 2
+  },
+  "threads": [
+   {
+    "title": "What are the go to brands for appliances like ovens, fridges, etc?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1wfrxg2/what_are_the_go_to_brands_for_appliances_like/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Why don’t “luxury” refrigerator brands, such as sub zero, make freezer on top refrigerators?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1wfickb/why_dont_luxury_refrigerator_brands_such_as_sub/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "dishwasher-not-draining": {
+  "comments": 200,
+  "counts": {
+   "sink": 75,
+   "hose": 71,
+   "pump": 61,
+   "disposal": 50,
+   "filter": 34,
+   "check_valve": 10
+  },
+  "threads": []
+ },
+ "dishwasher-white-residue": {
+  "comments": 28,
+  "counts": {
+   "detergent": 11,
+   "rinse_aid": 8,
+   "hard": 8,
+   "salt": 2
+  },
+  "threads": []
+ },
+ "fridge-ice-back-wall": {
+  "comments": 300,
+  "counts": {
+   "door_seal": 79,
+   "defrost": 68,
+   "drain": 46,
+   "humidity": 12
+  },
+  "threads": [
+   {
+    "title": "MFT2574DEM01 Not Defrosting and Fridge warm",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vjin6a/mft2574dem01_not_defrosting_and_fridge_warm/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Frigidaire fpfu19f8wf Not Making Ice",
+    "url": "https://www.reddit.com/r/fixit/comments/18uwup8/frigidaire_fpfu19f8wf_not_making_ice/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "fridge-not-cooling-freezer-ok": {
+  "comments": 200,
+  "counts": {
+   "evap_fan": 53,
+   "defrost": 47,
+   "airflow": 33,
+   "heater": 15,
+   "board": 15,
+   "damper": 8
+  },
+  "threads": []
+ },
+ "fridge-runs-constantly": {
+  "comments": 46,
+  "counts": {
+   "door": 21,
+   "fan": 16,
+   "defrost": 9,
+   "coils": 8,
+   "refrigerant": 6
+  },
+  "threads": [
+   {
+    "title": "Can LG Dryer Board be replaced with Samsung Board ?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tytrb1/can_lg_dryer_board_be_replaced_with_samsung_board/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Whirlpool French door refrigerator constantly running.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1nw9ry0/whirlpool_french_door_refrigerator_constantly/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Fisher Paykel fridge repair",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1m0zm0s/fisher_paykel_fridge_repair/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE modelGSE25HSHJHSS",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ly5aq0/ge_modelgse25hshjhss/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Refrigerator Troubleshooting Suggestions",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/aptonz/refrigerator_troubleshooting_suggestions/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Kenmore Model# 795.69974.900 - freezer not working properly",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/7lko08/kenmore_model_79569974900_freezer_not_working/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "freezer-frost-buildup": {
+  "comments": 141,
+  "counts": {
+   "gasket": 77,
+   "defrost": 67,
+   "sensor": 21,
+   "heater": 18
+  },
+  "threads": [
+   {
+    "title": "rs58k6487sl samsung fridge freezer issue :(",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1trsirs/rs58k6487sl_samsung_fridge_freezer_issue/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG Fridge - one year old: Fridge not cooling. Freezer is still cold, but not making ice",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tnagof/lg_fridge_one_year_old_fridge_not_cooling_freezer/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG fridge too cold",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1r5fj7s/lg_fridge_too_cold/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Hotpoint fridge not cooling",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1q4h7x2/hotpoint_fridge_not_cooling/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Freezer keeps doing this. What's going on and is my food still safe to eat?",
+    "url": "https://www.reddit.com/r/fixit/comments/1kttbs4/freezer_keeps_doing_this_whats_going_on_and_is_my/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Frigidaire Refrigerator Side Not Cooling",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1jvwzpz/frigidaire_refrigerator_side_not_cooling/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "fridge-water-under-crisper": {
+  "comments": 82,
+  "counts": {
+   "ice": 51,
+   "drain": 39,
+   "door": 28,
+   "heater": 3
+  },
+  "threads": []
+ },
+ "fridge-freezing-food": {
+  "comments": 175,
+  "counts": {
+   "vent": 101,
+   "setting": 87,
+   "thermistor": 30,
+   "damper": 18
+  },
+  "threads": [
+   {
+    "title": "Update: Fridge Uneven Temps",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1s2t9hr/update_fridge_uneven_temps/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Does this refrigerator diagnosis sound correct? Can I fix it myself?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/15a52t4/does_this_refrigerator_diagnosis_sound_correct/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Update: is it normal for a freezer to reach 40F+",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/10s5hjv/update_is_it_normal_for_a_freezer_to_reach_40f/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Refrigerator is freezing everything",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/10fhfi9/refrigerator_is_freezing_everything/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "What do people in the north US do when winter storms take out electricity?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/zsw4y5/what_do_people_in_the_north_us_do_when_winter/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Is it ok to unplug a fridge from the wall to let the freezer compartment fully defrost?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/5un9gx/is_it_ok_to_unplug_a_fridge_from_the_wall_to_let/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "ac-leaking-water": {
+  "comments": 77,
+  "counts": {
+   "pan": 25,
+   "freeze": 23,
+   "drain": 6,
+   "slope": 6,
+   "filter": 3
+  },
+  "threads": [
+   {
+    "title": "Mini-splits or Central Air?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1tab7mh/minisplits_or_central_air/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "First time homeowner — what's the one thing you wish someone told you before your first year?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1t15kds/first_time_homeowner_whats_the_one_thing_you_wish/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Contractor installed mini split in bedroom but didn’t tell me about the condensation issue - now my drywall is damaged",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1qeda3l/contractor_installed_mini_split_in_bedroom_but/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "What’s one home design decision you regret every single day?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1ltvv3t/whats_one_home_design_decision_you_regret_every/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Should I completely remove or reinsulate my basement ceiling?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1kts2vd/should_i_completely_remove_or_reinsulate_my/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Would installing sail shades above rooftops significantly reduce indoor temperatures during long, hot, and sunny days?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1e50c1q/would_installing_sail_shades_above_rooftops/",
+    "sub": "HomeImprovement"
+   }
+  ]
+ },
+ "fridge-noisy": {
+  "comments": 58,
+  "counts": {
+   "evap_fan": 32,
+   "compressor": 18,
+   "ice_maker": 10,
+   "cond_fan": 3
+  },
+  "threads": [
+   {
+    "title": "Frigidaire FFSS2325TP loud fan hum stops instantly when either door opens — normal or bad evaporator fan?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vqjv1v/frigidaire_ffss2325tp_loud_fan_hum_stops/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Is it worth trying to repair this ?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1sk8n8y/is_it_worth_trying_to_repair_this/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "refrigerator noise",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1qtpse2/refrigerator_noise/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Refrigerator freezer question. The compressor line is frosted over inside the freezer before it gets to the condenser coil. But the condenser coil isn't cold.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1q9dz80/refrigerator_freezer_question_the_compressor_line/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Dirty condenser after paying for compressor replacement?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/12e5g0o/dirty_condenser_after_paying_for_compressor/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG refrigerator loud buzzing noise",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/rm6i0k/lg_refrigerator_loud_buzzing_noise/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "oven-trips-breaker": {
+  "comments": 69,
+  "counts": {
+   "breaker": 69,
+   "wiring": 22,
+   "element": 8,
+   "moisture": 1
+  },
+  "threads": [
+   {
+    "title": "Our Place Wonder Oven - time control failure",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1nqnaqp/our_place_wonder_oven_time_control_failure/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Microwave Issue",
+    "url": "https://www.reddit.com/r/fixit/comments/1gyzo3t/microwave_issue/",
+    "sub": "fixit"
+   },
+   {
+    "title": "GE electric oven trips GFCI breaker during preheat, then is fine.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/11c259t/ge_electric_oven_trips_gfci_breaker_during/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Outlets keep tripping",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/lrvv1o/outlets_keep_tripping/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Opening microwave when running trips circuit breaker",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/j6w49l/opening_microwave_when_running_trips_circuit/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Oven triggers switch that turns off all sockets in home",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/5k72my/oven_triggers_switch_that_turns_off_all_sockets/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "oven-fan-not-working": {
+  "comments": 300,
+  "counts": {
+   "element": 39,
+   "board": 35,
+   "switch": 31,
+   "motor": 22
+  },
+  "threads": [
+   {
+    "title": "Jenn-Air electric oven heats up slowly when in convect mode",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1tvqa7z/jennair_electric_oven_heats_up_slowly_when_in/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "UK - Hotpoint HUD61P Main Oven Not working - Fault finding help please?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t8auqd/uk_hotpoint_hud61p_main_oven_not_working_fault/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "LG LRE3061ST Oven doesnt get above ~350 Degrees on bake.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1sk4buo/lg_lre3061st_oven_doesnt_get_above_350_degrees_on/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "I'm trying to choose a new oven. Are the ovens that have an air fryer and microwave function worth it? Does it really replace the need for these other appliances, and are those functions the same as the individual appliance?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1k4almd/im_trying_to_choose_a_new_oven_are_the_ovens_that/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Samsung Oven C-D1 Error Code - Door lock failure",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/16krw32/samsung_oven_cd1_error_code_door_lock_failure/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Electrolux Oven Tripping RCD (Safety Switch)",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/pkqahd/electrolux_oven_tripping_rcd_safety_switch/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "fridge-leaking-water": {
+  "comments": 190,
+  "counts": {
+   "drain": 67,
+   "water_line": 54,
+   "ice_maker": 49,
+   "level": 5
+  },
+  "threads": []
+ },
+ "oven-not-heating": {
+  "comments": 300,
+  "counts": {
+   "bake_element": 156,
+   "sensor": 46,
+   "board": 43,
+   "fuse": 13,
+   "igniter": 10,
+   "clock": 7
+  },
+  "threads": [
+   {
+    "title": "LG gas oven igniter failed constant-ON. Thank God I was home.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1usa5uj/lg_gas_oven_igniter_failed_constanton_thank_god_i/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Oven repair, oven gets to temp but wont hold",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1t4vxb3/oven_repair_oven_gets_to_temp_but_wont_hold/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Oven set on fire. Landlord once again --2nd time--only replaced the bottom coil. I Can't smell due to nerve/brain damage.....so I can't smell fires or smoke. I told him I didn't feel safe with a consistent unreliable oven and would prefer to have it replaced.....They said no. Is my oven still safe??",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1sz6wrm/oven_set_on_fire_landlord_once_again_2nd_timeonly/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "GE Oven Element Failed but Still Heats Oven with Oven Off",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1rl0aws/ge_oven_element_failed_but_still_heats_oven_with/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "I'm trying to choose a new oven. Are the ovens that have an air fryer and microwave function worth it? Does it really replace the need for these other appliances, and are those functions the same as the individual appliance?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1k4almd/im_trying_to_choose_a_new_oven_are_the_ovens_that/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "This tube in my oven broke in half while it was heating, which immediately stopped the oven. Is this something I can replace or repair?",
+    "url": "https://www.reddit.com/r/fixit/comments/1hzba3d/this_tube_in_my_oven_broke_in_half_while_it_was/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "ac-outdoor-unit-not-running": {
+  "comments": 225,
+  "counts": {
+   "compressor": 32,
+   "breaker": 23,
+   "capacitor": 17,
+   "comm": 15,
+   "contactor": 7
+  },
+  "threads": [
+   {
+    "title": "AC unit display is on but system won't kick in after power outage: hard reset or capacitor?",
+    "url": "https://www.reddit.com/r/fixit/comments/1ve8v8n/ac_unit_display_is_on_but_system_wont_kick_in/",
+    "sub": "fixit"
+   },
+   {
+    "title": "What's a repair everyone assumes needs a professional that a normal person can actually do?",
+    "url": "https://www.reddit.com/r/fixit/comments/1v81wbk/whats_a_repair_everyone_assumes_needs_a/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Sweating my ass off",
+    "url": "https://www.reddit.com/r/fixit/comments/1tqohf5/sweating_my_ass_off/",
+    "sub": "fixit"
+   },
+   {
+    "title": "AC not turning on.  Engineer stumped.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1kovivd/ac_not_turning_on_engineer_stumped/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "AC outside fan not spinning and making click sound",
+    "url": "https://www.reddit.com/r/fixit/comments/1cqe4dk/ac_outside_fan_not_spinning_and_making_click_sound/",
+    "sub": "fixit"
+   },
+   {
+    "title": "HVAC, total replacement",
+    "url": "https://www.reddit.com/r/fixit/comments/10txvre/hvac_total_replacement/",
+    "sub": "fixit"
+   }
+  ]
+ },
+ "ac-not-cooling": {
+  "comments": 300,
+  "counts": {
+   "refrigerant": 38,
+   "fan": 32,
+   "coil": 20,
+   "filter": 12,
+   "capacitor": 7
+  },
+  "threads": [
+   {
+    "title": "Florida, room we keep closed smells musty every time we open it - what do I do?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1wdb8px/florida_room_we_keep_closed_smells_musty_every/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "House smells like vanilla chalky perfume carmel smell help!!",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1uji44r/house_smells_like_vanilla_chalky_perfume_carmel/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "How do I make my bedroom cooler when my parents set the AC to 78?",
+    "url": "https://www.reddit.com/r/HomeImprovement/comments/1ud1t01/how_do_i_make_my_bedroom_cooler_when_my_parents/",
+    "sub": "HomeImprovement"
+   },
+   {
+    "title": "Sweating my ass off",
+    "url": "https://www.reddit.com/r/fixit/comments/1tqohf5/sweating_my_ass_off/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Bunny chewed through my ac cord, anything i can do or am i cooked?",
+    "url": "https://www.reddit.com/r/fixit/comments/1rzteg2/bunny_chewed_through_my_ac_cord_anything_i_can_do/",
+    "sub": "fixit"
+   },
+   {
+    "title": "Paid $480 for a fake “AC refill.” Two months later, I installed my own system",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ojs55l/paid_480_for_a_fake_ac_refill_two_months_later_i/",
+    "sub": "appliancerepair"
+   }
+  ]
+ },
+ "microwave-not-heating": {
+  "comments": 293,
+  "counts": {
+   "magnetron": 55,
+   "fuse": 34,
+   "diode": 23,
+   "door_switch": 20,
+   "capacitor": 18,
+   "transformer": 13
+  },
+  "threads": [
+   {
+    "title": "Kenmore apartment microwave not functioning properly and makes my apartment lights flicker and trips my circuit breaker (more details in comments)",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1vakx42/kenmore_apartment_microwave_not_functioning/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Samsung ME16702SES Microwave popping 20A/250V fuse on start.",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1paygpy/samsung_me16702ses_microwave_popping_20a250v_fuse/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Appliance Repair Guys, what kind of problems are you typically solving for residential customers throughout the week?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1ioo5y9/appliance_repair_guys_what_kind_of_problems_are/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Microwave not heating. Magnetron tested good. Help?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/1bt27qr/microwave_not_heating_magnetron_tested_good_help/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Microwave turns on when opening the door. Apparently this dangerous failure is common? Why is the safety mechanism so poorly designed?",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/18ck9wd/microwave_turns_on_when_opening_the_door/",
+    "sub": "appliancerepair"
+   },
+   {
+    "title": "Frigidaire Gallery Wall Oven Microwave Combo Shuts off When Using Microwave",
+    "url": "https://www.reddit.com/r/appliancerepair/comments/17lgi34/frigidaire_gallery_wall_oven_microwave_combo/",
+    "sub": "appliancerepair"
+   }
+  ]
  }
 }

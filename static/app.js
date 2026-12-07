@@ -63,6 +63,7 @@ function render(text){
   var h=isSearchPage?'<div class="res-count">'+res.length+' תוצאות</div>':'';
   h+=shown.map(function(d){
     if(d.t==='c')return'<a class="res" href="'+d.u+'"><b class="k" dir="ltr">'+esc(d.code)+'</b><span><b>'+esc(d.title)+'</b><small>'+esc(d.bn)+' · '+esc(d.an)+'</small></span></a>';
+    if(d.t==='t')return'<a class="res" href="'+d.u+'"><b class="k sym" dir="ltr">TEST</b><span><b>'+esc(d.title)+'</b><small dir="ltr">'+esc(d.pf||'')+'</small></span></a>';
     if(d.t==='s')return'<a class="res" href="'+d.u+'"><b class="k sym">תקלה</b><span><b>'+esc(d.title)+'</b><small>'+esc(d.an)+'</small></span></a>';
     return'<a class="res" href="'+d.u+'"><b class="k sym">יצרן</b><span><b>'+esc(d.title)+'</b><small>כל הקודים</small></span></a>';
   }).join('');

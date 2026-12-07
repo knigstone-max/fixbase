@@ -35,6 +35,7 @@ scripts/seed/*.py                          ├─ HTML pages (one per code / sym
 | `/brand/<brand>/<appliance>/` | Full code table with an instant filter (offline-friendly) |
 | `/code/<brand>-<appliance>-<code>/` | One code: meaning, variants, causes (most likely first), checks, parts, safety, models, related symptoms, same fault at other brands, sources |
 | `/symptom/` and `/symptom/<slug>/` | Symptom index and pages: causes ranked, diagnostic flow, parts, safety, related codes, community sources |
+| `/test-mode/` and `/test-mode/<brand>-<appliance>-<platform>/` | Service / test mode: entry, test steps, fault history, clearing, exit, component values |
 | `/search/?q=` | Full results page (shareable) |
 | `/manuals/` | Placeholder for phase 2 |
 | `/safety/` `/sources/` `/about/` | Disclaimer, all sources, about |
@@ -78,6 +79,23 @@ scripts/seed/*.py                          ├─ HTML pages (one per code / sym
   "community": {"comments": 300, "mentions": {"pump": 108}, "threads": ["https://reddit.com/..."]}
 }
 ```
+
+`data/testmodes.json` (optional; pages appear only when it has entries) – array of:
+
+```jsonc
+{
+  "id": "<brand>-<appliance>-<platform>",     // URL: /test-mode/<id>/
+  "brand": "samsung", "appliance": "washer", "platform": "...", "models": "...",
+  "enter":   ["numbered steps, key combos and timing, labels exactly as on the panel"],
+  "steps":   [{"key": "display / step", "action": "what it tests"}],
+  "history": ["how to read stored faults"], "clear": ["..."], "exit": ["..."],
+  "components": [{"part": "...", "value": "e.g. 20–40 Ω", "where": "connector / condition"}],
+  "safety": ["..."], "notes": ["..."],
+  "sources": ["<manual name / model>"]          // a label, not a URL; manuals are never republished
+}
+```
+
+Code records may also carry `trigger` (when the fault is logged), `measure` (same shape as `components`), and `test_modes` (ids). A `sources` item that is not a URL is rendered as a service-manual label. Test-mode pages are linked from brand, brand/appliance, appliance and code pages, and indexed for search ("טסט", "מצב שירות", "test mode", brand, platform).
 
 Rules for content: never invent a code; each code must have a source; text is written in our own words; Reddit/forum content is summarized, never quoted, never attributed to a user name; thread links appear as "community sources".
 

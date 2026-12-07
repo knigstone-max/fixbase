@@ -104,3 +104,6 @@ ul.rel b{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--acc);marg
 mark{background:rgba(245,158,11,.35);color:inherit;border-radius:3px}
 @media(max-width:560px){.hero h1{font-size:25px}.big-search button{padding:0 14px}.code-big{font-size:36px;min-width:80px;padding:12px}.meaning{font-size:21px}.logo-txt{display:none}}
 @media print{.top,.foot,.actions,.table-tools{display:none}}
+.manual-src{font-weight:600}
+table.comp td.val{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+.tm-page .steps li{margin-bottom:4px}

@@ -19,6 +19,19 @@ CODES = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/codes/*.json"))):
     CODES += json.load(open(f, encoding="utf-8"))
 SYMS = load("data/symptoms.json")
+TM_PATH = os.path.join(ROOT, "data/testmodes.json")
+TMS = load("data/testmodes.json") if os.path.exists(TM_PATH) else []
+TM = {t["id"]: t for t in TMS}
+def tm_url(t): return url(f"test-mode/{t['id']}/")
+def tms_for(brand=None, app=None):
+    return [t for t in TMS if (brand is None or t["brand"] == brand) and (app is None or t["appliance"] == app)]
+def tm_links(lst, title="מצב שירות / טסט"):
+    if not lst: return ""
+    return f'<section><h2 class="h2">{title}</h2><ul class="rel">' + "".join(f'<li><a href="{tm_url(t)}"><b dir="ltr">TEST</b> {E(BR[t["brand"]]["name"])} · {E(AP[t["appliance"]]["he"])} · <span dir="ltr">{E(t["platform"])}</span></a></li>' for t in lst) + '</ul></section>'
+def comp_table(rows):
+    if not rows: return ""
+    h = '<div class="tbl-wrap"><table class="codes comp"><thead><tr><th>רכיב</th><th>ערך תקין</th><th>איפה / תנאי מדידה</th></tr></thead><tbody>'
+    return h + "".join(f'<tr><td>{E(r["part"])}</td><td dir="ltr" class="val">{E(r["value"])}</td><td>{E(r.get("where",""))}</td></tr>' for r in rows) + '</tbody></table></div>'
 SY = {s["slug"]: s for s in SYMS}
 CONF = {"official": ("רשמי", "מקור יצרן", "ok"), "service-manual": ("מדריך שירות", "מתוך מדריך שירות של היצרן", "sm"),
         "community": ("קהילה / אתר תיקונים", "מקור משני: אתר תיקונים או דיווחי טכנאים", "cm")}
@@ -109,6 +122,13 @@ def ul(items, tag="ul", cls=""):
     if not items: return ""
     return f'<{tag}{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{E(i)}</li>" for i in items) + f"</{tag}>"
 
+def src_li(u, full=False):
+    if not u.startswith("http"):
+        return f'<li><span class="manual-src">📘 {E(u)}</span> <span class="muted small">(מדריך שירות, לא מפורסם באתר)</span></li>'
+    extra = f' <span class="muted small" dir="ltr">{E(u[:90])}</span>' if full == "short" else ""
+    label = E(u) if full is True else E(host(u))
+    return f'<li><a href="{E(u)}" rel="nofollow noopener" target="_blank"{" dir=ltr" if full is True else ""}>{label}</a>{extra}</li>'
+
 def host(u):
     m = re.match(r"https?://([^/]+)", u); return m.group(1).replace("www.", "") if m else u
 
@@ -179,6 +199,7 @@ def build():
         if bl: body += f'<section><h2 class="h2">קודי תקלה לפי יצרן</h2><div class="cards brands">{bl}</div></section>'
         if rows: body += f'<section><h2 class="h2">כל הקודים ({len(rows)})</h2>{code_table(sorted(rows,key=lambda c:(c["brand"],c["code"])), show_brand=True)}</section>'
         if not rows: body += '<p class="muted">עדיין אין קודי תקלה למכשיר הזה במאגר. התקלות הנפוצות למעלה כבר זמינות.</p>'
+        body += tm_links(tms_for(app=a["id"]), "מצבי שירות / טסט לפי יצרן")
         write(f'{a["id"]}/index.html', page(a["he"], body, desc=f'קודי תקלה ותקלות נפוצות ב{a["he"]}: ' + ", ".join(b["name"] for b in brands_here), path=a["id"]+"/", crumbs=[(a["he"], None)]))
         pages.append(a["id"]+"/")
 
@@ -193,6 +214,7 @@ def build():
         for x in apps:
             blk = by_ba[(b["id"], x)]
             body += f'<section><h2 class="h2">{E(AP[x]["he"])}</h2><p class="muted small">{E(blk[0]["models"])}</p>{code_table(blk)}</section>'
+        body += tm_links(tms_for(b["id"]))
         write(f'brand/{b["id"]}/index.html', page(f'קודי תקלה {b["name"]}', body, desc=f'קודי תקלה {b["name"]}: ' + ", ".join(AP[x]["he"] for x in apps), path=f'brand/{b["id"]}/', crumbs=[("יצרנים", url("brand/")), (b["name"], None)]))
         pages.append(f'brand/{b["id"]}/')
         for x in apps:
@@ -201,7 +223,8 @@ def build():
             body = f'<h1 class="pt">{icon(AP[x]["icon"])} {E(b["name"])} · {E(AP[x]["he"])}</h1><p class="muted">{E(blk[0]["models"])}</p>'
             body += f'<p class="small">{len(blk)} קודים. לחיצה על קוד פותחת גורמים, בדיקות וחלקים.</p>'
             body += code_table(blk)
-            body += '<section class="srcs"><h2 class="h2">מקורות</h2><ul>' + "".join(f'<li><a href="{E(s)}" rel="nofollow noopener" target="_blank">{E(host(s))}</a> <span class="muted small" dir="ltr">{E(s[:90])}</span></li>' for s in srcs) + '</ul></section>'
+            body += '<section class="srcs"><h2 class="h2">מקורות</h2><ul>' + "".join(src_li(s, "short") for s in srcs) + '</ul></section>'
+            body = body.replace('<section class="srcs">', tm_links(tms_for(b["id"], x)) + '<section class="srcs">', 1)
             write(f'brand/{b["id"]}/{x}/index.html', page(f'קודי תקלה {b["name"]} {AP[x]["he"]}', body, desc=f'טבלת קודי תקלה ל{AP[x]["he"]} {b["name"]}: ' + ", ".join(c["code"] for c in blk[:20]), path=f'brand/{b["id"]}/{x}/', crumbs=[("יצרנים", url("brand/")), (b["name"], url("brand/"+b["id"]+"/")), (AP[x]["he"], None)]))
             pages.append(f'brand/{b["id"]}/{x}/')
 
@@ -223,16 +246,19 @@ def build():
 {f'<div class="callout warn"><b>שימו לב:</b> {E(c["range_note"])}</div>' if c["range_note"] else ''}
 <div class="actions"><button class="btn share" type="button">שיתוף</button><button class="btn copy" type="button" data-copy="{E(b["name"]+" "+a["he"]+" "+c["code"]+": "+c["meaning"]["he"])}">העתקה</button></div>
 '''
+        if c.get("trigger"): body += f'<section><h2 class="h2">מתי הקוד נרשם</h2><p>{E(c["trigger"])}</p></section>'
         if c["causes"]: body += f'<section><h2 class="h2">גורמים אפשריים <small>(מהנפוץ לנדיר)</small></h2>{ul(c["causes"],"ol","causes")}</section>'
         if c["checks"]: body += f'<section><h2 class="h2">בדיקות ושלבי עבודה</h2>{ul(c["checks"],"ol","steps")}</section>'
+        if c.get("measure"): body += f'<section><h2 class="h2">ערכי מדידה</h2>{comp_table(c["measure"])}<p class="small muted">ערכים מתוך מדריך השירות של הפלטפורמה. למדוד עם חשמל מנותק, אלא אם כתוב אחרת.</p></section>'
         if c["parts"]: body += '<section><h2 class="h2">חלקים נפוצים</h2><div class="parts">' + "".join(f'<span class="part">{E(p)}</span>' for p in c["parts"]) + '</div></section>'
         if c["safety"]: body += f'<section class="callout danger"><h2 class="h2">בטיחות</h2>{ul(c["safety"])}</section>'
         if c["notes"]: body += f'<section><h2 class="h2">הערות</h2><p>{E(c["notes"])}</p></section>'
         body += f'<section><h2 class="h2">דגמים</h2><p>{E(c["models"])}</p><p class="small muted">משמעות הקוד יכולה להשתנות בין סדרות. לאמת מול מדריך השירות של הדגם.</p></section>'
+        body += tm_links([TM[i] for i in c.get("test_modes", []) if i in TM] or tms_for(c["brand"], c["appliance"]), "איך להיכנס למצב שירות")
         if syms: body += '<section><h2 class="h2">תקלות קשורות</h2><div class="cards">' + "".join(sym_card(s) for s in syms) + '</div></section>'
         if rel: body += '<section><h2 class="h2">קודים דומים ב-' + E(b["name"]) + '</h2><ul class="rel">' + "".join(f'<li><a href="{code_url(o)}"><b dir="ltr">{E(o["code"])}</b> {E(o["meaning"]["he"])}</a></li>' for o in rel) + '</ul></section>'
         if other_brands: body += '<section><h2 class="h2">אותה תקלה אצל יצרנים אחרים</h2><ul class="rel">' + "".join(f'<li><a href="{code_url(o)}"><b dir="ltr">{E(o["code"])}</b> {E(BR[o["brand"]]["name"])}: {E(o["meaning"]["he"])}</a></li>' for o in other_brands) + '</ul></section>'
-        body += '<section class="srcs"><h2 class="h2">מקורות</h2><ul>' + "".join(f'<li><a href="{E(s)}" rel="nofollow noopener" target="_blank">{E(host(s))}</a></li>' for s in c["sources"]) + f'</ul><p class="small muted">רמת ודאות: {E(CONF[c["confidence"]][1])}. הניסוח שלנו, לא העתק של המקור.</p></section></article>'
+        body += '<section class="srcs"><h2 class="h2">מקורות</h2><ul>' + "".join(src_li(s) for s in c["sources"]) + f'</ul><p class="small muted">רמת ודאות: {E(CONF[c["confidence"]][1])}. הניסוח שלנו, לא העתק של המקור.</p></section></article>'
         title = f'{b["name"]} {c["code"]} {a["he"]}: {c["meaning"]["he"]}'
         write(f'code/{code_id(c)}/index.html', page(title, body, desc=f'{b["name"]} {a["he"]} קוד {c["code"]}: {c["meaning"]["he"]}. גורמים, בדיקות וחלקים.', path=f'code/{code_id(c)}/', crumbs=[(b["name"], url("brand/"+b["id"]+"/")), (a["he"], url("brand/"+b["id"]+"/"+a["id"]+"/")), (c["code"], None)]))
         pages.append(f'code/{code_id(c)}/')
@@ -261,6 +287,30 @@ def build():
         body += '</article>'
         write(f'symptom/{s["slug"]}/index.html', page(s["title"]["he"], body, desc=f'{s["title"]["he"]}: גורמים נפוצים, סדר אבחון וחלקים.', path=f'symptom/{s["slug"]}/', crumbs=[("תקלות נפוצות", url("symptom/")), (s["title"]["he"], None)]))
         pages.append(f'symptom/{s["slug"]}/')
+
+    # ---------- test / service mode pages
+    if TMS:
+        idx = '<h1 class="pt">מצב שירות / טסט</h1><p class="muted">כניסה למצב בדיקה, הפעלת רכיבים, קריאת היסטוריית תקלות ואיפוס, לפי יצרן ופלטפורמה. מתוך מדריכי שירות.</p>'
+        for a in APPS:
+            lst = tms_for(app=a["id"])
+            if lst: idx += f'<section><h2 class="h2">{icon(a["icon"],"ico sm")} {E(a["he"])}</h2>' + tm_links(lst, "").replace('<h2 class="h2"></h2>', '') + '</section>'
+        write("test-mode/index.html", page("מצב שירות / טסט", idx, path="test-mode/", crumbs=[("מצב שירות", None)])); pages.append("test-mode/")
+    for t in TMS:
+        b, a = BR[t["brand"]], AP[t["appliance"]]
+        body = f'<article class="tm-page"><h1 class="pt">מצב שירות: {E(b["name"])} · {E(a["he"])} <span class="en-h" dir="ltr">{E(t["platform"])}</span></h1>'
+        if t.get("models"): body += f'<p class="muted">דגמים / סדרות: <span dir="ltr">{E(t["models"])}</span></p>'
+        body += '<section class="callout danger"><h2 class="h2">בטיחות</h2>' + ul(t.get("safety") or ["בבדיקות במצב שירות הרכיבים מקבלים מתח. לא לגעת בחיבורים פתוחים, ולנתק חשמל לפני פירוק או מדידת התנגדות."]) + '</section>'
+        for key, ttl in (("enter", "כניסה"), ("history", "קריאת היסטוריית תקלות"), ("clear", "מחיקת תקלות"), ("exit", "יציאה")):
+            if t.get(key): body += f'<section><h2 class="h2">{ttl}</h2>{ul(t[key], "ol", "steps")}</section>'
+            if key == "enter" and t.get("steps"):
+                body += '<section><h2 class="h2">שלבי הבדיקה</h2><div class="tbl-wrap"><table class="codes"><thead><tr><th>שלב / תצוגה</th><th>מה נבדק</th></tr></thead><tbody>' + "".join(f'<tr><td dir="ltr" class="k">{E(x["key"])}</td><td>{E(x["action"])}</td></tr>' for x in t["steps"]) + '</tbody></table></div></section>'
+        if t.get("components"): body += f'<section><h2 class="h2">טבלת בדיקת רכיבים</h2>{comp_table(t["components"])}</section>'
+        if t.get("notes"): body += f'<section><h2 class="h2">הערות</h2>{ul(t["notes"])}</section>'
+        rc = [o for o in CODES if t["id"] in o.get("test_modes", [])] or [o for o in CODES if o["brand"] == t["brand"] and o["appliance"] == t["appliance"]][:0]
+        if rc: body += '<section><h2 class="h2">קודי תקלה בפלטפורמה</h2><ul class="rel">' + "".join(f'<li><a href="{code_url(o)}"><b dir="ltr">{E(o["code"])}</b> {E(o["meaning"]["he"])}</a></li>' for o in rc) + '</ul></section>'
+        body += '<section class="srcs"><h2 class="h2">מקור</h2><ul>' + "".join(src_li(x) for x in t["sources"]) + '</ul><p class="small muted">הניסוח שלנו. מדריך השירות עצמו לא מפורסם באתר.</p></section></article>'
+        write(f'test-mode/{t["id"]}/index.html', page(f'מצב שירות {b["name"]} {a["he"]} {t["platform"]}', body, desc=f'איך להיכנס למצב טסט/שירות ב{a["he"]} {b["name"]} ({t["platform"]}), שלבי בדיקה, היסטוריית תקלות ואיפוס.', path=f'test-mode/{t["id"]}/', crumbs=[("מצב שירות", url("test-mode/")), (f'{b["name"]} · {a["he"]}', None)]))
+        pages.append(f'test-mode/{t["id"]}/')
 
     # ---------- static-ish pages
     write("search/index.html", page("חיפוש", f'<h1 class="pt">חיפוש</h1><form class="big-search" action="{url("search/")}" role="search"><input id="q" name="q" type="search" placeholder="קוד, מותג, דגם או תקלה" aria-label="חיפוש" autocomplete="off" enterkeyhint="search"><button type="submit">חיפוש</button></form><div id="filters" class="chips small-chips"></div><div id="live" class="live results" aria-live="polite"></div><noscript><p>החיפוש דורש JavaScript. אפשר לעבור על <a href="{url("brand/")}">טבלאות הקודים</a>.</p></noscript>', path="search/", crumbs=[("חיפוש", None)])); pages.append("search/")
@@ -294,7 +344,7 @@ def build():
         for x in brand_apps[b["id"]]:
             blk = by_ba[(b["id"], x)]
             srcs = sorted({s for c in blk for s in c["sources"]})
-            sb += f'<section class="srcs"><h2 class="h2">{E(b["name"])} · {E(AP[x]["he"])} {conf_badge(blk[0]["confidence"])}</h2><ul>' + "".join(f'<li><a href="{E(s)}" rel="nofollow noopener" target="_blank" dir="ltr">{E(s)}</a></li>' for s in srcs) + '</ul></section>'
+            sb += f'<section class="srcs"><h2 class="h2">{E(b["name"])} · {E(AP[x]["he"])} {conf_badge(blk[0]["confidence"])}</h2><ul>' + "".join(src_li(s, True) for s in srcs) + '</ul></section>'
     sb += '<section class="srcs"><h2 class="h2">קהילה</h2><p>דפי התקלות הנפוצות מדורגים לפי תגובות ב-r/appliancerepair, ‏r/fixit ו-r/HomeImprovement (דרך ארכיון PullPush הציבורי). הקישורים לשרשורים מופיעים בכל דף תקלה.</p></section>'
     write("sources/index.html", page("מקורות", sb, path="sources/", crumbs=[("מקורות", None)])); pages.append("sources/")
     about = f'<h1 class="pt">אודות FixBase</h1><p>מאגר קודי תקלה ותקלות נפוצות למכשירי חשמל ביתיים, לטכנאים בשטח. מהיר, עובד בנייד וגם בלי קליטה בדפים שכבר נפתחו.</p><ul><li>{len(CODES)} קודי תקלה</li><li>{len(BRANDS)} יצרנים</li><li>{len(SYMS)} תקלות נפוצות</li></ul><p>בהמשך: העלאת מדריכי שירות עם סיכום טכני, וגרסה באנגלית.</p><p class="small muted">עודכן: {date.today().isoformat()}</p>'
@@ -314,6 +364,11 @@ def build():
                      "kw": s["intro"] + " " + " ".join(n for n, _ in s["causes"]) + " " + " ".join(s.get("keywords", [])), "u": url("symptom/" + s["slug"] + "/"), "b": "", "a": a["id"], "bn": "", "an": a["he"], "cf": ""})
     for b in BRANDS:
         docs.append({"id": "b:" + b["id"], "t": "b", "code": "", "var": "", "title": b["name"], "en": b["name"], "brand": b["name"] + " " + b["he"], "app": "", "kw": "", "u": url("brand/" + b["id"] + "/"), "b": b["id"], "a": "", "bn": b["name"], "an": "", "cf": ""})
+    for t in TMS:
+        b, a = BR[t["brand"]], AP[t["appliance"]]
+        docs.append({"id": "t:" + t["id"], "t": "t", "code": "", "var": "", "title": f'מצב שירות / טסט {b["name"]} {a["he"]}', "en": f'{b["name"]} {a["en"]} test mode service mode diagnostic {t["platform"]}',
+                     "brand": b["name"] + " " + b["he"], "app": a["he"] + " " + a["en"], "kw": "טסט מצב שירות מצב בדיקה דיאגנוסטיקה היסטוריית תקלות איפוס " + t["platform"] + " " + t.get("models", ""),
+                     "u": tm_url(t), "b": b["id"], "a": a["id"], "bn": b["name"], "an": a["he"], "cf": "service-manual", "pf": t["platform"]})
     write("search-index.json", json.dumps({"v": ASSET_V, "docs": docs}, ensure_ascii=False, separators=(",", ":")))
     # ---------- sitemap, robots, manifest, sw
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}/{p}</loc></url>" for p in pages) + "</urlset>"
