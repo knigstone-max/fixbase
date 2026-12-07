@@ -1185,12 +1185,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-9c1-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1228,12 +1231,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-bc2-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1272,12 +1278,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-dc-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1323,12 +1332,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "ב-Samsung, F הפוכה בתצוגה נקראת t.",
+  "notes": "ב-Samsung, F הפוכה בתצוגה נקראת t. במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-tc-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1368,12 +1380,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-hc-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1418,12 +1433,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-ac-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -1670,12 +1688,15 @@
   ],
   "models": "מייבשי Samsung חשמל וגז, כולל Bespoke",
   "range_note": "",
-  "notes": "",
+  "notes": "במייבש משאבת חום DV90T יש לקוד הזה משמעות ספציפית לפלטפורמה. ראו את הרשומה הנפרדת.",
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
    "https://www.samsung.com/ca/support/home-appliances/meaning-of-error-codes-on-your-samsung-dryer/"
   ],
-  "confidence": "official"
+  "confidence": "official",
+  "see_also": [
+   "samsung-dryer-3c-dv90t"
+  ]
  },
  {
   "brand": "samsung",
@@ -2424,9 +2445,23 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "המאוורר פועל ואין אות משוב: מגע רע בחוט המשוב, חוט מנוע מנותק או מנוע פגום.",
+  "measure": [
+   {
+    "part": "מאוורר מקפיא (BLDC)",
+    "value": "7–12 V DC",
+    "where": "RF23R: MAIN PCB CN20 פינים 16↔18, בזמן פעולה"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r",
+   "samsung-fridge-error-mode"
+  ]
  },
  {
   "brand": "samsung",
@@ -2465,9 +2500,23 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "המאוורר פועל ואין אות משוב: מגע רע בחוט המשוב, חוט מנוע מנותק או מנוע פגום.",
+  "measure": [
+   {
+    "part": "מאוורר מקרר (BLDC)",
+    "value": "7–12 V DC",
+    "where": "RF23R: MAIN PCB CN20 פינים 15↔17"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r",
+   "samsung-fridge-error-mode"
+  ]
  },
  {
   "brand": "samsung",
@@ -2504,9 +2553,22 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "המאוורר פועל ואין אות משוב.",
+  "measure": [
+   {
+    "part": "מאוורר מעבה (C-Fan)",
+    "value": "7–12 V DC",
+    "where": "RF23R: MAIN PCB CN40 פינים 11↔13"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2541,9 +2603,27 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "חיישן מנותק, מגע רע, קצר, או קריאה מעל +65°C / מתחת ל-50°C-.",
+  "measure": [
+   {
+    "part": "חיישן הפשרה מקרר",
+    "value": "1.0–4.5 V",
+    "where": "RF23R: MAIN PCB CN20 פינים 5↔7"
+   },
+   {
+    "part": "חיישן הפשרה 502AT",
+    "value": "5.0 kΩ @ 25°C",
+    "where": "מנותק"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2582,9 +2662,22 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "חיישן מנותק, מגע רע, קצר, או קריאה מחוץ לטווח 50°C- עד +65°C.",
+  "measure": [
+   {
+    "part": "חיישן מכונת קרח (מקפיא)",
+    "value": "1.0–4.5 V",
+    "where": "RF23R: MAIN PCB CN90 פינים 11↔13"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2662,9 +2755,20 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "measure": [
+   {
+    "part": "גוף חימום צינור קרח (מקפיא)",
+    "value": "63 Ω (בדגמי 230V: 230 Ω) ±7%",
+    "where": "RF23R: CN90 פינים 1↔5, אחרי ניתוק המחבר. 0 Ω = קצר, ∞ = נתק"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2703,9 +2807,16 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "manual_checks": [
+   "לפי המדריך: אחרי החלפת מכונת הקרח לחבר מחדש לחשמל ולבדוק פעולה"
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2744,9 +2855,20 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "measure": [
+   {
+    "part": "מאוורר חדר קרח",
+    "value": "7–12 V DC",
+    "where": "RF23R: MAIN PCB CN20 פינים 22↔24"
+   }
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2789,9 +2911,19 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020",
+   "Samsung Service Manual RT53/RT50/RT46/RT43, Top Mount Freezer, 2013"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "manual_checks": [
+   "לבדוק את המדחס ואת מערכת הקירור",
+   "לבדוק חיבורי חוטים למדחס",
+   "לבדוק הלחמות בכרטיס האינוורטר"
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2822,9 +2954,18 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020",
+   "Samsung Service Manual RT53/RT50/RT46/RT43, Top Mount Freezer, 2013"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "manual_checks": [
+   "למדוד מתח כניסה. סף התקלה: AC 106V ברשת 220–240V, או AC 60V ברשת 110–127V",
+   "לבדוק הלחמות בצד התחתון של הכרטיס"
+  ],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ]
  },
  {
   "brand": "samsung",
@@ -2903,9 +3044,19 @@
   "sources": [
    "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
-   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
+   "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/",
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
   ],
-  "confidence": "official"
+  "confidence": "service-manual",
+  "trigger": "הכרטיס הראשי לא מקבל תקשורת מלוח התצוגה. מוצג PC Er עם צפצוף.",
+  "manual_checks": [
+   "לבדוק את הכבל בין הכרטיס הראשי ללוח",
+   "אם הכבל תקין: להחליף כרטיס ראשי או לוח (המדריך ממליץ לאשר באוסילוסקופ)"
+  ],
+  "test_modes": [
+   "samsung-fridge-error-mode"
+  ]
  },
  {
   "brand": "samsung",
@@ -2936,5 +3087,1163 @@
    "https://www.samsung.com/co/support/home-appliances/samsung-refigerator-error-codes/"
   ],
   "confidence": "official"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tC",
+  "slug": "tc-dv90t",
+  "variants": [
+   "1 tC"
+  ],
+  "meaning": {
+   "he": "תרמיסטור 1 (אוויר) מחוץ לטווח",
+   "en": "Thermistor 1 resistance out of range (heat pump)"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "מסנן מוך או מסנן מארז סתום",
+   "תרמיסטור 1 פגום",
+   "מחבר או חוט מנותק"
+  ],
+  "checks": [
+   "לנקות מסנן מוך ומסנן מארז (Case Filter)",
+   "למדוד את תרמיסטור 1 במצב מנותק: כ-50 kΩ ב-25°C",
+   "לבדוק רציפות חוטים עד הכרטיס",
+   "אם התרמיסטור והחיווט תקינים, לבדוק כרטיס ראשי"
+  ],
+  "parts": [
+   "תרמיסטור",
+   "מסנן מארז"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "התנגדות תרמיסטור 1 נמוכה או גבוהה מאוד.",
+  "measure": [
+   {
+    "part": "תרמיסטור (מחבר 2P כחול)",
+    "value": "50 kΩ @ 25°C",
+    "where": "מנותק מהחשמל, בין שני חוטי התרמיסטור"
+   }
+  ],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tC5",
+  "slug": "tc5-dv90t",
+  "variants": [
+   "1tC5"
+  ],
+  "meaning": {
+   "he": "תרמיסטור 2 (מדחס) מחוץ לטווח",
+   "en": "Thermistor 2 (compressor) out of range"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "תרמיסטור המדחס פגום",
+   "חוט או מחבר"
+  ],
+  "checks": [
+   "למדוד את תרמיסטור 2 שליד המדחס",
+   "לבדוק חיווט ומחבר בכרטיס"
+  ],
+  "parts": [
+   "תרמיסטור מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "התנגדות תרמיסטור 2 נמוכה או גבוהה מאוד.",
+  "measure": [
+   {
+    "part": "תרמיסטור (מחבר 2P כחול)",
+    "value": "50 kΩ @ 25°C",
+    "where": "מנותק מהחשמל, בין שני חוטי התרמיסטור"
+   }
+  ],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tC7",
+  "slug": "tc7-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "תרמיסטור כניסת מאייד (Eva in) מחוץ לטווח",
+   "en": "Eva-in thermistor out of range"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "תרמיסטור Eva in פגום",
+   "חוט או מחבר"
+  ],
+  "checks": [
+   "לבדוק את תרמיסטור Eva in",
+   "לבדוק חיווט"
+  ],
+  "parts": [
+   "תרמיסטור Eva in"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tC8",
+  "slug": "tc8-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "תרמיסטור יציאת מאייד (Eva out) מחוץ לטווח",
+   "en": "Eva-out thermistor out of range"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "תרמיסטור Eva out פגום",
+   "חוט או מחבר"
+  ],
+  "checks": [
+   "לבדוק את תרמיסטור Eva out",
+   "לבדוק חיווט"
+  ],
+  "parts": [
+   "תרמיסטור Eva out"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "tCA",
+  "slug": "tca-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "תרמיסטור ראש מדחס מחוץ לטווח",
+   "en": "Compressor-top thermistor out of range"
+  },
+  "fault_type": "dry_temp",
+  "causes": [
+   "תרמיסטור ראש המדחס פגום",
+   "חוט או מחבר"
+  ],
+  "checks": [
+   "לבדוק את תרמיסטור Compressor top",
+   "לבדוק חיווט"
+  ],
+  "parts": [
+   "תרמיסטור ראש מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "dC",
+  "slug": "dc-dv90t",
+  "variants": [
+   "1 dC"
+  ],
+  "meaning": {
+   "he": "המייבש הופעל כשהדלת פתוחה",
+   "en": "Door open during operation (heat pump)"
+  },
+  "fault_type": "dry_door",
+  "causes": [
+   "דלת לא סגורה עד הסוף",
+   "מגע רופף או פתוח במעגל חיישן הדלת"
+  ],
+  "checks": [
+   "לסגור דלת ולהפעיל שוב",
+   "לבדוק מחברים וחוטים של חיישן הדלת"
+  ],
+  "parts": [
+   "מתג/חיישן דלת"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "bC2",
+  "slug": "bc2-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "לחצן לחוץ יותר מ-30 שניות",
+   "en": "Button stuck over 30 s"
+  },
+  "fault_type": "button",
+  "causes": [
+   "לחצן תקוע",
+   "קצר במעגל המקשים בכרטיס התצוגה"
+  ],
+  "checks": [
+   "לבדוק אם מקש נתקע מכנית",
+   "לבדוק קצר במעגל המקשים בכרטיס התצוגה"
+  ],
+  "parts": [
+   "כרטיס תצוגה"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "HC",
+  "slug": "hc-dv90t",
+  "variants": [
+   "1 HC"
+  ],
+  "meaning": {
+   "he": "התחממות יתר של המדחס",
+   "en": "Compressor overheat"
+  },
+  "fault_type": "dry_overheat",
+  "causes": [
+   "תרמיסטור 2 פגום",
+   "בעיית אוורור או מדחס"
+  ],
+  "checks": [
+   "למדוד את תרמיסטור 2",
+   "לאיפוס הקוד: להיכנס ל-line test mode (לפי המדריך)"
+  ],
+  "parts": [
+   "תרמיסטור מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת. במדריך: מחיקת הקוד דורשת כניסה ל-line test mode. הדרך להיכנס אליו לא מופיעה בחומר שבידינו.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "HC5",
+  "slug": "hc5-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "המדחס התחמם יתר על המידה",
+   "en": "Compressor overheated"
+  },
+  "fault_type": "dry_overheat",
+  "causes": [
+   "מדחס",
+   "זרימת אוויר חסומה"
+  ],
+  "checks": [
+   "לבדוק את המדחס",
+   "לבדוק מסננים וזרימת אוויר"
+  ],
+  "parts": [
+   "מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "5C",
+  "slug": "5c-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "מכל המים מלא או המשאבה לא מנקזת",
+   "en": "Overflow detected 3 times / drain pump not working"
+  },
+  "fault_type": "dry_tank",
+  "causes": [
+   "מכל מים מלא",
+   "משאבת ניקוז לא עובדת",
+   "חיישן גלישה (מצוף) תקול"
+  ],
+  "checks": [
+   "לרוקן את מכל המים",
+   "לבדוק משאבת ניקוז: כ-357 Ω",
+   "לבדוק את מתג המצוף: 5V בין פינים 1-3, מודדים בין 2-3: מצוף למעלה OL, למטה 5V"
+  ],
+  "parts": [
+   "משאבת ניקוז",
+   "מתג מצוף"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "לסגור ברז מים ולהכין מגבות ומגש לפני פירוק צינורות או מסננים."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "גלישה זוהתה 3 פעמים ברצף, או שהמשאבה לא פועלת.",
+  "measure": [
+   {
+    "part": "משאבת ניקוז",
+    "value": "357 Ω",
+    "where": "מנותק"
+   },
+   {
+    "part": "מתג מצוף",
+    "value": "למעלה: OL / למטה: 5V",
+    "where": "הזנת 5V לפינים 1,3; מדידה בין 2,3"
+   }
+  ],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "AC",
+  "slug": "ac-dv90t",
+  "variants": [
+   "1 AC"
+  ],
+  "meaning": {
+   "he": "תקלת תקשורת",
+   "en": "Communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "חוטים בין הכרטיסים",
+   "כרטיס"
+  ],
+  "checks": [
+   "לבדוק מגעים וחוטים בין הכרטיסים",
+   "לבדוק את הכרטיסים"
+  ],
+  "parts": [
+   "חיווט",
+   "כרטיס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "AC6",
+  "slug": "ac6-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "אין תקשורת בין הכרטיס הראשי לכרטיס האינוורטר",
+   "en": "Main-inverter PBA signal lost"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "חיבור שגוי או מנותק בין הכרטיסים",
+   "מעגל תקשורת פגום באחד הכרטיסים"
+  ],
+  "checks": [
+   "לבדוק חוטים ומגעים בין הראשי לאינוורטר",
+   "לחפש חוט קרוע",
+   "אם החיווט תקין: להחליף את הכרטיס שמעגל התקשורת שלו פגום"
+  ],
+  "parts": [
+   "כרטיס ראשי",
+   "כרטיס אינוורטר",
+   "חיווט"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "3C",
+  "slug": "3c-dv90t",
+  "variants": [
+   "3C1",
+   "3C2",
+   "3C3",
+   "3C4"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע BLDC של התוף",
+   "en": "BLDC drum motor fault"
+  },
+  "fault_type": "dry_motor",
+  "causes": [
+   "חיבור שגוי של המנוע",
+   "כרטיס אינוורטר",
+   "3C1: עומס יתר מכמות כביסה גדולה",
+   "מנוע פגום",
+   "רצועה"
+  ],
+  "checks": [
+   "לבדוק מחברים במנוע ובכרטיס האינוורטר",
+   "למדוד ליפופי מנוע: 3.4 Ω ±5% בין כחול-לבן, אדום-לבן, כחול-אדום",
+   "ב-3C1: להקטין עומס",
+   "לבדוק רצועה",
+   "אם הכול תקין: כרטיס אינוורטר"
+  ],
+  "parts": [
+   "מנוע BLDC",
+   "רצועה",
+   "כרטיס אינוורטר"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [
+   {
+    "part": "מנוע תוף",
+    "value": "3.4 Ω ±5%",
+    "where": "בין כל זוג: כחול/לבן/אדום"
+   }
+  ],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "3CA",
+  "slug": "3ca-dv90t",
+  "variants": [
+   "3CA1",
+   "3CA2",
+   "3CA3",
+   "3CA4"
+  ],
+  "meaning": {
+   "he": "תקלת מנוע המדחס",
+   "en": "Compressor motor fault"
+  },
+  "fault_type": "dry_compressor",
+  "causes": [
+   "חיבור שגוי בין המדחס לכרטיס",
+   "כרטיס אינוורטר המדחס",
+   "מדחס פגום"
+  ],
+  "checks": [
+   "לבדוק חיבור מחברים במדחס",
+   "לבדוק חיבור לכרטיס אינוורטר המדחס",
+   "לבדוק נזק למדחס",
+   "כרטיס אינוורטר פגום: להחליף"
+  ],
+  "parts": [
+   "כרטיס אינוורטר מדחס",
+   "מדחס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע.",
+   "עבודה על מערכת הקירור (גז, הלחמות, מילוי) רק לטכנאי קירור מוסמך עם ציוד שאיבה ומיחזור."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "9C1",
+  "slug": "9c1-dv90t",
+  "variants": [
+   "9C2",
+   "9CA1",
+   "9CA2"
+  ],
+  "meaning": {
+   "he": "מתח אספקה נמוך או גבוה מדי",
+   "en": "Power supply under/over voltage"
+  },
+  "fault_type": "voltage",
+  "causes": [
+   "מתח רשת לא תקין",
+   "שימוש במפצל או כבל מאריך",
+   "כרטיס ראשי (לפעמים)"
+  ],
+  "checks": [
+   "למדוד מתח בזמן פעולה",
+   "לוודא שאין מפצל. בחיבור דרך כבל 1 מ' המתח יכול לצנוח רגעית בעד 10V",
+   "אם המתח תקין: כרטיס ראשי"
+  ],
+  "parts": [
+   "כרטיס ראשי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת. בטקסט המדריך הקוד מופיע כ-'9CA!', כנראה 9CA1.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "NC",
+  "slug": "nc-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "מסנן המוך לא מזוהה במקומו",
+   "en": "Lint filter not inserted"
+  },
+  "fault_type": "dry_filter",
+  "causes": [
+   "מסנן לא מורכב נכון",
+   "מגנט חסר במסנן",
+   "כרטיס"
+  ],
+  "checks": [
+   "להרכיב את המסנן נכון",
+   "לבדוק שהמגנט במסנן קיים",
+   "אם לא מתאפס: כרטיס"
+  ],
+  "parts": [
+   "מסנן מוך"
+  ],
+  "safety": [
+   "מוך שמצטבר ליד גוף החימום הוא סכנת שריפה. לנקות גם את צינור הפליטה, לא רק את המסנן."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "NC2",
+  "slug": "nc2-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "מוביל המסנן (Filter Guide) לא מזוהה",
+   "en": "Filter guide not inserted"
+  },
+  "fault_type": "dry_filter",
+  "causes": [
+   "Filter Guide לא מורכב",
+   "מגנט חסר",
+   "כרטיס"
+  ],
+  "checks": [
+   "להרכיב את ה-Filter Guide",
+   "לבדוק מגנט",
+   "אם לא מתאפס: כרטיס"
+  ],
+  "parts": [
+   "Filter Guide"
+  ],
+  "safety": [],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "dryer",
+  "code": "3C8",
+  "slug": "3c8-dv90t",
+  "variants": [],
+  "meaning": {
+   "he": "התחממות יתר של הכרטיס",
+   "en": "PBA overheated"
+  },
+  "fault_type": "board",
+  "causes": [
+   "מאוורר הכרטיס חסום"
+  ],
+  "checks": [
+   "לבדוק שמאוורר הכרטיס מסתובב ולא חסום",
+   "אם לא מתאפס: כרטיס"
+  ],
+  "parts": [
+   "מאוורר כרטיס",
+   "כרטיס"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מייבש משאבת חום Samsung DV90T6240LV/LX, DV80T6220LE, DV90TA040AX (פלטפורמת DV90T)",
+  "range_note": "",
+  "notes": "קוד בפלטפורמת משאבת חום DV90T. במייבשי חימום רגילים של Samsung לאותו קוד יכולה להיות משמעות אחרת.",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-dryer-dv90t-heatpump"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-20",
+  "slug": "c-20",
+  "variants": [
+   "C20"
+  ],
+  "meaning": {
+   "he": "תקלת חיישן טמפרטורה",
+   "en": "Temp sensor error"
+  },
+  "fault_type": "mw_sensor",
+  "causes": [
+   "חיישן פגום",
+   "מגע רע בין החיישן לכרטיס",
+   "קצר בחיישן"
+  ],
+  "checks": [
+   "לבדוק את יחידת החיישן",
+   "לבדוק את החיבור בין מגעי החיישן לכרטיס"
+  ],
+  "parts": [
+   "חיישן טמפרטורה"
+  ],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-21",
+  "slug": "c-21",
+  "variants": [
+   "C21"
+  ],
+  "meaning": {
+   "he": "טמפרטורה חריגה בבישול מיקרו",
+   "en": "Abnormal temperature in micro cooking"
+  },
+  "fault_type": "mw_overheat",
+  "causes": [
+   "התחממות יתר"
+  ],
+  "checks": [
+   "לתת למכשיר להתקרר ולהפעיל שוב"
+  ],
+  "parts": [],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "חלקי חימום ותנור נשארים חמים זמן רב אחרי כיבוי."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-F0",
+  "slug": "c-f0",
+  "variants": [
+   "CF0"
+  ],
+  "meaning": {
+   "he": "תקלת כרטיס / תקשורת בין כרטיסים",
+   "en": "PCB error (main-sub)"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "מחבר בין הכרטיס הראשי למשני"
+  ],
+  "checks": [
+   "לבדוק את המחבר בין הכרטיס הראשי למשני"
+  ],
+  "parts": [
+   "כרטיס"
+  ],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-F1",
+  "slug": "c-f1",
+  "variants": [
+   "CF1"
+  ],
+  "meaning": {
+   "he": "כרטיס פגום",
+   "en": "PBA defect"
+  },
+  "fault_type": "board",
+  "causes": [
+   "כרטיס"
+  ],
+  "checks": [
+   "להחליף כרטיס"
+  ],
+  "parts": [
+   "כרטיס"
+  ],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-F2",
+  "slug": "c-f2",
+  "variants": [
+   "CF2"
+  ],
+  "meaning": {
+   "he": "תקלת לוח מגע",
+   "en": "Touch defect"
+  },
+  "fault_type": "button",
+  "causes": [
+   "סרט מגע או מחבר"
+  ],
+  "checks": [
+   "לבדוק את זנב סרט המגע (Touch Film) ואת המחבר"
+  ],
+  "parts": [
+   "לוח מגע"
+  ],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "microwave",
+  "code": "C-d0",
+  "slug": "c-d0",
+  "variants": [
+   "Cd0"
+  ],
+  "meaning": {
+   "he": "קצר במקש",
+   "en": "Key short"
+  },
+  "fault_type": "button",
+  "causes": [
+   "מקש או לוח מגע"
+  ],
+  "checks": [
+   "להפעיל מחדש",
+   "אם חוזר: להחליף מקשים / לוח מגע"
+  ],
+  "parts": [
+   "לוח מקשים"
+  ],
+  "safety": [
+   "במיקרוגל יש מתח גבוה מאוד וקבל שנשאר טעון. לפרוק את הקבל כנדרש לפני כל מגע. עבודה לטכנאי מוסמך בלבד.",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "מיקרוגל/קונבקציה Samsung MW7300B: MC32B7382QD, MC32B7382QC (בסיס MC32K7072CK)",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung HA Advance Training Module 3 (Ver 5.0, Nov 2024): Dryer DV90T/DV80T, MWO MW7300B"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-microwave-mw7300b"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "44E",
+  "slug": "44e",
+  "variants": [
+   "44Er",
+   "44 Er"
+  ],
+  "meaning": {
+   "he": "אין תקשורת בין הכרטיס הראשי לכרטיס האינוורטר",
+   "en": "Main-inverter PBA communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "חיווט בין הכרטיסים",
+   "כרטיס אינוורטר",
+   "כרטיס ראשי"
+  ],
+  "checks": [
+   "לבדוק את רתמת החוטים בין הכרטיס הראשי לאינוורטר",
+   "אם החיווט תקין: להחליף כרטיס אינוורטר או ראשי (המדריך ממליץ לבדוק באוסילוסקופ קודם)"
+  ],
+  "parts": [
+   "כרטיס אינוורטר",
+   "כרטיס ראשי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מקררי Samsung FDR, 4-Door ו-SBS עם מדחס אינוורטר",
+  "range_note": "",
+  "notes": "ב-4-Door FDR עם שני מדחסים: 44E הוא אינוורטר מדחס המקפיא, 45E הוא אינוורטר מדחס המקרר.",
+  "sources": [
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)",
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-fridge-error-mode"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "45E",
+  "slug": "45e",
+  "variants": [],
+  "meaning": {
+   "he": "אין תקשורת עם אינוורטר מדחס המקרר (R)",
+   "en": "Main - R comp inverter communication error"
+  },
+  "fault_type": "comm",
+  "causes": [
+   "חיווט",
+   "כרטיס אינוורטר R"
+  ],
+  "checks": [
+   "לבדוק חיווט בין הראשי לאינוורטר של מדחס R",
+   "אם תקין: כרטיס אינוורטר"
+  ],
+  "parts": [
+   "כרטיס אינוורטר"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח.",
+   "קבלים בכרטיסי אינוורטר ובמזגנים שומרים מתח גבוה גם אחרי ניתוק. לחכות כמה דקות ולמדוד מתח DC לפני מגע."
+  ],
+  "models": "מקרר Samsung 4-Door FDR עם שני מדחסים",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung Refrigerator Error Code book (FDR 3-Room / FDR 2-Room / 4-Door FDR / SBS)"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-fridge-error-mode"
+  ],
+  "origin": "manual"
+ },
+ {
+  "brand": "samsung",
+  "appliance": "fridge",
+  "code": "oP-Ch",
+  "slug": "op-ch",
+  "variants": [
+   "OP-CH",
+   "oPCh"
+  ],
+  "meaning": {
+   "he": "שגיאת אופציה (Option) בכרטיס",
+   "en": "Option error"
+  },
+  "fault_type": "info",
+  "causes": [
+   "הגדרת אופציה לא תואמת"
+  ],
+  "checks": [
+   "הקוד מהבהב עד שהגדרת האופציה מתוקנת. לבדוק עלון שירות לדגם לפני שינוי אופציות"
+  ],
+  "parts": [
+   "כרטיס ראשי"
+  ],
+  "safety": [
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ],
+  "models": "Samsung RF23R*",
+  "range_note": "",
+  "notes": "",
+  "sources": [
+   "Samsung Service Manual RF23R* (RF23R62E3**/EF), French Door, 2020"
+  ],
+  "confidence": "service-manual",
+  "trigger": "",
+  "measure": [],
+  "test_modes": [
+   "samsung-fridge-rf23r"
+  ],
+  "origin": "manual"
  }
 ]

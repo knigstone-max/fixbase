@@ -22,6 +22,7 @@ SYMS = load("data/symptoms.json")
 TM_PATH = os.path.join(ROOT, "data/testmodes.json")
 TMS = load("data/testmodes.json") if os.path.exists(TM_PATH) else []
 TM = {t["id"]: t for t in TMS}
+CB = {}
 def tm_url(t): return url(f"test-mode/{t['id']}/")
 def tms_for(brand=None, app=None):
     return [t for t in TMS if (brand is None or t["brand"] == brand) and (app is None or t["appliance"] == app)]
@@ -42,10 +43,11 @@ def url(p=""): return f"{BASE}/{p}".replace("//", "/") if p else f"{BASE}/"
 def code_url(c): return url(f"code/{code_id(c)}/")
 CODE_BY_KEY = {(c["brand"], c["appliance"], c["slug"]): c for c in CODES}
 
-FT_KW = {"drain":"לא מנקז ניקוז סתום משאבה","dw_drain":"לא מנקז ניקוז מים עומדים","inlet":"לא ממלא מים מילוי ברז","dw_inlet":"לא ממלא מים מילוי","door":"דלת לא ננעלת מנעול","door_stuck":"דלת לא נפתחת","unbalance":"רועדת לא סוחטת איזון","heater_wash":"לא מחמם חימום","dw_heater":"לא מחמם חימום","ntc":"חיישן טמפרטורה","motor":"מנוע תוף לא מסתובב","leak":"נזילה דולף מים בבסיס","dw_leak":"נזילה דולף מים בבסיס","suds":"קצף","voltage":"מתח חשמל","comm":"תקשורת כרטיס","board":"כרטיס","dry_temp":"לא מחמם חיישן","dry_overheat":"מתחמם לא מחמם","dry_vent":"פליטה סתומה לא מייבש","dry_motor":"תוף לא מסתובב רצועה","fr_evap_fan":"לא מקרר מאוורר קרח","fr_defrost":"הפשרה קרח לא מקרר","fr_compressor":"מדחס לא מקרר","fr_cond_fan":"מאוורר מעבה לא מקרר","dw_filter":"מסנן סתום לא מנקה","ac_freeze":"קרח לא מקרר","ac_lp":"חוסר גז לא מקרר","ac_comm":"תקשורת יחידה חיצונית","ac_hp":"לחץ גבוה לא מקרר"}
+FT_KW = {"dry_tank":"מכל מים מלא ניקוז משאבה מצוף","dry_filter":"מסנן מוך לא מזוהה","dry_compressor":"מדחס משאבת חום","mw_sensor":"חיישן טמפרטורה מיקרוגל","mw_overheat":"התחממות מיקרוגל","drain":"לא מנקז ניקוז סתום משאבה","dw_drain":"לא מנקז ניקוז מים עומדים","inlet":"לא ממלא מים מילוי ברז","dw_inlet":"לא ממלא מים מילוי","door":"דלת לא ננעלת מנעול","door_stuck":"דלת לא נפתחת","unbalance":"רועדת לא סוחטת איזון","heater_wash":"לא מחמם חימום","dw_heater":"לא מחמם חימום","ntc":"חיישן טמפרטורה","motor":"מנוע תוף לא מסתובב","leak":"נזילה דולף מים בבסיס","dw_leak":"נזילה דולף מים בבסיס","suds":"קצף","voltage":"מתח חשמל","comm":"תקשורת כרטיס","board":"כרטיס","dry_temp":"לא מחמם חיישן","dry_overheat":"מתחמם לא מחמם","dry_vent":"פליטה סתומה לא מייבש","dry_motor":"תוף לא מסתובב רצועה","fr_evap_fan":"לא מקרר מאוורר קרח","fr_defrost":"הפשרה קרח לא מקרר","fr_compressor":"מדחס לא מקרר","fr_cond_fan":"מאוורר מעבה לא מקרר","dw_filter":"מסנן סתום לא מנקה","ac_freeze":"קרח לא מקרר","ac_lp":"חוסר גז לא מקרר","ac_comm":"תקשורת יחידה חיצונית","ac_hp":"לחץ גבוה לא מקרר"}
 
 # reverse map: code -> symptoms that reference it
 SYM_FOR_CODE = {}
+for _c in CODES: CB[f'{_c["brand"]}-{_c["appliance"]}-{_c["slug"]}'] = _c
 for s in SYMS:
     for k in s.get("codes", []):
         SYM_FOR_CODE.setdefault(tuple(k), []).append(s["slug"])
@@ -101,7 +103,7 @@ def page(title, body, desc="", path="", crumbs=None, wide=False):
 <footer class="foot">
  <div class="wrap">
   <p class="disc"><strong>לטכנאים מוסמכים.</strong> המידע לעזר בלבד ולא מחליף את מדריך השירות של הדגם. לנתק חשמל לפני פתיחת מכסים. עבודה על גז, גז קירור, קבלים ומתח גבוה רק לבעלי הסמכה. <a href="{url("safety/")}">בטיחות ואחריות</a></p>
-  <nav class="foot-nav"><a href="{url("symptom/")}">תקלות נפוצות</a><a href="{url("brand/")}">יצרנים</a><a href="{url("manuals/")}">מדריכי שירות</a><a href="{url("sources/")}">מקורות</a><a href="{url("about/")}">אודות</a></nav>
+  <nav class="foot-nav"><a href="{url("symptom/")}">תקלות נפוצות</a><a href="{url("brand/")}">יצרנים</a><a href="{url("manuals/")}">מדריכי שירות</a>{f'<a href="{url("test-mode/")}">מצב שירות / טסט</a>' if TMS else ''}<a href="{url("sources/")}">מקורות</a><a href="{url("about/")}">אודות</a></nav>
   <p class="small">© {date.today().year} FixBase · קודים ושמות דגמים שייכים ליצרנים. האתר לא קשור לאף יצרן.</p>
  </div>
 </footer>
@@ -171,6 +173,7 @@ def build():
         tiles += f'<a class="tile" href="{url(a["id"]+"/")}">{icon(a["icon"])}<b>{E(a["he"])}</b><small>{meta}</small></a>'
     popular = ["washer-not-draining","fridge-not-cooling-freezer-ok","dryer-no-heat","dishwasher-dishes-wet","washer-shakes-on-spin","ac-not-cooling","oven-not-heating","dishwasher-not-draining"]
     pop = "".join(sym_card(SY[s]) for s in popular if s in SY)
+    tmhome = (f'<section><h2 class="h2">מצב שירות / טסט</h2><p class="muted small">כניסה למצב בדיקה, פעולה כפויה, קריאת תקלות ואיפוס, עם טבלאות ערכים.</p>' + tm_links(TMS, "").replace('<h2 class="h2"></h2>', '') + f'<p><a class="more" href="{url("test-mode/")}">כל הדפים ({len(TMS)})</a></p></section>') if TMS else ""
     body = f'''
 <section class="hero">
  <h1>מה המכשיר מציג?</h1>
@@ -183,6 +186,7 @@ def build():
  <div class="chips" aria-label="יצרנים">{chips}</div>
 </section>
 <section><h2 class="h2">לפי סוג מכשיר</h2><div class="tiles">{tiles}</div></section>
+{tmhome}
 <section><h2 class="h2">תקלות נפוצות</h2><div class="cards">{pop}</div><p><a class="more" href="{url("symptom/")}">כל התקלות ({len(SYMS)})</a></p></section>
 <section class="note-box"><b>בטיחות:</b> לנתק חשמל לפני כל פירוק. גז, גז קירור, קבלים ומיקרוגל: רק לבעלי הסמכה. <a href="{url("safety/")}">פירוט</a></section>
 '''
@@ -249,7 +253,10 @@ def build():
         if c.get("trigger"): body += f'<section><h2 class="h2">מתי הקוד נרשם</h2><p>{E(c["trigger"])}</p></section>'
         if c["causes"]: body += f'<section><h2 class="h2">גורמים אפשריים <small>(מהנפוץ לנדיר)</small></h2>{ul(c["causes"],"ol","causes")}</section>'
         if c["checks"]: body += f'<section><h2 class="h2">בדיקות ושלבי עבודה</h2>{ul(c["checks"],"ol","steps")}</section>'
-        if c.get("measure"): body += f'<section><h2 class="h2">ערכי מדידה</h2>{comp_table(c["measure"])}<p class="small muted">ערכים מתוך מדריך השירות של הפלטפורמה. למדוד עם חשמל מנותק, אלא אם כתוב אחרת.</p></section>'
+        if c.get("manual_checks"): body += f'<section><h2 class="h2">בדיקות לפי מדריך השירות</h2>{ul(c["manual_checks"],"ol","steps")}</section>'
+        sa = [CB[i] for i in c.get("see_also", []) if i in CB]
+        if sa: body += '<section class="callout"><h2 class="h2">פלטפורמה אחרת, אותו קוד</h2><ul class="rel">' + "".join(f'<li><a href="{code_url(o)}"><b dir="ltr">{E(o["code"])}</b> {E(o["meaning"]["he"])} <span class="muted small">({E(o["models"][:60])})</span></a></li>' for o in sa) + '</ul></section>'
+        if c.get("measure"): body += f'<section><h2 class="h2">ערכי מדידה</h2>{comp_table(c["measure"])}<p class="small muted">ערכים מתוך מדריך השירות של הפלטפורמה. מדידת מתח נעשית כשהמכשיר מחובר; מדידת התנגדות רק כשהוא מנותק והמחבר מנותק מהכרטיס.</p></section>'
         if c["parts"]: body += '<section><h2 class="h2">חלקים נפוצים</h2><div class="parts">' + "".join(f'<span class="part">{E(p)}</span>' for p in c["parts"]) + '</div></section>'
         if c["safety"]: body += f'<section class="callout danger"><h2 class="h2">בטיחות</h2>{ul(c["safety"])}</section>'
         if c["notes"]: body += f'<section><h2 class="h2">הערות</h2><p>{E(c["notes"])}</p></section>'
@@ -297,13 +304,15 @@ def build():
         write("test-mode/index.html", page("מצב שירות / טסט", idx, path="test-mode/", crumbs=[("מצב שירות", None)])); pages.append("test-mode/")
     for t in TMS:
         b, a = BR[t["brand"]], AP[t["appliance"]]
-        body = f'<article class="tm-page"><h1 class="pt">מצב שירות: {E(b["name"])} · {E(a["he"])} <span class="en-h" dir="ltr">{E(t["platform"])}</span></h1>'
-        if t.get("models"): body += f'<p class="muted">דגמים / סדרות: <span dir="ltr">{E(t["models"])}</span></p>'
+        body = f'<article class="tm-page"><h1 class="pt">{E(t.get("label", "מצב שירות"))}: {E(b["name"])} · {E(a["he"])} <span class="en-h" dir="auto">{E(t["platform"])}</span></h1>'
+        if t.get("models"): body += f'<p class="muted">דגמים / סדרות: {E(t["models"])}</p>'
+        body += f'<div class="tm-conf">{conf_badge(t.get("confidence","service-manual"))}</div>'
         body += '<section class="callout danger"><h2 class="h2">בטיחות</h2>' + ul(t.get("safety") or ["בבדיקות במצב שירות הרכיבים מקבלים מתח. לא לגעת בחיבורים פתוחים, ולנתק חשמל לפני פירוק או מדידת התנגדות."]) + '</section>'
         for key, ttl in (("enter", "כניסה"), ("history", "קריאת היסטוריית תקלות"), ("clear", "מחיקת תקלות"), ("exit", "יציאה")):
             if t.get(key): body += f'<section><h2 class="h2">{ttl}</h2>{ul(t[key], "ol", "steps")}</section>'
             if key == "enter" and t.get("steps"):
-                body += '<section><h2 class="h2">שלבי הבדיקה</h2><div class="tbl-wrap"><table class="codes"><thead><tr><th>שלב / תצוגה</th><th>מה נבדק</th></tr></thead><tbody>' + "".join(f'<tr><td dir="ltr" class="k">{E(x["key"])}</td><td>{E(x["action"])}</td></tr>' for x in t["steps"]) + '</tbody></table></div></section>'
+                body += '<section><h2 class="h2">שלבי הבדיקה</h2><div class="tbl-wrap"><table class="codes"><thead><tr><th>שלב / תצוגה</th><th>מה נבדק</th></tr></thead><tbody>' + "".join(f'<tr><td dir="auto" class="k">{E(x["key"])}</td><td>{E(x["action"])}</td></tr>' for x in t["steps"]) + '</tbody></table></div></section>'
+        if t.get("errors"): body += '<section><h2 class="h2">תקלות ובדיקות</h2><div class="tbl-wrap"><table class="codes comp"><thead><tr><th>תצוגה / פריט</th><th>משמעות</th><th>בדיקה</th></tr></thead><tbody>' + "".join(f'<tr><td class="k">{E(x["key"])}</td><td>{E(x.get("meaning",""))}</td><td>{E(x.get("check",""))}</td></tr>' for x in t["errors"]) + '</tbody></table></div></section>'
         if t.get("components"): body += f'<section><h2 class="h2">טבלת בדיקת רכיבים</h2>{comp_table(t["components"])}</section>'
         if t.get("notes"): body += f'<section><h2 class="h2">הערות</h2>{ul(t["notes"])}</section>'
         rc = [o for o in CODES if t["id"] in o.get("test_modes", [])] or [o for o in CODES if o["brand"] == t["brand"] and o["appliance"] == t["appliance"]][:0]
@@ -345,6 +354,8 @@ def build():
             blk = by_ba[(b["id"], x)]
             srcs = sorted({s for c in blk for s in c["sources"]})
             sb += f'<section class="srcs"><h2 class="h2">{E(b["name"])} · {E(AP[x]["he"])} {conf_badge(blk[0]["confidence"])}</h2><ul>' + "".join(src_li(s, True) for s in srcs) + '</ul></section>'
+    msrc = sorted({x for t in TMS for x in t["sources"]} | {x for c in CODES for x in c["sources"] if not x.startswith("http")})
+    if msrc: sb += '<section class="srcs"><h2 class="h2">מדריכי שירות והערות טכניות</h2><p class="small muted">המידע נכתב מחדש במילים שלנו. הקבצים עצמם לא מפורסמים באתר.</p><ul>' + "".join(src_li(x) for x in msrc) + '</ul></section>'
     sb += '<section class="srcs"><h2 class="h2">קהילה</h2><p>דפי התקלות הנפוצות מדורגים לפי תגובות ב-r/appliancerepair, ‏r/fixit ו-r/HomeImprovement (דרך ארכיון PullPush הציבורי). הקישורים לשרשורים מופיעים בכל דף תקלה.</p></section>'
     write("sources/index.html", page("מקורות", sb, path="sources/", crumbs=[("מקורות", None)])); pages.append("sources/")
     about = f'<h1 class="pt">אודות FixBase</h1><p>מאגר קודי תקלה ותקלות נפוצות למכשירי חשמל ביתיים, לטכנאים בשטח. מהיר, עובד בנייד וגם בלי קליטה בדפים שכבר נפתחו.</p><ul><li>{len(CODES)} קודי תקלה</li><li>{len(BRANDS)} יצרנים</li><li>{len(SYMS)} תקלות נפוצות</li></ul><p>בהמשך: העלאת מדריכי שירות עם סיכום טכני, וגרסה באנגלית.</p><p class="small muted">עודכן: {date.today().isoformat()}</p>'
@@ -366,8 +377,8 @@ def build():
         docs.append({"id": "b:" + b["id"], "t": "b", "code": "", "var": "", "title": b["name"], "en": b["name"], "brand": b["name"] + " " + b["he"], "app": "", "kw": "", "u": url("brand/" + b["id"] + "/"), "b": b["id"], "a": "", "bn": b["name"], "an": "", "cf": ""})
     for t in TMS:
         b, a = BR[t["brand"]], AP[t["appliance"]]
-        docs.append({"id": "t:" + t["id"], "t": "t", "code": "", "var": "", "title": f'מצב שירות / טסט {b["name"]} {a["he"]}', "en": f'{b["name"]} {a["en"]} test mode service mode diagnostic {t["platform"]}',
-                     "brand": b["name"] + " " + b["he"], "app": a["he"] + " " + a["en"], "kw": "טסט מצב שירות מצב בדיקה דיאגנוסטיקה היסטוריית תקלות איפוס " + t["platform"] + " " + t.get("models", ""),
+        docs.append({"id": "t:" + t["id"], "t": "t", "code": "", "var": "", "title": f'{t.get("label", "מצב שירות / טסט")} {b["name"]} {a["he"]}', "en": f'{b["name"]} {a["en"]} test mode service mode diagnostic {t["platform"]}',
+                     "brand": b["name"] + " " + b["he"], "app": a["he"] + " " + a["en"], "kw": ("בדיקות שירות בדיקת רכיבים מתח גבוה " if t.get("label") else "טסט מצב טסט ") + "מצב שירות מצב בדיקה פעולה כפויה הפשרה כפויה אבחון עצמי דיאגנוסטיקה היסטוריית תקלות איפוס ביטול תקלה forced defrost self diagnosis " + t["platform"] + " " + t.get("models", "") + " " + " ".join(x["key"] for x in t.get("errors", [])),
                      "u": tm_url(t), "b": b["id"], "a": a["id"], "bn": b["name"], "an": a["he"], "cf": "service-manual", "pf": t["platform"]})
     write("search-index.json", json.dumps({"v": ASSET_V, "docs": docs}, ensure_ascii=False, separators=(",", ":")))
     # ---------- sitemap, robots, manifest, sw

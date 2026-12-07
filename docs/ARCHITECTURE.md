@@ -89,13 +89,17 @@ scripts/seed/*.py                          ├─ HTML pages (one per code / sym
   "enter":   ["numbered steps, key combos and timing, labels exactly as on the panel"],
   "steps":   [{"key": "display / step", "action": "what it tests"}],
   "history": ["how to read stored faults"], "clear": ["..."], "exit": ["..."],
+  "errors": [{"key": "display / LED / blink count", "meaning": "...", "check": "..."}],
   "components": [{"part": "...", "value": "e.g. 20–40 Ω", "where": "connector / condition"}],
+  "confidence": "service-manual | community", "label": "optional page title instead of 'מצב שירות'",
   "safety": ["..."], "notes": ["..."],
   "sources": ["<manual name / model>"]          // a label, not a URL; manuals are never republished
 }
 ```
 
-Code records may also carry `trigger` (when the fault is logged), `measure` (same shape as `components`), and `test_modes` (ids). A `sources` item that is not a URL is rendered as a service-manual label. Test-mode pages are linked from brand, brand/appliance, appliance and code pages, and indexed for search ("טסט", "מצב שירות", "test mode", brand, platform).
+Manual content lives in `scripts/seed/manuals_<brand>.py`; `scripts/seed/seed_manuals.py` merges it idempotently into `data/codes/` (records marked `"origin": "manual"`) and writes `data/testmodes.json`. When a code means different things on different platforms, the manual record gets its own slug (e.g. `tc-dv90t`) and the generic record links to it via `see_also`.
+
+Code records may also carry `manual_checks`, `see_also`, `trigger` (when the fault is logged), `measure` (same shape as `components`), and `test_modes` (ids). A `sources` item that is not a URL is rendered as a service-manual label. Test-mode pages are linked from brand, brand/appliance, appliance and code pages, and indexed for search ("טסט", "מצב שירות", "test mode", brand, platform).
 
 Rules for content: never invent a code; each code must have a source; text is written in our own words; Reddit/forum content is summarized, never quoted, never attributed to a user name; thread links appear as "community sources".
 
