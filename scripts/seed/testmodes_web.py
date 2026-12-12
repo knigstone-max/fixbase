@@ -46,10 +46,10 @@ TM_WEB = [
     "קריאה מהירה בלי מצב שירות, גם באמצע תוכנית: להחזיק Start/Pause + לחצן האופציה הקרוב 2 שניות"],
    ["במצב 10: להחזיק Start/Pause + לחצן האופציה הקרוב לפחות 5 שניות, עד שהנוריות מפסיקות להבהב"],
    ["לכבות, להדליק ולכבות שוב"],
-   [PN("כניסה למצב אבחון", ["Option", "Option", "Option", "Start/Pause"],
+   [PN("כניסה למצב אבחון", ["Spin", "Temp", "Option", "Start/Pause"],
        [{"knob": "Off", "text": "מכונה כבויה"}, {"press": ["Option", "Start/Pause"], "hold": "2+ שנ'", "text": "לחצן האופציה הצמוד ל-Start/Pause"}, {"knob": "1", "text": "סיבוב אחד עם כיוון השעון, תוך כדי החזקה"}],
        knob={"label": "Program", "positions": ["Off", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}, display=True),
-    PN("מחיקת התקלה האחרונה", ["Option", "Option", "Option", "Start/Pause"],
+    PN("מחיקת התקלה האחרונה", ["Spin", "Temp", "Option", "Start/Pause"],
        [{"knob": "10", "text": "מצב 10 באבחון"}, {"press": ["Option", "Start/Pause"], "hold": "5+ שנ'", "text": "עד שההבהוב נפסק"}],
        knob={"label": "Program", "positions": ["Off", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}, display=True)],
    ["אחרי כל תיקון: להריץ את מחזור האבחון ולמחוק את התקלה", "בבורר עם פחות מ-10 מצבים הסדר נשמר, והמצב האחרון הוא קריאת התקלות"], safety=WASH),
@@ -306,7 +306,7 @@ TM_WEB += [
    ["מצב 10: מוצג קוד בפורמט Exx (למשל E42). הלחצן השמאלי בצירוף עובר לתקלה הקודמת (עד 3), ו-Start/Pause חוזר לאחרונה", "במצב רגיל: לחיצה על הצירוף מציגה רק את התקלה האחרונה",
     "בלי מסך (ENV06): נוריות מהבהבות. למשל 3 אדומות ו-2 ירוקות = 32"],
    ["במצב 10 ללחוץ על אותו צירוף (Start/Pause + הלחצן הקרוב)"], ["לסובב ל-Off, להדליק, לכבות ולהדליק שוב"],
-   [PN("כניסה לאבחון", ["Option", "Option", "Buzzer", "Start/Pause"],
+   [PN("כניסה לאבחון", ["Time", "Delay", "Buzzer", "Start/Pause"],
        [{"knob": "Off"}, {"press": ["Buzzer", "Start/Pause"], "text": "להחזיק. הלחצן הצמוד ל-Start/Pause"}, {"knob": "1", "turn": "R", "text": "סיבוב אחד עם כיוון השעון"}],
        knob={"label": "Program", "positions": ["Off", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}, display=True)],
    ["Start/Pause באמצע מצב עובר לבדיקה המורחבת (d ומספר). במצב 9 המורחב: בדיקת Wi-Fi", "צירוף לחצנים אחר (נעילת ילדים וכו') במצבים 2–10 מחזיר הגדרות יצרן",
@@ -339,3 +339,17 @@ for t in TM_WEB:
     if t["id"] == "lg-washer-frontload":
         t["notes"].append("דגמי LG אירופה (Direct Drive, סדרות F): Spin + Temp (שני הלחצנים המרכזיים) ואז On/Off. קליק של נעילה, כל הנוריות וגרסת תוכנה. Start מתקדם: 50 סל\"ד נגד כיוון השעון, 50% ספין, ספין מקסימלי, שסתום כביסה מוקדמת, שסתום כביסה, מילוי עד 230 (תדר), 50 סל\"ד עם כיוון השעון, חימום 3 שנ', ניקוז עד 260 (how-to-repair.com, 2024)")
         t["sources"].append("how-to-repair.com: LG washing machine test mode & diagnostic service sequence (2024)")
+
+TM_WEB += [
+ T("ge-dishwasher-service", "ge", "dishwasher", "GDT / GDF / Café / Monogram (לחצני מגע)", "מדיחי GE מסדרות GDT, GDF ודומות (בערך 2014 ומעלה), כולל Café ו-Monogram עם צירוף אחר", "community",
+   ["YouTube, Parts Dr: GE dishwasher service mode (756tr2EV9cM, GDT550P)", "YouTube, Break Fix Repair: GE dishwasher consumer error mode & service mode (lj0V0jGFgzU)"],
+   ["לוח דלוק: לפתוח ולסגור את הדלת", "להחזיק Start + Select Cycle יחד 5 שניות. נכנסים ל-Consumer Error Mode",
+    "בדיקת דלת אוטומטית: נוריות מהבהבות = הבקר רואה דלת פתוחה, נוריות קבועות = סגורה. אחר כך מוצגים גרסת תוכנה וקודים שמורים (0 = אין)",
+    "Service Mode: אחרי שהנוריות נכבות, להחזיק Select Cycle כ-5 שניות"],
+   [("1", "משאבת ניקוז (כ-75 שנ' לרוקן מפלס מלא)"), ("2", "שסתום מילוי (כ-60 שנ' עד מפלס רגיל)"), ("3", "משאבת סחרור, כשתי דקות"), ("4", "גוף חימום + משאבת סחרור"), ("5", "מתקן סבון. הדלת סגורה והמכסה של המתקן סגור")],
+   ["ב-Consumer Error Mode: בדגמים עם מסך מוצג קוד. בדגמים בלי מסך נדלקת נורית שמסמנת את סוג התקלה לפי דף השירות"], [],
+   ["כל לחצן חוץ מ-Start ו-Select Cycle"],
+   [PN("Consumer Error Mode ו-Service Mode", ["Select Cycle", "Heated Dry", "Wash Temp", "Lock", "Start"],
+       [{"press": ["Start", "Select Cycle"], "hold": "5 שנ'", "text": "Consumer Error Mode"}, {"press": ["Select Cycle"], "hold": "5 שנ'", "text": "אחרי שהנוריות נכבות: Service Mode"}, {"press": ["Select Cycle"], "text": "בחירת בדיקה. Start מפעיל ועוצר"}])],
+   ["בדגמי Monogram הצירוף שונה והבדיקות מוצגות בשמן במסך. Tech Sheet נמצא מאחורי הפנל התחתון", "הבדיקות לא רצות כשהדלת פתוחה"], safety=DISH),
+]

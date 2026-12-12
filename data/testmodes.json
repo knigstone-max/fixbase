@@ -1047,8 +1047,8 @@
     "title": "כניסה למצב אבחון",
     "kind": "panel",
     "buttons": [
-     "Option",
-     "Option",
+     "Spin",
+     "Temp",
      "Option",
      "Start/Pause"
     ],
@@ -1092,8 +1092,8 @@
     "title": "מחיקת התקלה האחרונה",
     "kind": "panel",
     "buttons": [
-     "Option",
-     "Option",
+     "Spin",
+     "Temp",
      "Option",
      "Start/Pause"
     ],
@@ -3159,8 +3159,8 @@
     "title": "כניסה לאבחון",
     "kind": "panel",
     "buttons": [
-     "Option",
-     "Option",
+     "Time",
+     "Delay",
      "Buzzer",
      "Start/Pause"
     ],
@@ -3429,6 +3429,100 @@
    "המכשיר מחובר לחשמל בזמן הבדיקה. לא לפתוח מכסים ולא לגעת במחברים בזמן שהבדיקה רצה",
    "להריץ את הבדיקה עם תוף ריק. בשלבי ספין המכונה מסתובבת במהירות מלאה ובחלק מהשלבים הגנת חוסר האיזון כבויה",
    "שלבי מילוי ממשיכים למלא עד שעוצרים אותם. לא להשאיר את המכונה לבד",
+   "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
+  ]
+ },
+ {
+  "id": "ge-dishwasher-service",
+  "brand": "ge",
+  "appliance": "dishwasher",
+  "platform": "GDT / GDF / Café / Monogram (לחצני מגע)",
+  "models": "מדיחי GE מסדרות GDT, GDF ודומות (בערך 2014 ומעלה), כולל Café ו-Monogram עם צירוף אחר",
+  "confidence": "community",
+  "sources": [
+   "YouTube, Parts Dr: GE dishwasher service mode (756tr2EV9cM, GDT550P)",
+   "YouTube, Break Fix Repair: GE dishwasher consumer error mode & service mode (lj0V0jGFgzU)"
+  ],
+  "enter": [
+   "לוח דלוק: לפתוח ולסגור את הדלת",
+   "להחזיק Start + Select Cycle יחד 5 שניות. נכנסים ל-Consumer Error Mode",
+   "בדיקת דלת אוטומטית: נוריות מהבהבות = הבקר רואה דלת פתוחה, נוריות קבועות = סגורה. אחר כך מוצגים גרסת תוכנה וקודים שמורים (0 = אין)",
+   "Service Mode: אחרי שהנוריות נכבות, להחזיק Select Cycle כ-5 שניות"
+  ],
+  "steps": [
+   {
+    "key": "1",
+    "action": "משאבת ניקוז (כ-75 שנ' לרוקן מפלס מלא)"
+   },
+   {
+    "key": "2",
+    "action": "שסתום מילוי (כ-60 שנ' עד מפלס רגיל)"
+   },
+   {
+    "key": "3",
+    "action": "משאבת סחרור, כשתי דקות"
+   },
+   {
+    "key": "4",
+    "action": "גוף חימום + משאבת סחרור"
+   },
+   {
+    "key": "5",
+    "action": "מתקן סבון. הדלת סגורה והמכסה של המתקן סגור"
+   }
+  ],
+  "history": [
+   "ב-Consumer Error Mode: בדגמים עם מסך מוצג קוד. בדגמים בלי מסך נדלקת נורית שמסמנת את סוג התקלה לפי דף השירות"
+  ],
+  "clear": [],
+  "exit": [
+   "כל לחצן חוץ מ-Start ו-Select Cycle"
+  ],
+  "panels": [
+   {
+    "title": "Consumer Error Mode ו-Service Mode",
+    "kind": "panel",
+    "buttons": [
+     "Select Cycle",
+     "Heated Dry",
+     "Wash Temp",
+     "Lock",
+     "Start"
+    ],
+    "steps": [
+     {
+      "press": [
+       "Start",
+       "Select Cycle"
+      ],
+      "hold": "5 שנ'",
+      "text": "Consumer Error Mode"
+     },
+     {
+      "press": [
+       "Select Cycle"
+      ],
+      "hold": "5 שנ'",
+      "text": "אחרי שהנוריות נכבות: Service Mode"
+     },
+     {
+      "press": [
+       "Select Cycle"
+      ],
+      "text": "בחירת בדיקה. Start מפעיל ועוצר"
+     }
+    ],
+    "display": false
+   }
+  ],
+  "notes": [
+   "בדגמי Monogram הצירוף שונה והבדיקות מוצגות בשמן במסך. Tech Sheet נמצא מאחורי הפנל התחתון",
+   "הבדיקות לא רצות כשהדלת פתוחה"
+  ],
+  "errors": [],
+  "safety": [
+   "המכשיר מחובר לחשמל בזמן הבדיקה. לא לפתוח מכסים ולא לגעת במחברים בזמן שהבדיקה רצה",
+   "גוף החימום והמים מתחממים בבדיקה. לא להכניס ידיים לתא במהלך שלב החימום",
    "לנתק מהחשמל (תקע או מפסק) לפני פתיחת מכסים. לא לעבוד על כרטיס או מנוע תחת מתח."
   ]
  }
