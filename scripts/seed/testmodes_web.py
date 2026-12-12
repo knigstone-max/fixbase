@@ -1,0 +1,198 @@
+"""Service / test-mode procedures from web research (manufacturer tech sheets, public service manuals,
+reputable repair sites, technician videos). Own wording. Each entry lists its sources.
+Rule: official / service-manual = one solid source is enough; community = at least two independent sources that agree."""
+from templates import SAFE
+
+SAFE_LIVE = "המכשיר מחובר לחשמל בזמן הבדיקה. לא לפתוח מכסים ולא לגעת במחברים בזמן שהבדיקה רצה"
+SAFE_EMPTY = "להריץ את הבדיקה עם תוף ריק. בשלבי ספין המכונה מסתובבת במהירות מלאה ובחלק מהשלבים הגנת חוסר האיזון כבויה"
+SAFE_WATER = "שלבי מילוי ממשיכים למלא עד שעוצרים אותם. לא להשאיר את המכונה לבד"
+WASH = [SAFE_LIVE, SAFE_EMPTY, SAFE_WATER, SAFE["elec"]]
+DISH = [SAFE_LIVE, "גוף החימום והמים מתחממים בבדיקה. לא להכניס ידיים לתא במהלך שלב החימום", SAFE["elec"]]
+FRIDGE = [SAFE_LIVE, SAFE["cap"], "פעולה כפויה מיד אחרי עצירת מדחס עלולה להעמיס עליו. לחכות כמה דקות", SAFE["refrig"]]
+AC = [SAFE_LIVE, SAFE["cap"], "ביחידה החיצונית יש מתח רשת ומתח DC גבוה בכרטיס האינוורטר גם כמה דקות אחרי ניתוק", SAFE["refrig"]]
+DRY = [SAFE_LIVE, SAFE["heat"], SAFE["lint"], SAFE["elec"]]
+
+def T(id, brand, app, platform, models, conf, sources, enter, steps=(), history=(), clear=(), exit=(), panels=(), notes=(), safety=None, errors=(), label=None):
+    d = dict(id=id, brand=brand, appliance=app, platform=platform, models=models, confidence=conf, sources=list(sources),
+             enter=list(enter), steps=[{"key": k, "action": a} for k, a in steps], history=list(history), clear=list(clear),
+             exit=list(exit), panels=list(panels), notes=list(notes), errors=[{"key": k, "meaning": m, "check": c} for k, m, c in errors],
+             safety=safety or [SAFE_LIVE, SAFE["elec"]])
+    if label: d["label"] = label
+    return d
+
+def PN(title, buttons, steps, knob=None, display=False, kind="panel", applies=""):
+    p = {"title": title, "kind": kind, "buttons": buttons, "steps": steps, "display": display}
+    if knob: p["knob"] = knob
+    if applies: p["applies"] = applies
+    return p
+
+TM_WEB = [
+ # ---------------- Electrolux / AEG washer (EWM2000 / EWM2100)
+ T("electrolux-washer-ewm2000", "electrolux", "washer", "EWM2000 / EWM2100 (בורר + לחצנים)",
+   "מכונות כביסה ומכונות כביסה-מייבש Electrolux / AEG / Zanussi עם בקרה EWM2000/EWM2100 (בערך 2006–2015)", "service-manual",
+   ["Electrolux Service Manual 599 70 56-70 (Guide to diagnostics, EWM2100), Rev.03 2013"],
+   ["לכבות את המכונה (בורר על Off)", "ללחוץ ולהחזיק יחד את Start/Pause ואת לחצן האופציה הקרוב אליו", "בלי לשחרר, לסובב את הבורר מצב אחד עם כיוון השעון", "להמשיך להחזיק לפחות 2 שניות, עד שהנוריות מתחילות להבהב",
+    "בגרסת INPUT (מתג On/Off ובלי בורר): להחזיק את אותם שני לחצנים וללחוץ On/Off. מתקדמים בין השלבים עם P1, וחוזרים עם P2"],
+   [("מצב 1", "בדיקת לוח: כל הנוריות נדלקות בתורן, ולחיצה על לחצן מדליקה את הנורית שלו"),
+    ("מצב 2", "נעילת דלת + שסתום כביסה (מים לתא הכביסה). עד 5 דקות, מתחת למפלס הצפה"),
+    ("מצב 3", "נעילת דלת + שסתום כביסה מוקדמת"), ("מצב 4", "נעילת דלת + שני השסתומים: מים לתא מרכך"),
+    ("מצב 5", "שסתום מים חמים או שסתום מלבין, בדגמים שיש בהם"),
+    ("מצב 6", "חימום + משאבת סחרור. ממלא עד שהמים מכסים את גוף החימום, עד 10 דקות או עד 90°C. בתצוגה: טמפרטורת המים"),
+    ("מצב 7", "מנוע: 55 סל\"ד לשני הכיוונים ודחף של 250 סל\"ד. בודקים נזילות מהגיגית. בתצוגה: מהירות חלקי 10"),
+    ("מצב 8", "ניקוז וסחיטה עד 650 סל\"ד ואז מהירות מקסימלית, בלי בקרת חוסר איזון. להריץ בלי כביסה"),
+    ("מצב 9", "מכונת כביסה-מייבש: מאוורר, שסתום עיבוי וגוף חימום ייבוש"), ("מצב 10", "קריאה ומחיקה של התקלה האחרונה")],
+   ["לסובב את הבורר למצב 10. מוצגת התקלה האחרונה", "תקלות קודמות: ללחוץ על הלחצן שמשמאל ל-Start/Pause. חזרה לאחרונה: Start/Pause",
+    "בלי מסך: נורית Start/Pause מהבהבת. צבע אחד = הספרה הראשונה, צבע שני = הספרה השנייה (AEG: צהוב ואדום; אחרים: אדום וירוק). 10 הבהובים = A, 11 = b/H, 15 = F. האות E לא מוצגת",
+    "קריאה מהירה בלי מצב שירות, גם באמצע תוכנית: להחזיק Start/Pause + לחצן האופציה הקרוב 2 שניות"],
+   ["במצב 10: להחזיק Start/Pause + לחצן האופציה הקרוב לפחות 5 שניות, עד שהנוריות מפסיקות להבהב"],
+   ["לכבות, להדליק ולכבות שוב"],
+   [PN("כניסה למצב אבחון", ["Option", "Option", "Option", "Start/Pause"],
+       [{"knob": "Off", "text": "מכונה כבויה"}, {"press": ["Option", "Start/Pause"], "hold": "2+ שנ'", "text": "לחצן האופציה הצמוד ל-Start/Pause"}, {"knob": "1", "text": "סיבוב אחד עם כיוון השעון, תוך כדי החזקה"}],
+       knob={"label": "Program", "positions": ["Off", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}, display=True),
+    PN("מחיקת התקלה האחרונה", ["Option", "Option", "Option", "Start/Pause"],
+       [{"knob": "10", "text": "מצב 10 באבחון"}, {"press": ["Option", "Start/Pause"], "hold": "5+ שנ'", "text": "עד שההבהוב נפסק"}],
+       knob={"label": "Program", "positions": ["Off", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}, display=True)],
+   ["אחרי כל תיקון: להריץ את מחזור האבחון ולמחוק את התקלה", "בבורר עם פחות מ-10 מצבים הסדר נשמר, והמצב האחרון הוא קריאת התקלות"], safety=WASH),
+ # ---------------- Electrolux / AEG dishwasher
+ T("electrolux-dishwasher-diva", "electrolux", "dishwasher", "DIVA / EDW (לחצני תוכנית + S0)",
+   "מדיחי Electrolux / AEG / Zanussi עם בקרת DIVA ו-EDW (EDW5xx, EDW1xxx, EDW7100)", "service-manual",
+   ["Electrolux Service Manual DIVA 911 516 (599 37 82-86)", "Electrolux Service Manual EDW 7100 (599 83 04 41)", "Electrolux/AEG Service Manual EDW750 / EDW5xx (בורר)"],
+   ["לכבות את המדיח", "ללחוץ ולהחזיק יחד את לחצני התוכנית הראשון והשלישי (S1 ו-S3)", "תוך כדי החזקה להדליק עם On/Off (S0). להחזיק עד שנוריות LD1, LD2, LD3 מהבהבות",
+    "בדגמי מגע (EDW 7100): אחרי Reset וכיבוי והדלקה, להחזיק S1 + S3 לפחות 3 שניות"],
+   [("S1 ×1", "התקלה האחרונה"), ("S1 ×2", "התקלה שלפניה"), ("S1 ×3", "התקלה השלישית"), ("S1 ×4", "שסתום ריכוך (רגנרציה)"),
+    ("S1 ×5", "משאבת ניקוז"), ("S1 ×6", "שסתום מילוי עד מפלס"), ("S1 ×7", "חימום, רק אם יש מים"), ("S1 ×8", "משאבת שטיפה"),
+    ("S1 ×9", "מתקן סבון / מבריק"), ("S1 ×10", "מאוורר ייבוש, בדגמי turbo-dry")],
+   ["S1 שלוש פעמים מציג את שלוש התקלות האחרונות", "בלי מסך: התקלה מוצגת בהבהובי נוריות. ב-EDW 7100 בסמל המלח (ספרה ראשונה) וסמל המבריק (ספרה שנייה)"],
+   ["במצב שירות ללחוץ S2: כל הנוריות מהבהבות כמה שניות והזיכרון נמחק (EDW 7100)", "EDW5xx/EDW1xxx עם בורר: להחזיק S1, לסובב את הבורר נגד כיוון השעון למצב 5, לשחרר, להעביר למצב 4 וללחוץ S1"],
+   ["לכבות עם On/Off (S0)", "בלי לחיצה 60 שניות המדיח יוצא לבד"],
+   [PN("כניסה למצב שירות", ["S1", "S2", "S3", "S4", "On/Off"],
+       [{"text": "מדיח כבוי"}, {"press": ["S1", "S3"], "text": "לחצני התוכנית הראשון והשלישי"}, {"press": ["On/Off"], "text": "להדליק תוך כדי החזקה, עד שהנוריות מהבהבות"}])],
+   ["הרכיבים מופעלים רק כשהדלת סגורה. כדי לעבור רכיב: לפתוח, לבחור ולסגור", "S1/S2/S3 הם שמות הלחצנים במדריך לפי הסדר משמאל. השם המודפס משתנה לפי דגם"], safety=DISH),
+ # ---------------- Samsung washer WF45H
+ T("samsung-washer-wf45h", "samsung", "washer", "WF45H / WF42H (חוגה + לחצנים, 2014)",
+   "מכונות פתח חזית Samsung WF45H6300, WF42H5000 ודומות (שוק צפון אמריקה, 2014)", "official",
+   ["Samsung Fast Track Troubleshooting WF45H6300 (manualslib)", "iFixit: Samsung front load washer test mode (WF42H)"],
+   ["Quick Test: כשהמכונה כבויה, ללחוץ יחד Spin + Soil Level + Power", "Service Mode: כשהמכונה דלוקה, ללחוץ יחד Soil Level + Delay End עד צליל"],
+   [("Quick Test: Temp", "שסתומי מים, אחד אחרי השני. הדלת צריכה להיות נעולה"), ("Quick Test: Spin", "נעילת דלת"), ("Quick Test: Super Speed", "גוף חימום"),
+    ("Quick Test: Soil Level", "משאבת ניקוז / משאבת בועות"), ("Quick Test: Delay End + Power", "מחיקת EEPROM (כולל תקלות)"),
+    ("Service: Temp", "ספירת מחזורים"), ("Service: Soil Level", "גרסת תוכנה"), ("Service: Delay End", "בדיקת כניסות הכרטיס (מסובבים את החוגה)"),
+    ("Service: Spin", "קריאת תקלות"), ("Service: Delay End + Temp 3 שנ'", "בדיקת ספין: התצוגה מראה סל\"ד. רעידות עד 300–400 סל\"ד הן רגילות. Start/Pause עוצר את ההאצה")],
+   ["Service Mode ואז Spin. מופיעה האות d. מסובבים את החוגה לכל כיוון כדי לעבור בין התקלות השמורות, עד שחוזרת d", "Start כשהקוד מוצג: כמה מחזורים עברו מאז התקלה"],
+   ["Quick Test (מכונה כבויה): Delay End + Power מוחק את זיכרון ה-EEPROM, כולל התקלות. לעשות זאת אחרי החלפת כרטיס"],
+   ["Power"],
+   [PN("Quick Test (מכונה כבויה)", ["Power", "Temp", "Spin", "Super Speed", "Soil Level", "Delay End", "Start/Pause"],
+       [{"text": "המכונה כבויה"}, {"press": ["Spin", "Soil Level", "Power"], "text": "יחד"}], display=True),
+    PN("Service Mode + קריאת תקלות", ["Power", "Temp", "Spin", "Super Speed", "Soil Level", "Delay End", "Start/Pause"],
+       [{"text": "המכונה דלוקה"}, {"press": ["Soil Level", "Delay End"], "text": "יחד, עד צליל"}, {"press": ["Spin"], "text": "קריאת תקלות. מעבר בחוגה"}], display=True)],
+   ["בדגמים ישנים יותר (WF219, WF330, 2008–2010) הצירופים אחרים, למשל Soil + Signal + Power. לבדוק בדף השירות של הדגם"], safety=WASH),
+ # ---------------- LG front-load washer
+ T("lg-washer-frontload", "lg", "washer", "Front Load (Direct Drive), צפון אמריקה ו-Kenmore 796",
+   "מכונות פתח חזית LG מסדרות WM (למשל WM3270, WM5500) ו-Kenmore שמספר הדגם מתחיל ב-796", "community",
+   ["YouTube, Parts Dr: LG washer service test mode (uTcKwVRW7mQ)", "YouTube: LG front load washer self test mode (l3AdJIXjOaI)", "lgtestmodes.com (טבלאות לפי פורמט)"],
+   ["מכונה ריקה, דלת סגורה, מחוברת לחשמל וכבויה", "ללחוץ ולהחזיק יחד Spin Speed + Soil Level", "תוך כדי החזקה ללחוץ Power. שני צפצופים, כל הנוריות נדלקות והדלת ננעלת",
+    "בחלק מהדגמים הצירוף הוא Wash Temp + Spin Speed. ב-WM5500 (לוח מגע): קודם Power ואז Spin Speed + Soil Level"],
+   [("Start ×1", "סיבוב איטי עם כיוון השעון (כ-50 סל\"ד)"), ("Start ×2", "ספין נמוך (התצוגה 59 = 590 סל\"ד)"), ("Start ×3", "ספין מהיר"),
+    ("Start ×4–7", "שסתומי מים אחד אחרי השני (כביסה מוקדמת, כביסה, חם, מלבין/מרכך). התצוגה מראה תדר מפלס שיורד כשהמים נכנסים"),
+    ("Start ×8", "סיבוב נגד כיוון השעון"), ("Start ×9", "חימום כ-3 שניות, מוצגת טמפרטורת המים"), ("Start ×10", "משאבת סחרור (בדגמים שיש)"), ("אחרון", "ניקוז, ואז כיבוי ושחרור הדלת")],
+   ["אין קריאת תקלות במצב הזה. קוד שמופיע בזמן הבדיקה מצביע על הרכיב שנכשל"], [], ["להתקדם עם Start/Pause עד אחרי השלב האחרון, או לכבות עם Power"],
+   [PN("כניסה ל-Test Mode", ["Power", "Wash Temp", "Spin Speed", "Soil Level", "Start/Pause"],
+       [{"text": "מכונה כבויה ומחוברת"}, {"press": ["Spin Speed", "Soil Level"], "text": "להחזיק"}, {"press": ["Power"], "text": "ללחוץ תוך כדי"}, {"press": ["Start/Pause"], "text": "כל לחיצה = שלב הבא"}], display=True)],
+   ["סדר השלבים משתנה בין דגמים (בחלק יש קיטור ומייבש). lgtestmodes.com מפרט טבלאות לפי פורמט", "WashTower / WKHC: Extra Rinse + Spin + Soil ואז Power (לפי lgtestmodes)"], safety=WASH),
+ # ---------------- Bosch/Siemens washer EU
+ T("bosch-washer-eu-display", "bosch", "washer", "BSH עם מסך: Maxx / Logixx / Serie 4–8 (אירופה)",
+   "מכונות כביסה Bosch ו-Siemens (BSH) עם מסך ובורר, שוק אירופה וישראל", "community",
+   ["YouTube: Bosch Siemens washing machine service test mode (erAFhgN1oBM)", "guide.washerhouse.com: Bosch washing machine service test"],
+   ["דלת סגורה. לסובב את הבורר ל-Off", "לסובב את הבורר למצב של שעה 6 (Spin / Drain) ולחכות שהמסך יידלק ו-Start/Pause יתחיל להבהב", "ללחוץ ולהחזיק את לחצן מהירות הסחיטה (הלחצן השני משמאל ברוב הדגמים)",
+    "תוך כדי החזקה לסובב את הבורר מצב אחד נוסף עם כיוון השעון, ואז לשחרר. מוצגת התקלה השמורה, אם יש"],
+   [("P1", "קריאת תקלות שמורות"), ("P2", "בדיקה אוטומטית: נעילה, סיבוב לשני הכיוונים, מילוי. בלי חיבור מים מתקבל E29"), ("P3", "מנוע וספין, עם משאבה"),
+    ("P4", "שסתומי מים"), ("P5", "משאבת ניקוז"), ("P6", "חימום ומילוי"), ("P7", "מפלס מים / חיישן לחץ"), ("P9", "חיישן זרימה")],
+   ["בכניסה מוצגת התקלה השמורה. מעבר בין תוכניות הבדיקה בסיבוב הבורר, או בלחצני RPM ו-Finish בחלק מהדגמים", "בוחרים מספר ולוחצים Start/Pause"], [],
+   ["Start/Pause לעצירה, ואז הבורר ל-Off"],
+   [PN("כניסה למצב בדיקה", ["Temp", "Spin", "Finish in", "Start/Pause"],
+       [{"knob": "Off"}, {"knob": "Spin", "text": "שעה 6, לחכות להבהוב Start/Pause"}, {"press": ["Spin"], "text": "להחזיק"}, {"turn": "R", "text": "מצב אחד נוסף תוך כדי החזקה"}],
+       knob={"label": "Program", "positions": ["Off", "Cotton", "Eco", "Synthetic", "Mix", "Delicate", "Spin", "Rinse", "Wool", "Quick"]}, display=True)],
+   ["שם הלחצן משתנה: Spin, rpm, Spin speed. מספר תוכניות הבדיקה ותוכנן משתנים לפי דור הכרטיס", "בדגמי Classixx ישנים: לחצן שמאלי + Start/Pause וסיבוב הבורר מצב אחד שמאלה. מוצג 8888 (מקור יחיד, לא אומת)"], safety=WASH),
+ # ---------------- Bosch US WFMC
+ T("bosch-washer-us-wfmc", "bosch", "washer", "Nexxt WFMC (צפון אמריקה)", "Bosch WFMC32, WFMC33, WFMC43, WFMC53", "official",
+   ["BSH Repair Manual WFMC32/33/43/53 (manualslib)"],
+   ["לסובב את הבורר ל-Off", "ללחוץ ולהחזיק יחד Spin Selection + Delay Start", "תוך כדי לסובב את הבורר נגד כיוון השעון ל-Permanent Press Cold", "להחזיק עד שמוצג P:01"],
+   [("Spin Selection", "מעבר בין בדיקות P:01–P:17. נורית Start/Pause מהבהבת"), ("Start/Pause", "מתחיל את הבדיקה שנבחרה"), ("Spin Selection (בזמן בדיקה)", "מסיים את הבדיקה")],
+   ["תוכניות הבדיקה כוללות את 8 התקלות האחרונות של הבקר ו-16 של בקר המנוע"], [], ["לסובב את הבורר ל-Off"],
+   [PN("כניסה לתוכנית הבדיקה", ["Spin Selection", "Delay Start", "Start/Pause"],
+       [{"knob": "Off"}, {"press": ["Spin Selection", "Delay Start"], "text": "להחזיק"}, {"turn": "L", "text": "ל-Permanent Press Cold, עד P:01"}],
+       knob={"label": "Cycle", "positions": ["Off", "Normal", "Heavy", "Perm Press Cold", "Delicate", "Spin"]}, display=True)],
+   ["הדלת ננעלת בכל בדיקות המילוי והניקוז. אם נורית Start/Pause לא נדלקת, הדלת פתוחה"], safety=WASH),
+ # ---------------- BSH dishwasher
+ T("bosch-dishwasher-bsh", "bosch", "dishwasher", "BSH עם מסך 7 מקטעים (Bosch / Siemens / Neff / Gaggenau)",
+   "מדיחי Bosch ו-Siemens עם מסך ולחצני תוכנית, למשל SHP65, SHX5AV, SMS/SMV עם תצוגה", "service-manual",
+   ["Bosch SHP65TL5UC Repair Instructions, 6.2 Customer service test program", "BSH: SHX5AVF5UC failure codes & service program", "BSH: GV638 customer service test programme (appliancepartspros PDF)"],
+   ["לכבות את המדיח (אם צריך איפוס: להדליק ולכבות)", "ללחוץ ולהחזיק שני לחצני תוכנית: ב-SHP65 הלחצנים B ו-C (השני והשלישי משמאל). בדגמים אחרים כל שני לחצני תוכנית",
+    "תוך כדי ללחוץ On/Off ולהחזיק עד שמוצג P0. לשחרר", "בדגמי EU מסוג GV638: הדלת פתוחה, להחזיק שני לחצני תוכנית ולהדליק במתג הראשי עד שמוצג קוד הדגם (למשל C2), ואז מוצג P0"],
+   [("P0", "קריאת זיכרון תקלות"), ("B → P1", "תוכנית בדיקה. C מתחיל, ומוצגים שלבים S:00–S:22"), ("B בזמן הבדיקה", "דילוג לשלב הבא (לא בזמן מילוי)")],
+   ["P0 ואז C: מוצגת התקלה של המחזור האחרון. בדגמים עם מסך נשמרות תקלות של 8 המחזורים האחרונים", "GV638: לחיצה ושחרור חוזרים של S4. בלחיצה מוצג מספר המחזור (00–07), בשחרור הקוד שלו"],
+   ["הרצת תוכנית הבדיקה (P1) מוחקת את קודי התקלה"],
+   ["להחזיק Start 3 שניות עד שמוצג 0:01, ואז לכבות"],
+   [PN("כניסה ל-P0 / P1", ["A", "B", "C", "Start", "On/Off"],
+       [{"text": "מדיח כבוי"}, {"press": ["B", "C"], "text": "להחזיק"}, {"press": ["On/Off"], "text": "עד P0"}, {"press": ["B"], "text": "P1, ואז C להתחלה"}], display=True)],
+   ["A/B/C הם הלחצנים שמעל/מתחת להם כתוב A, B, C או לחצני התוכנית לפי הסדר. השם המודפס משתנה בין דגמים", "תגובות של טכנאים מזכירות צירופים נוספים בדגמי 800 (Start + Express + On). לא אומת"], safety=DISH),
+ # ---------------- LG dishwasher
+ T("lg-dishwasher-lds-ld", "lg", "dishwasher", "LDS / LD / LDF (Vario, צפון אמריקה ואירופה)",
+   "מדיחי LG LDS5540, LDS5040, LDS4921, LD1455/LD1454/LD1453 ודומים", "service-manual",
+   ["LG Service Manual LDS4921ST, 4-3 Test Mode", "LG Service Manual LD1455WLFCS2, 4-3 Test Mode", "YouTube, Parts Dr: LG dishwasher service test mode (LDF5545)"],
+   ["מדיח כבוי, דלת סגורה", "ללחוץ ולהחזיק את צירוף הכניסה של הסדרה ואז Power: LDS5540: Extra Rinse + Delay Start + Power. LDS5040/LDS4921: Quick + Upper Only + Power. LD1455/LD1454: Half Load + Delay Start + Power",
+    "כל הנוריות נדלקות ומוצגת גרסת התוכנה (U00 ראשי / d00 תצוגה)", "בדגמי LDF55xx (לפי Parts Dr): Power + Start יחד"],
+   [("Delay Start ×1", "n01: מתקן סבון (אחרי גרסה)"), ("×2", "n02: מאוורר / פתח אוורור"), ("×3", "חיישן לכלוך: מוצג ערך העכירות"), ("×4", "תרמיסטור: טמפרטורת הבור ב-°C"),
+    ("×5", "n05: משאבת ניקוז"), ("×6", "שסתום מילוי: מוצג תדר מפלס"), ("×7", "משאבת שטיפה: מוצג סל\"ד"), ("×8", "שסתום Vario: Un → Up → Lo. nE = תקלה"), ("×9", "כיבוי אוטומטי")],
+   ["אין קריאת היסטוריה במצב הזה"], [], ["להתקדם עד השלב האחרון (כיבוי אוטומטי) או לכבות ב-Power"],
+   [PN("כניסה ל-Test Mode (LDS5040 / LDS4921)", ["Power", "Quick", "Upper Only", "Delay Start", "Start"],
+       [{"press": ["Quick", "Upper Only"], "text": "להחזיק"}, {"press": ["Power"], "text": "תוך כדי"}, {"press": ["Delay Start"], "text": "כל לחיצה = שלב הבא"}], display=True)],
+   ["בשלב המילוי המדיח ממשיך למלא. לא להשאיר אותו לבד"], safety=DISH),
+ # ---------------- LG fridge
+ T("lg-fridge-test", "lg", "fridge", "מקררים עם לחצן TEST או Ice Plus", "מקררי LG, למשל LFC23760 (מקפיא תחתון), ורוב הדגמים עם כרטיס שיש עליו לחצן TEST", "service-manual",
+   ["LG Service Manual LFC23760ST, 8-1-10 TEST Mode", "iFixit: How to use test and forced defrost modes on an LG refrigerator"],
+   ["ללחוץ פעם אחת על לחצן TEST שעל הכרטיס הראשי (מאחורי המכסה האחורי), או", "ללחוץ יחד Ice Plus ו-Adjust של טמפרטורת המקפיא יותר מ-3 שניות",
+    "דגמים אחרים (בעיקר מחוץ לצפון אמריקה): Express + Freeze + Colder כ-3 שניות (iFixit). לנסות רק אם אין TEST"],
+   [("TEST1", "מדחס ומאוורר מקפיא פועלים ברצף, דמפר פתוח, חימום הפשרה כבוי, כל הנוריות דולקות. בתצוגה 1-1 בדגמים עם מסך"),
+    ("TEST2", "מדחס ומאוורר כבויים, דמפר סגור, חימום הפשרה דולק (נוריות 1,3,5,7). עד שעתיים, או עד שחיישן ההפשרה מגיע ל-8°C"),
+    ("לחיצה שלישית", "חזרה לפעולה רגילה, עם השהיית מדחס של 7 דקות")],
+   ["אם במצב הבדיקה מזוהה תקלת חיישן, הבדיקה נעצרת והקוד מוצג", "כשמוצג קוד תקלה אי אפשר להיכנס לבדיקה"], [],
+   ["אותו צירוף פעם שלישית, ואז לנתק מהחשמל ולחבר מחדש (המדריך מחייב)"],
+   [PN("כניסה ל-TEST1 / TEST2", ["Freezer Adjust", "Fridge Adjust", "Ice Plus"],
+       [{"press": ["Ice Plus", "Freezer Adjust"], "hold": "3+ שנ'", "text": "TEST1"}, {"press": ["Ice Plus", "Freezer Adjust"], "hold": "3+ שנ'", "text": "שוב: TEST2 (הפשרה)"}], display=True)],
+   ["Ice Plus + Adjust של המקרר 3 שניות = מצב תצוגה (Demo): כל העומסים כבויים. אותו צירוף מבטל"], safety=FRIDGE),
+ # ---------------- Haier washer
+ T("haier-washer-1202d", "haier", "washer", "HW-1202D / HW-1401S (לוח מגע)", "Haier HW70-1202D, HW60-1202D, HW60-1002D, HW50-1202D; HW70-1401S (צירוף אחר)", "service-manual",
+   ["Haier Service Manual HW70-1202D, 9-2 Self check", "Haier Service Manual HW70-1401S-F, 9-2 Self check"],
+   ["HW-1202D: ללחוץ יחד Speed + Intense ולחבר את התקע לחשמל", "לחכות כ-3 שניות: מוצג TEST ודגם המכונה", "ללחוץ Start/Pause כדי להתחיל",
+    "HW70-1401S: ללחוץ יחד Delay + Intense ולחבר לחשמל, ואז Start/Pause"],
+   [("88:88", "מתג הדלת סגור 3 שניות"), ("77:77", "שסתום כביסה, אחר כך כביסה מוקדמת, מרכך, ושלושתם יחד, 3 שניות כל אחד"), ("66:66", "חימום 10 שניות"),
+    ("55:55", "משאבת ניקוז כדקה"), ("44:44", "מנוע 10 שניות ב-400 סל\"ד ואז 10 שניות ב-1000 סל\"ד")],
+   [], [], ["לכבות ב-On/Off (החזקה של 2 שניות בלוח מגע)"],
+   [PN("כניסה לבדיקה עצמית (HW-1202D)", ["On/Off", "Speed", "Temp", "Intense", "Extra Rinse", "Start/Pause"],
+       [{"press": ["Speed", "Intense"], "text": "להחזיק"}, {"text": "לחבר את התקע לחשמל, לחכות 3 שנ' עד TEST"}, {"press": ["Start/Pause"], "text": "התחלה"}], display=True)],
+   ["Extra Rinse + חיבור לחשמל 4 שניות = בחירת דגם. לא לגעת בזה בלי צורך: אחרי שמירה אי אפשר לשנות"], safety=WASH),
+ # ---------------- Indesit/Hotpoint washer
+ T("indesit-washer-autotest", "indesit", "washer", "Arcadia / Digit / Innex (בורר 12 מצבים ומעלה)",
+   "Indesit IWA/IWB/IWC, Innex (BWE, BWSE, XWE), Hotpoint NSW / WMFUG, Hotpoint-Ariston עם תצוגת Digit", "community",
+   ["riparodasolo.it: Autotest lavatrice Indesit Hotpoint Ariston", "how-to-repair.com: Indesit/Hotpoint washing machine test mode (2024)"],
+   ["מתחילים כשהמכונה כבויה והבורר במצב העליון (שעה 12)", "להדליק, לסובב מצב אחד עם כיוון השעון (שעה 1) ולכבות", "להחזיר לשעה 12, להדליק, לסובב שני מצבים עם כיוון השעון (שעה 2) ולכבות",
+    "להחזיר לשעה 12, להדליק, לסובב מצב אחד נגד כיוון השעון (שעה 11) וללחוץ Start", "Hotpoint מציג SAt, Indesit מציג At"],
+   [("שסתומים", "כל שסתום ממלא בתורו את התא שלו במגירה"), ("מפלס + חימום", "מילוי עד המפלס ובדיקת NTC וגוף חימום"), ("סיבוב", "נגד ועם כיוון השעון עד זמן או טמפרטורה"),
+    ("ספין וניקוז", "האצה הדרגתית עד המהירות המקסימלית"), ("סיום", "שחרור הדלת וחזרה לפעולה רגילה")],
+   ["אם יש תקלה, הבדיקה נעצרת ומוצג קוד F. בתצוגת Digit הקוד מוצג במרכז ונורות השלבים מהבהבות", "בתקלה המכונה ממלאת ומרוקנת מים כדי להגן על החימום"], [],
+   ["הבדיקה מסתיימת לבד ומשחררת את הדלת"],
+   [PN("Autotest: רצף הבורר", ["On/Off", "Temp", "Spin", "Start"],
+       [{"knob": "12", "press": ["On/Off"], "text": "להדליק"}, {"turn": "R", "text": "לשעה 1, ואז לכבות"}, {"turn": "R", "times": 2, "text": "מ-12 לשעה 2 (אחרי הדלקה), ואז לכבות"}, {"turn": "L", "text": "מ-12 לשעה 11 (אחרי הדלקה)"}, {"press": ["Start"], "text": "התחלה"}],
+       knob={"label": "Program", "positions": ["11", "12", "1", "2", "3", "4"]})],
+   ["Hotpoint-Ariston עם מסך LCD משתמש ברצף לחצנים אחר (M1, M2, M3, שעון, ספין, טמפרטורה). מקור יחיד, לא נכלל"], safety=WASH),
+ # ---------------- Whirlpool US dishwasher
+ T("whirlpool-dishwasher-us", "whirlpool", "dishwasher", "מדיחי Whirlpool / KitchenAid / Maytag עם לחצני מגע (צפון אמריקה)",
+   "מדיחים מקבוצת Whirlpool, למשל לפי דף שירות W11366144", "official",
+   ["Whirlpool tech sheet W11366144 rev B (2021)"],
+   ["לבחור שלושה לחצנים כלשהם (לא Delay ולא Cancel), ולקרוא להם 1, 2, 3", "ללחוץ ברצף 1-2-3, 1-2-3, 1-2-3, לא יותר משנייה בין לחיצות", "כל הנוריות נדלקות (גם אם הדלת פתוחה)"],
+   [("לחצן 1", "בדיקת ממשק: כל הנוריות דולקות וצליל לכל לחצן"), ("לחצן 2 + סגירת דלת", "מחזור בדיקת שירות. Start/Resume מדלג שלב אחד. פתיחת דלת עוצרת"), ("לחצן 3", "התקלה הבאה בהיסטוריה")],
+   ["התקלה האחרונה מוצגת ראשונה. לחצן 3 מתקדם. 3 צלילים = סוף הרשימה"], ["להחזיק את לחצן 3 חמש שניות"], ["Cancel, או 5 דקות בלי פעולה, או ניתוק חשמל"],
+   [PN("כניסה ל-Service Diagnostics", ["Normal", "Heavy", "Quick", "Hi Temp", "Delay", "Cancel", "Start/Resume"],
+       [{"press": ["Normal"], "times": 3, "text": "לחצן 1"}, {"press": ["Heavy"], "times": 3, "text": "לחצן 2"}, {"press": ["Quick"], "times": 3, "text": "לחצן 3. רצף 1-2-3 שלוש פעמים, עד שנייה בין לחיצות"}])],
+   ["הפעלת מחזור השירות מוחקת את נתוני הסטטוס ומחייבת מחזור כיול חיישנים בהפעלה הבאה", "התרשים משתמש בשלושה לחצנים לדוגמה. כל שלושה לחצנים (חוץ מ-Delay ו-Cancel) עובדים"], safety=DISH),
+]

@@ -2,11 +2,13 @@
 """FixBase static site generator. Python stdlib only.
 Reads data/*.json and data/codes/*.json, writes dist/.
 Env: BASE_PATH (e.g. /fixbase), SITE_URL (e.g. https://knigstone-max.github.io/fixbase)."""
-import json, os, re, shutil, html, glob, hashlib
+import json, sys, os, re, shutil, html, glob, hashlib
 from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts"))
+import panel_svg
 BASE = os.environ.get("BASE_PATH", "/fixbase").rstrip("/")
 SITE = os.environ.get("SITE_URL", "https://knigstone-max.github.io/fixbase").rstrip("/")
 SITE_NAME = "FixBase"
@@ -297,10 +299,21 @@ def build():
 
     # ---------- test / service mode pages
     if TMS:
-        idx = '<h1 class="pt">מצב שירות / טסט</h1><p class="muted">כניסה למצב בדיקה, הפעלת רכיבים, קריאת היסטוריית תקלות ואיפוס, לפי יצרן ופלטפורמה. מתוך מדריכי שירות.</p>'
-        for a in APPS:
-            lst = tms_for(app=a["id"])
-            if lst: idx += f'<section><h2 class="h2">{icon(a["icon"],"ico sm")} {E(a["he"])}</h2>' + tm_links(lst, "").replace('<h2 class="h2"></h2>', '') + '</section>'
+        cnt = {k: sum(1 for t in TMS if t.get("confidence", "service-manual") == k) for k in CONF}
+        idx = '<h1 class="pt">מצב שירות / טסט</h1><p class="muted">איך נכנסים למצב בדיקה, מה כל שלב בודק, קריאת תקלות שמורות, מחיקה ויציאה. לפי יצרן, מוצר ופלטפורמה, עם תרשים לחצנים לכל הליך.</p>'
+        idx += f'<p class="small">{len(TMS)} הליכים · ' + " · ".join(f'{CONF[k][0]}: {v}' for k, v in cnt.items() if v) + '</p>'
+        idx += '<input class="tm-filter" id="tmf" type="search" placeholder="סינון: מותג, מוצר, דגם (למשל LG, מדיח, WM)" aria-label="סינון הליכים">'
+        for b in BRANDS:
+            bl = tms_for(b["id"])
+            if not bl: continue
+            idx += f'<section class="tm-group" data-g><h2 class="h2">{E(b["name"])} <span class="en-h">{E(b["he"])}</span></h2>'
+            for a in APPS:
+                lst = tms_for(b["id"], a["id"])
+                if not lst: continue
+                idx += f'<h3 class="small muted">{icon(a["icon"],"ico sm")} {E(a["he"])}</h3><ul class="rel">' + "".join(
+                    f'<li data-t="{E((b["name"]+" "+b["he"]+" "+a["he"]+" "+a["en"]+" "+t["platform"]+" "+t.get("models","")).lower())}"><a href="{tm_url(t)}"><b dir="ltr">TEST</b> <span dir="auto">{E(t["platform"])}</span> {conf_badge(t.get("confidence","service-manual"))}</a></li>' for t in lst) + '</ul>'
+            idx += '</section>'
+        idx += """<script>(function(){var f=document.getElementById('tmf');if(!f)return;f.addEventListener('input',function(){var q=f.value.trim().toLowerCase();document.querySelectorAll('.tm-group').forEach(function(g){var any=0;g.querySelectorAll('li[data-t]').forEach(function(li){var ok=!q||li.dataset.t.indexOf(q)>-1;li.style.display=ok?'':'none';if(ok)any=1});g.style.display=any?'':'none'})})})();</script>"""
         write("test-mode/index.html", page("מצב שירות / טסט", idx, path="test-mode/", crumbs=[("מצב שירות", None)])); pages.append("test-mode/")
     for t in TMS:
         b, a = BR[t["brand"]], AP[t["appliance"]]
@@ -308,6 +321,13 @@ def build():
         if t.get("models"): body += f'<p class="muted">דגמים / סדרות: {E(t["models"])}</p>'
         body += f'<div class="tm-conf">{conf_badge(t.get("confidence","service-manual"))}</div>'
         body += '<section class="callout danger"><h2 class="h2">בטיחות</h2>' + ul(t.get("safety") or ["בבדיקות במצב שירות הרכיבים מקבלים מתח. לא לגעת בחיבורים פתוחים, ולנתק חשמל לפני פירוק או מדידת התנגדות."]) + '</section>'
+        for k, pnl in enumerate(t.get("panels", [])):
+            body += f'<section class="tm-proc"><h2 class="h2">{E(pnl.get("title", "תרשים לחצנים"))}</h2>'
+            if pnl.get("applies"): body += f'<p class="small muted">{E(pnl["applies"])}</p>'
+            body += f'<figure class="panel-fig">{panel_svg.render(pnl, f"p{k}")}{panel_svg.legend(pnl)}<figcaption class="pnl-note">התרשים סכמטי. סידור הלחצנים בלוח שלכם יכול להיות שונה. הקובע הוא שם הלחצן כפי שמודפס עליו.</figcaption></figure>'
+            for key2, ttl2 in (("after", "מה קורה אחר כך"),):
+                if pnl.get(key2): body += f'{ul(pnl[key2], "ol", "steps")}'
+            body += '</section>'
         for key, ttl in (("enter", "כניסה"), ("history", "קריאת היסטוריית תקלות"), ("clear", "מחיקת תקלות"), ("exit", "יציאה")):
             if t.get(key): body += f'<section><h2 class="h2">{ttl}</h2>{ul(t[key], "ol", "steps")}</section>'
             if key == "enter" and t.get("steps"):

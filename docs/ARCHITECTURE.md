@@ -150,3 +150,15 @@ Design:
 - Electra AC codes from a third-party Israeli HVAC site; official tech guide not parsed. Beko and most Miele codes are community-sourced (marked).
 - Indesit list also used for Hotpoint (Hotpoint pages did not render).
 - Model search matches series text only; no model→board/part mapping yet.
+
+### Test-mode diagrams (`panels`)
+Each test-mode record may carry `panels: [...]`. `scripts/panel_svg.py` turns each one into an inline SVG at build time (no images copied from anywhere):
+```
+{"title": "...", "kind": "panel" | "remote", "display": true,
+ "knob": {"label": "Program", "positions": ["Off", "1", "2"]},   # optional rotary selector
+ "buttons": ["Power", "Temp", "Spin"],                            # labels as printed, physical order
+ "steps": [{"press": ["Spin", "Temp"], "hold": "3 שנ'", "knob": "Off", "turn": "R"|"L", "times": 2, "text": "..."}]}
+```
+Pressed buttons are highlighted with step badges; hold time / repeat count is shown under the button; the knob gets a pointer and turn arrows. Colours come from CSS variables (`--pnl-*`) so light/dark both work. The page always states that the layout is schematic and the printed label is what counts.
+Web-researched procedures live in `scripts/seed/testmodes_web.py` (TM_WEB) and are merged with the manual ones by `seed_manuals.py`. Confidence: `official` (manufacturer tech sheet), `service-manual`, `community` (two or more independent sources that agree).
+`scripts/linkcheck.py` checks internal links in dist/.

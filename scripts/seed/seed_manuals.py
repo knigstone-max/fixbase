@@ -38,5 +38,8 @@ for code, target in MS.DRYER_LINK.items():
         c["notes"] = (c["notes"] + " " + MS.DRYER_HP_NOTE).strip()
     c["see_also"] = [f"samsung-dryer-{target}-dv90t"]
 json.dump(codes, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-json.dump(MS.TESTMODES, open(os.path.join(ROOT, "data", "testmodes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"samsung: +{added} manual codes, {enriched} enriched, {len(MS.DRYER_LINK)} dryer cross-notes; {len(MS.TESTMODES)} test-mode procedures; total samsung {len(codes)}")
+from testmodes_web import TM_WEB
+ALL_TM = MS.TESTMODES + TM_WEB
+assert len({t["id"] for t in ALL_TM}) == len(ALL_TM), "duplicate test-mode id"
+json.dump(ALL_TM, open(os.path.join(ROOT, "data", "testmodes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(f"samsung: +{added} manual codes, {enriched} enriched, {len(MS.DRYER_LINK)} dryer cross-notes; {len(ALL_TM)} test-mode procedures; total samsung {len(codes)}")
