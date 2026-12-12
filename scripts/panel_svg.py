@@ -115,7 +115,7 @@ def render(panel, uid="p"):
                     arrow = "↻" if d == "R" else "↺"
                     lab = f"{i}  {arrow}{'×' + str(times) if times and times > 1 else ''}"
                     w = 30 + 8 * len(lab)
-                    parts.append(f'<rect x="{tx}" y="{ty - 13}" width="{w}" height="26" rx="13" class="pnl-hl"/><text x="{tx + w / 2}" y="{ty + 5}" class="pnl-hl-txt" font-size="13" text-anchor="middle">{E(lab)}</text>')
+                    parts.append(f'<rect x="{tx}" y="{ty - 13}" width="{w}" height="26" rx="13" class="pnl-hl"/><text x="{tx + w / 2}" y="{ty + 5}" class="pnl-hl-txt" font-size="13" text-anchor="middle" direction="ltr">{E(lab)}</text>')
                     tx += w + 6
                     if tx > W - 60: tx, ty = 18, ty + 30
     for b, (x, y) in pos.items():

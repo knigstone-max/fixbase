@@ -27,7 +27,7 @@ TM = {t["id"]: t for t in TMS}
 CB = {}
 def tm_url(t): return url(f"test-mode/{t['id']}/")
 def tms_for(brand=None, app=None):
-    return [t for t in TMS if (brand is None or t["brand"] == brand) and (app is None or t["appliance"] == app)]
+    return [t for t in TMS if (brand is None or t["brand"] == brand or brand in t.get("also", [])) and (app is None or t["appliance"] == app)]
 def tm_links(lst, title="מצב שירות / טסט"):
     if not lst: return ""
     return f'<section><h2 class="h2">{title}</h2><ul class="rel">' + "".join(f'<li><a href="{tm_url(t)}"><b dir="ltr">TEST</b> {E(BR[t["brand"]]["name"])} · {E(AP[t["appliance"]]["he"])} · <span dir="ltr">{E(t["platform"])}</span></a></li>' for t in lst) + '</ul></section>'
